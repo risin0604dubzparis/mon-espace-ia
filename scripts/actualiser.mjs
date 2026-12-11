@@ -44,17 +44,18 @@ const DATE_MINIMUM = new Date("2025-01-01"); // on ignore tout ce qui est plus a
 //    filtreIA : true = on ne garde que les épisodes qui parlent d'IA
 // ---------------------------------------------------------
 const PODCASTS = [
-  { nom: "Comptoir IA",            zone: "France", categorie: "IA & business",       url: "https://feeds.acast.com/public/shows/64d7fb0db4d0da0010a2f09d" },
-  { nom: "IA encore du taf ?!",    zone: "France", categorie: "Travail & emploi",    url: "https://feeds.acast.com/public/shows/687be06d0de40e9a7ca282f0" },
-  { nom: "Trench Tech",            zone: "France", categorie: "Éthique & société",   url: "https://feed.ausha.co/DPOJLTk1MlKx" },
-  { nom: "Silicon Carne",          zone: "France", categorie: "Tech & business",     url: "https://feed.ausha.co/vVW80F6lQwAm" },
-  { nom: "The AI Daily Brief",     zone: "International", categorie: "IA & business",     url: "https://anchor.fm/s/f7cac464/podcast/rss" },
-  { nom: "Exponential View",       zone: "International", categorie: "IA & business",     url: "https://feeds.simplecast.com/e_GRxR9a" },
-  { nom: "Hard Fork",              zone: "International", categorie: "Tech & société",    url: "https://feeds.simplecast.com/6HKOhNgS" },
-  { nom: "Big Technology Podcast", zone: "International", categorie: "Tech & business",   url: "https://feeds.megaphone.fm/LI3617121267" },
-  { nom: "Google DeepMind: The Podcast", zone: "International", categorie: "IA & business", url: "https://feeds.simplecast.com/JT6pbPkg" },
-  { nom: "Music Ally Focus",       zone: "International", categorie: "Musique & IA", url: "https://anchor.fm/s/1d01f35c/podcast/rss", filtreIA: true },
-  { nom: "Music Business Worldwide", zone: "International", categorie: "Musique & IA", url: "https://media.rss.com/music-business-worldwide/feed.xml", filtreIA: true },
+  // Classés du plus populaire au moins populaire (nombre d'avis sur Apple Podcasts, décembre 2026).
+  // L'ordre de cette liste = l'ordre des pochettes sur la page Podcasts.
+  { nom: "Hard Fork",              zone: "International", categorie: "Tech & société",    url: "https://feeds.simplecast.com/6HKOhNgS" },             // ~106 000 avis
+  { nom: "The AI Daily Brief",     zone: "International", categorie: "IA & business",     url: "https://anchor.fm/s/f7cac464/podcast/rss" },          // ~930 avis
+  { nom: "Big Technology Podcast", zone: "International", categorie: "Tech & business",   url: "https://feeds.megaphone.fm/LI3617121267" },           // ~640 avis
+  { nom: "Exponential View",       zone: "International", categorie: "IA & business",     url: "https://feeds.simplecast.com/e_GRxR9a" },             // ~610 avis
+  { nom: "Silicon Carne",          zone: "France", categorie: "Tech & business",     url: "https://feed.ausha.co/vVW80F6lQwAm" },                    // ~500 avis
+  { nom: "Google DeepMind: The Podcast", zone: "International", categorie: "IA & business", url: "https://feeds.simplecast.com/JT6pbPkg" },           // ~200 avis
+  { nom: "Comptoir IA",            zone: "France", categorie: "IA & business",       url: "https://feeds.acast.com/public/shows/64d7fb0db4d0da0010a2f09d" }, // ~130 avis
+  { nom: "Music Business Worldwide", zone: "International", categorie: "Musique & IA", url: "https://media.rss.com/music-business-worldwide/feed.xml", filtreIA: true }, // ~30 avis
+  { nom: "IA encore du taf ?!",    zone: "France", categorie: "Travail & emploi",    url: "https://feeds.acast.com/public/shows/687be06d0de40e9a7ca282f0" }, // ~10 avis (récent)
+  { nom: "Music Ally Focus",       zone: "International", categorie: "Musique & IA", url: "https://anchor.fm/s/1d01f35c/podcast/rss", filtreIA: true }, // quelques avis
 ];
 
 const EPISODES_PAR_PODCAST = 5;   // nombre max d'épisodes gardés par podcast

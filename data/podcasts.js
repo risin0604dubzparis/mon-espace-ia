@@ -1,37 +1,13 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-11T13:16:07.075Z",
+ "miseAJour": "2026-12-11T13:17:48.562Z",
  "podcasts": [
   {
-   "nom": "Comptoir IA",
-   "zone": "France",
-   "categorie": "IA & business",
-   "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg",
-   "description": "ChatGPT, Midjourney... Nous assistons à une révolution incroyable avec l'intelligence artificielle générative. ChatGPT est disponible depuis quelques mois mais compte déjà des millions d'utilisateurs…",
-   "lien": "https://linktr.ee/nicoguyon"
-  },
-  {
-   "nom": "IA encore du taf ?!",
-   "zone": "France",
-   "categorie": "Travail & emploi",
-   "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg",
-   "description": "🎙️ IA encore du taf ?! — le podcast qui raconte l’intelligence artificielle à hauteur d’hommes et de femmes et explore ses usages concrets dans le monde du travail. Que change réellement l’IA dans…",
-   "lien": "https://shows.acast.com/ia-encore-du-taf"
-  },
-  {
-   "nom": "Trench Tech",
-   "zone": "France",
-   "categorie": "Éthique & société",
-   "image": "https://image.ausha.co/iXUV3s2qyL939s6tSphK2lHBtaJDbLuWTgyMccjJ_1400x1400.jpeg?t=1656516192",
-   "description": "Esprits Critiques pour Tech Ethique ! Trench Tech, c'est LE podcast - 100% indépendant et sans pub - qui décrypte les impacts de la tech sur notre société. Intelligences Artificielles (IA), réseaux…",
-   "lien": "https://podcast.ausha.co/trench-tech"
-  },
-  {
-   "nom": "Silicon Carne",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837",
-   "description": "Silicon Carne – Le seul talk-show Tech qui parle de la Silicon Valley depuis la Silicon Valley… en français 🇫🇷 🇺🇸 Chaque semaine, Carlos Diaz et sa bande de chroniqueurs décryptent sans langue de…",
-   "lien": "https://www.spreaker.com/podcast/silicon-carne-un-peu-de-picante-dans-la-tech--4121375"
+   "nom": "Hard Fork",
+   "zone": "International",
+   "categorie": "Tech & société",
+   "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed",
+   "description": "“Hard Fork” is a show about the future that’s already here. Each week, New York Times journalists explore and make sense of the latest in the rapidly changing world of tech. Subscribe today at…",
+   "lien": "https://www.nytimes.com/column/hard-fork"
   },
   {
    "nom": "The AI Daily Brief",
@@ -42,6 +18,14 @@ window.PODCASTS = {
    "lien": "https://aidailybrief.ai/"
   },
   {
+   "nom": "Big Technology Podcast",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "description": "The Big Technology Podcast takes you behind the scenes in the tech world featuring interviews with plugged-in insiders and outside agitators. Alex Kantrowitz, a Silicon Valley journalist who's…",
+   "lien": "https://www.bigtechnology.com/"
+  },
+  {
    "nom": "Exponential View",
    "zone": "International",
    "categorie": "IA & business",
@@ -50,20 +34,12 @@ window.PODCASTS = {
    "lien": "https://www.exponentialview.co"
   },
   {
-   "nom": "Hard Fork",
-   "zone": "International",
-   "categorie": "Tech & société",
-   "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed",
-   "description": "“Hard Fork” is a show about the future that’s already here. Each week, New York Times journalists explore and make sense of the latest in the rapidly changing world of tech. Subscribe today at…",
-   "lien": "https://www.nytimes.com/column/hard-fork"
-  },
-  {
-   "nom": "Big Technology Podcast",
-   "zone": "International",
+   "nom": "Silicon Carne",
+   "zone": "France",
    "categorie": "Tech & business",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "description": "The Big Technology Podcast takes you behind the scenes in the tech world featuring interviews with plugged-in insiders and outside agitators. Alex Kantrowitz, a Silicon Valley journalist who's…",
-   "lien": "https://www.bigtechnology.com/"
+   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837",
+   "description": "Silicon Carne – Le seul talk-show Tech qui parle de la Silicon Valley depuis la Silicon Valley… en français 🇫🇷 🇺🇸 Chaque semaine, Carlos Diaz et sa bande de chroniqueurs décryptent sans langue de…",
+   "lien": "https://www.spreaker.com/podcast/silicon-carne-un-peu-de-picante-dans-la-tech--4121375"
   },
   {
    "nom": "Google DeepMind: The Podcast",
@@ -74,12 +50,12 @@ window.PODCASTS = {
    "lien": "https://deepmind.com/podcast"
   },
   {
-   "nom": "Music Ally Focus",
-   "zone": "International",
-   "categorie": "Musique & IA",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/4766671/4766671-1649925396924-a9bb483a757f1.jpg",
-   "description": "Analysing vital music business topics in detail, as they emerge: Joe Sparrow breaks down important stories with expert guests in about 25 minutes. It'll keep you on the cutting edge, and it'll take…",
-   "lien": "https://musically.com/"
+   "nom": "Comptoir IA",
+   "zone": "France",
+   "categorie": "IA & business",
+   "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg",
+   "description": "ChatGPT, Midjourney... Nous assistons à une révolution incroyable avec l'intelligence artificielle générative. ChatGPT est disponible depuis quelques mois mais compte déjà des millions d'utilisateurs…",
+   "lien": "https://linktr.ee/nicoguyon"
   },
   {
    "nom": "Music Business Worldwide",
@@ -88,6 +64,22 @@ window.PODCASTS = {
    "image": "https://media.rss.com/music-business-worldwide/podcast_cover.jpg",
    "description": "Music Business Worldwide (MBW) is the leading information and jobs service for the global music industry. Its regular podcasts, featuring MBW founder Tim Ingham, delve behind the music biz's biggest…",
    "lien": "http://www.musicbizworldwide.com"
+  },
+  {
+   "nom": "IA encore du taf ?!",
+   "zone": "France",
+   "categorie": "Travail & emploi",
+   "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg",
+   "description": "🎙️ IA encore du taf ?! — le podcast qui raconte l’intelligence artificielle à hauteur d’hommes et de femmes et explore ses usages concrets dans le monde du travail. Que change réellement l’IA dans…",
+   "lien": "https://shows.acast.com/ia-encore-du-taf"
+  },
+  {
+   "nom": "Music Ally Focus",
+   "zone": "International",
+   "categorie": "Musique & IA",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/4766671/4766671-1649925396924-a9bb483a757f1.jpg",
+   "description": "Analysing vital music business topics in detail, as they emerge: Joe Sparrow breaks down important stories with expert guests in about 25 minutes. It'll keep you on the cutting edge, and it'll take…",
+   "lien": "https://musically.com/"
   }
  ],
  "episodes": [
@@ -126,18 +118,6 @@ window.PODCASTS = {
    "zone": "France",
    "categorie": "Tech & business",
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
-  },
-  {
-   "titre": "iA : et si les artistes gagnaient la GuerillIA contre la Silicon Valley ? | Christophe Payet",
-   "lien": "https://podcast.ausha.co/trench-tech/ia-et-si-les-artistes-gagnaient-la-guerillia-contre-la-silicon-valley-christophe-payet",
-   "audio": "https://audio.ausha.co/yv7raudZWeLY.mp3?t=1796834312",
-   "date": "2026-12-10T05:45:00.000Z",
-   "duree": "59 min",
-   "resume": "L'iA n'appartient pas à la Silicon Valley : on la lui a abandonnée. Pendant qu'on râle contre ChatGPT et les data centers, des artistes entraînent leurs propres modèles et inventent une autre iA, plus désirable. Christophe Payet est journaliste et producteur,…",
-   "podcast": "Trench Tech",
-   "zone": "France",
-   "categorie": "Éthique & société",
-   "image": "https://image.ausha.co/iXUV3s2qyL939s6tSphK2lHBtaJDbLuWTgyMccjJ_1400x1400.jpeg?t=1656516192"
   },
   {
    "titre": "The Quiet Nationalization of AI",
@@ -210,18 +190,6 @@ window.PODCASTS = {
    "zone": "France",
    "categorie": "Travail & emploi",
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
-  },
-  {
-   "titre": "Nabaztag : le lapin connecté arrivé trop tôt | Un moment d'égarement - Laurent Guérin",
-   "lien": "https://podcast.ausha.co/trench-tech/nabaztag-le-lapin-connecte-arrive-trop-tot-un-moment-d-egarement-laurent-guerin",
-   "audio": "https://audio.ausha.co/Bnxj1IqN2aE7.mp3?t=1796670476",
-   "date": "2026-12-08T05:00:00.000Z",
-   "duree": "4 min",
-   "resume": "Un lapin connecté qui lit tes mails, la météo et les messages de tes amis… en 2005, quand 6 foyers sur 10 n'avaient pas Internet. Retour sur le Nabaztag, l'objet génial qui voulait tout faire et n'a rien réussi. Visionnaire ou crétin ? Peut-être les deux. Un…",
-   "podcast": "Trench Tech",
-   "zone": "France",
-   "categorie": "Éthique & société",
-   "image": "https://image.ausha.co/iXUV3s2qyL939s6tSphK2lHBtaJDbLuWTgyMccjJ_1400x1400.jpeg?t=1656516192"
   },
   {
    "titre": "Can Muse Replace The iPhone?, Google’s Back (Again), Tesla & SpaceX Fall Out",
@@ -332,18 +300,6 @@ window.PODCASTS = {
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
-   "titre": "DÉBRIEF - Le plan de la France pour son iA de défense en 5 minutes | Bertrand Rondepierre",
-   "lien": "https://podcast.ausha.co/trench-tech/debrief-le-plan-de-la-france-pour-son-ia-de-defense-en-5-minutes-bertrand-rondepierre",
-   "audio": "https://audio.ausha.co/owepafGAQre5.mp3?t=1796161211",
-   "date": "2026-12-03T05:45:00.000Z",
-   "duree": "5 min",
-   "resume": "Human in the loop ou on the loop : face à une iA qui va plus vite que nous, l'humain doit-il rester dans la boucle ou passer au-dessus ? 🎧 L'épisode complet avec Bertrand Rondepierre, le monsieur iA des armées françaises…",
-   "podcast": "Trench Tech",
-   "zone": "France",
-   "categorie": "Éthique & société",
-   "image": "https://image.ausha.co/iXUV3s2qyL939s6tSphK2lHBtaJDbLuWTgyMccjJ_1400x1400.jpeg?t=1656516192"
-  },
-  {
    "titre": "Jensen Huang Goes To Washington — With Josh Rogin",
    "lien": "",
    "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP7845552671.mp3",
@@ -366,18 +322,6 @@ window.PODCASTS = {
    "zone": "France",
    "categorie": "IA & business",
    "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
-  },
-  {
-   "titre": "Éloge de l'ignorance | Philo Tech - Emmanuel Goffi",
-   "lien": "https://podcast.ausha.co/trench-tech/eloge-de-l-ignorance-philo-tech-emmanuel-goffi",
-   "audio": "https://audio.ausha.co/b3M9Ziv1z207.mp3?t=1794859179",
-   "date": "2026-12-01T05:45:00.000Z",
-   "duree": "4 min",
-   "resume": "Nous baignons dans une noosphère saturée de données, mais recevoir n’est pas comprendre : sans le travail de croiser, trier et inférer, on empile sans jamais construire de connaissance. Dans ce monde où ne pas savoir est devenu socialement inacceptable,…",
-   "podcast": "Trench Tech",
-   "zone": "France",
-   "categorie": "Éthique & société",
-   "image": "https://image.ausha.co/iXUV3s2qyL939s6tSphK2lHBtaJDbLuWTgyMccjJ_1400x1400.jpeg?t=1656516192"
   },
   {
    "titre": "#56 Ce que l’IA change dans le métier d’historien - avec Géraud Létang",
@@ -414,18 +358,6 @@ window.PODCASTS = {
    "zone": "International",
    "categorie": "Musique & IA",
    "image": "https://media.rss.com/music-business-worldwide/podcast_cover.jpg"
-  },
-  {
-   "titre": "ROBOTS TUEURS : la France prépare son unité de combat autonome | Bertrand Rondepierre",
-   "lien": "https://podcast.ausha.co/trench-tech/robots-tueurs-la-france-prepare-son-unite-de-combat-autonome-bertrand-rondepierre",
-   "audio": "https://audio.ausha.co/yekeXcvnk2Ye.mp3?t=1795652958",
-   "date": "2026-11-26T05:00:00.000Z",
-   "duree": "1 h 07",
-   "resume": "iA et guerre : la France construit son armée de robots autonomes. Robots tueurs, essaims de drones : demain, des soldats mourront-ils encore au combat, ou fera-t-on la guerre entre robots ? Bertrand Rondepierre dirige l'AMIAD, l'Agence ministérielle pour l'iA…",
-   "podcast": "Trench Tech",
-   "zone": "France",
-   "categorie": "Éthique & société",
-   "image": "https://image.ausha.co/iXUV3s2qyL939s6tSphK2lHBtaJDbLuWTgyMccjJ_1400x1400.jpeg?t=1656516192"
   },
   {
    "titre": "The brain helped us build AI. Now AI is explaining the brain.",
