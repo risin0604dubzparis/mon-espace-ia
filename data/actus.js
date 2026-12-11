@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-11T13:04:40.925Z",
+ "miseAJour": "2026-12-11T13:16:07.075Z",
  "articles": [
   {
    "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
@@ -23,6 +23,14 @@ window.ACTUS = {
    "date": "2026-12-11T11:54:00.000Z",
    "resume": "La Commission européenne a désigné Amazon et Microsoft, pour AWS et Azure, contrôleurs d'accès au titre du DMA le 8 décembre 2026 ; les deux groupes ont jusqu'en juin 2027 pour respecter des obligations sur les données…",
    "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "\"Un pistolet sur la tempe\": les Etats-Unis veulent forcer leurs alliés à appliquer les restrictions sur les puces qu'ils imposent à la Chine, au nom de leur souveraineté, les acteurs européens tentent de faire barrage",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/un-pistolet-sur-la-tempe-les-etats-unis-veulent-forcer-leurs-allies-a-appliquer-les-restrictions-sur-les-puces-qu-ils-imposent-a-la-chine-au-nom-de-leur-souverainete-les-acteurs-europeens-tentent-de-faire-barrage_AN-202612110479.html",
+   "date": "2026-12-11T11:45:58.000Z",
+   "resume": "Washington veut contraindre les entreprises étrangères à appliquer ses contrôles à l’exportation vers la Chine, y compris lorsqu’elles ne sont pas américaines. Une perspective qui inquiète particulièrement les Pays-Bas,…",
+   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -806,14 +814,6 @@ window.ACTUS = {
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/on-en-a-trop-on-n-en-veut-plus-de-l-irlande-a-la-france-la-fronde-des-riverains-contre-les-data-centers-geants-prend-de-l-ampleur_AD-202612090338.html",
    "date": "2026-12-09T08:58:53.000Z",
    "resume": "De l'Irlande à la Finlande, en passant par la France et l'Allemagne, les projets de centres de données suscitent une opposition croissante. En cause? Leur consommation massive d'électricité et d'eau, les nuisances pour…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "La sécurité des mineurs doit devenir \"une exigence dès la conception des technologies\": un rapport de la Fondation de l'enfance alerte sur une explosion sans précédent de contenus pédopornographiques générés par IA",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/la-securite-des-mineurs-doit-devenir-une-exigence-des-la-conception-des-technologies-un-rapport-de-la-fondation-de-l-enfance-alerte-sur-une-explosion-sans-precedent-de-contenus-pedopornographiques-generes-par-ia_AD-202612080774.html",
-   "date": "2026-12-08T18:23:17.000Z",
-   "resume": "Dans un rapport publié ce 8 décembre, la Fondation pour l'enfance dénonce l'utilisation d'outils d'IA plus performants et accessibles, notamment par des mineurs. Une démocratisation d'outils puissants qui a abouti à une…",
    "source": "BFM Tech",
    "zone": "France"
   },

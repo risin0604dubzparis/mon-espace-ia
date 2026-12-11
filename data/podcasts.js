@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-11T13:04:40.925Z",
+ "miseAJour": "2026-12-11T13:16:07.075Z",
  "podcasts": [
   {
    "nom": "Comptoir IA",
