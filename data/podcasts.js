@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-11T12:50:53.186Z",
+ "miseAJour": "2026-12-11T13:00:45.061Z",
  "podcasts": [
   {
    "nom": "Comptoir IA",
@@ -414,18 +414,6 @@ window.PODCASTS = {
    "zone": "International",
    "categorie": "Musique & IA",
    "image": "https://media.rss.com/music-business-worldwide/podcast_cover.jpg"
-  },
-  {
-   "titre": "How A.I. Is Transforming Mathematics",
-   "lien": "https://www.nytimes.com/column/hard-fork",
-   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/912177c1-4ce9-4a8d-81e7-af816ca8a851/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=912177c1-4ce9-4a8d-81e7-af816ca8a851&feed=6HKOhNgS",
-   "date": "2026-11-27T11:00:00.000Z",
-   "duree": "38 min",
-   "resume": "Terence Tao is one of the world’s leading mathematicians, and is watching — along with the rest of us — as artificial intelligence transforms his field. He joins Max this week to explain what he’s been seeing. An interview with the mathematician Terence Tao,…",
-   "podcast": "Hard Fork",
-   "zone": "International",
-   "categorie": "Tech & société",
-   "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
   },
   {
    "titre": "ROBOTS TUEURS : la France prépare son unité de combat autonome | Bertrand Rondepierre",
