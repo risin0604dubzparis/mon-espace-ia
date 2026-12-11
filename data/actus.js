@@ -1,13 +1,37 @@
 window.ACTUS = {
- "miseAJour": "2026-12-11T18:14:43.710Z",
+ "miseAJour": "2026-12-11T23:54:24.785Z",
  "articles": [
   {
-   "titre": "Ils peuvent conserver des informations pendant 500 ans et sont faciles à consulter: face aux cybermenaces, les microfilms font leur retour, portés par un acteur historique, Kodak",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ils-peuvent-conserver-des-informations-pendant-500-ans-et-sont-faciles-a-consulter-face-aux-cybermenaces-les-microfilms-font-leur-retour-portes-par-un-acteur-historique-kodak_AV-202612110704.html",
-   "date": "2026-12-11T17:32:35.000Z",
-   "resume": "Arrêtée en 2023, la production de microfilms a finalement repris chez Kodak. Sa durée de conservation longue durée et son caractère analogique font de ce support une solution sûre pour stocker des données sensibles en…",
-   "source": "BFM Tech",
-   "zone": "France"
+   "titre": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "date": "2026-12-11T23:13:05.000Z",
+   "resume": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "lien": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "date": "2026-12-11T20:57:05.000Z",
+   "resume": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Introducing GPT‑6.3 Astra",
+   "lien": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "date": "2026-12-11T19:00:00.000Z",
+   "resume": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "date": "2026-12-11T19:00:00.000Z",
+   "resume": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into…",
+   "source": "The Verge",
+   "zone": "International"
   },
   {
    "titre": "Google améliore son outil gratuit pour distinguer les vraies photos des images générées par IA",
@@ -53,7 +77,7 @@ window.ACTUS = {
    "titre": "Jensen Huang had another bad day in Congress",
    "lien": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
    "date": "2026-12-11T15:59:27.000Z",
-   "resume": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "resume": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -253,7 +277,7 @@ window.ACTUS = {
    "titre": "Nvidia’s stock gives back its Huang bump entirely",
    "lien": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
    "date": "2026-12-11T00:55:42.000Z",
-   "resume": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "resume": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -442,22 +466,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Meet the man who designed Anthropic’s wild corporate structure",
-   "lien": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-   "date": "2026-12-10T15:00:00.000Z",
-   "resume": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "lien": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "date": "2026-12-10T14:58:02.000Z",
-   "resume": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Datacenters IA : le MIT mesure une pollution 19 fois supérieure aux niveaux attendus",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus",
    "date": "2026-12-10T14:41:46.000Z",
@@ -503,14 +511,6 @@ window.ACTUS = {
    "date": "2026-12-10T14:00:00.000Z",
    "resume": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
    "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "I wore Google’s trendy new AI glasses for a week",
-   "lien": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-   "date": "2026-12-10T14:00:00.000Z",
-   "resume": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few…",
-   "source": "The Verge",
    "zone": "International"
   },
   {
@@ -858,6 +858,14 @@ window.ACTUS = {
    "zone": "International"
   },
   {
+   "titre": "\"On en a trop. On n'en veut plus\": de l'Irlande à la France, la fronde des riverains contre les data centers géants prend de l'ampleur",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/on-en-a-trop-on-n-en-veut-plus-de-l-irlande-a-la-france-la-fronde-des-riverains-contre-les-data-centers-geants-prend-de-l-ampleur_AD-202612090338.html",
+   "date": "2026-12-09T08:58:53.000Z",
+   "resume": "De l'Irlande à la Finlande, en passant par la France et l'Allemagne, les projets de centres de données suscitent une opposition croissante. En cause? Leur consommation massive d'électricité et d'eau, les nuisances pour…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
    "titre": "Scaling a coordinated response to critical vulnerabilities",
    "lien": "https://openai.com/index/vulnerability-response-with-ai",
    "date": "2026-12-08T18:00:00.000Z",
@@ -959,14 +967,6 @@ window.ACTUS = {
    "date": "2026-12-05T12:00:00.000Z",
    "resume": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to…",
    "source": "Anthropic",
-   "zone": "International"
-  },
-  {
-   "titre": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "date": "2026-12-05T09:00:00.000Z",
-   "resume": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "source": "OpenAI",
    "zone": "International"
   },
   {

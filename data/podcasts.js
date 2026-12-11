@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-11T18:14:43.710Z",
+ "miseAJour": "2026-12-11T23:54:24.785Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "An AI Pause Is Becoming a Real Possibility",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131197672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439130571-44100-2-93e796f7e52048.mp3",
+   "date": "2026-12-11T22:03:58.000Z",
+   "duree": "23 min",
+   "resume": "The debate over an AI pause is moving into the specifics of how one might actually work. NLW explores proposals from Anthropic and OpenAI, the shifting attitudes of Silicon Valley accelerationists and why conventional wisdom about China’s willingness to slow…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "L’AFTER : La French Tech humiliée, l’Europe à la traîne, la Chine domine la robotique !",
    "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/l-after-la-french-tech-humiliee-l-europe-a-la-traine-la-chine-domine-la-robotique",
@@ -550,19 +563,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 5697,
    "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg"
-  },
-  {
-   "titre": "15 Ways to Do More With AI Right Now",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-Ways-to-Do-More-With-AI-Right-Now-e3tlprq",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/130786618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F438557751-44100-2-b977877432cd28.mp3",
-   "date": "2026-12-06T14:23:06.000Z",
-   "duree": "25 min",
-   "resume": "A task you gave up on two model releases ago might be worth another shot today. NLW shares 15 ways to get more out of AI at work, from checking what your agent actually knows about your projects to turning a year-end report into an interactive website. He…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "#583 - Tom Laperche - Skippeur - 6 jours et demi en état de flow pour pulvériser le record de la Route du Rhum",
