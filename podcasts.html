@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podcasts · Mon espace IA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="avec-lecteur">
+
+  <header class="entete">
+    <div class="entete-contenu">
+      <a href="index.html" class="logo">Mon espace <span>IA</span></a>
+      <nav class="menu">
+        <a href="index.html">Accueil</a>
+        <a href="actus.html">Actus</a>
+        <a href="podcasts.html" class="actif">Podcasts</a>
+        <a href="formation.html">Formation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>🎧 Podcasts</h1>
+    <p class="sous-titre">
+      Les derniers épisodes de podcasts IA et business, à écouter directement ici.
+      <span id="date-mise-a-jour" class="mise-a-jour"></span>
+    </p>
+
+    <!-- Les podcasts suivis (cliquer sur une pochette = voir ses épisodes) -->
+    <div id="grille-podcasts" class="grille-podcasts"></div>
+
+    <!-- Les filtres -->
+    <div class="filtres carte">
+      <div class="filtres-ligne" id="filtres-zone"></div>
+      <div class="filtres-ligne" id="filtres-categorie"></div>
+      <label class="case-option"><input type="checkbox" id="masquer-ecoutes"> Masquer les épisodes déjà écoutés</label>
+    </div>
+
+    <p id="compteur" class="compteur"></p>
+
+    <!-- La liste des épisodes est remplie automatiquement par js/podcasts.js -->
+    <div id="liste-episodes" class="liste-articles"></div>
+  </main>
+
+  <footer class="pied">
+    Mon espace IA · fait avec curiosité
+  </footer>
+
+  <!-- Le lecteur audio, en bas de l'écran -->
+  <div id="lecteur" class="lecteur" hidden>
+    <img id="lecteur-image" class="lecteur-image" alt="">
+    <div class="lecteur-texte">
+      <div id="lecteur-podcast" class="lecteur-podcast"></div>
+      <div id="lecteur-titre" class="lecteur-titre"></div>
+    </div>
+    <audio id="audio" controls preload="none"></audio>
+    <button id="lecteur-fermer" class="retirer-favori" title="Fermer le lecteur">✕</button>
+  </div>
+
+  <script src="data/podcasts.js"></script>
+  <script src="js/podcasts.js"></script>
+</body>
+</html>

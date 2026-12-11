@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actus · Mon espace IA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="entete">
+    <div class="entete-contenu">
+      <a href="index.html" class="logo">Mon espace <span>IA</span></a>
+      <nav class="menu">
+        <a href="index.html">Accueil</a>
+        <a href="actus.html" class="actif">Actus</a>
+        <a href="podcasts.html">Podcasts</a>
+        <a href="formation.html">Formation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>📰 Actus</h1>
+    <p class="sous-titre">
+      Les enjeux et l'actualité de l'IA, mis à jour automatiquement.
+      <span id="date-mise-a-jour" class="mise-a-jour"></span>
+    </p>
+
+    <!-- Encart "En bref" : le résumé de la journée (rempli par js/actus.js) -->
+    <section id="en-bref" class="en-bref carte"></section>
+
+    <!-- Encart "Mes favoris" (rempli par js/actus.js) -->
+    <section id="favoris" class="favoris"></section>
+
+    <!-- Les filtres -->
+    <div class="filtres carte">
+      <input type="search" id="recherche" class="recherche" placeholder="🔍 Rechercher un mot (ex. : Claude, emploi, AI Act…)">
+      <div class="filtres-ligne" id="filtres-zone"></div>
+      <div class="filtres-ligne" id="filtres-source"></div>
+    </div>
+
+    <p id="compteur" class="compteur"></p>
+
+    <!-- La liste des articles est remplie automatiquement par js/actus.js -->
+    <div id="liste-articles" class="liste-articles"></div>
+
+    <div class="centre">
+      <button id="voir-plus" class="bouton">Voir plus d'articles</button>
+    </div>
+  </main>
+
+  <footer class="pied">
+    Mon espace IA · fait avec curiosité
+  </footer>
+
+  <script src="data/actus.js"></script>
+  <script src="js/actus.js"></script>
+</body>
+</html>

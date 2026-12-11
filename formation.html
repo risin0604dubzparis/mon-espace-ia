@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formation · Mon espace IA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="entete">
+    <div class="entete-contenu">
+      <a href="index.html" class="logo">Mon espace <span>IA</span></a>
+      <nav class="menu">
+        <a href="index.html">Accueil</a>
+        <a href="actus.html">Actus</a>
+        <a href="podcasts.html">Podcasts</a>
+        <a href="formation.html" class="actif">Formation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>🎓 Formation</h1>
+    <p class="sous-titre">
+      Des cours gratuits, des lectures et des exercices, à cocher au fur et à mesure. Tes coches restent enregistrées dans ton navigateur.
+    </p>
+
+    <!-- Barre de progression -->
+    <div class="progression carte">
+      <div class="progression-haut">
+        <strong>Ma progression</strong>
+        <span id="progression-texte"></span>
+      </div>
+      <div class="progression-fond">
+        <div class="progression-barre" id="progression-barre"></div>
+      </div>
+      <p id="progression-message" class="progression-message"></p>
+    </div>
+
+    <!-- Les nouveautés repérées par le robot (remplies par js/formation.js) -->
+    <section id="nouveautes" class="theme nouveautes"></section>
+
+    <!-- La liste des cours est remplie automatiquement par js/formation.js -->
+    <div id="liste-themes"></div>
+  </main>
+
+  <footer class="pied">
+    Mon espace IA · fait avec curiosité
+  </footer>
+
+  <script src="data/nouveautes.js"></script>
+  <script src="js/cours.js"></script>
+  <script src="js/formation.js"></script>
+</body>
+</html>

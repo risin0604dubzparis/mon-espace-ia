@@ -1,0 +1,59 @@
+# =========================================================
+# LE RÉVEIL DU ROBOT
+# Ce fichier dit à GitHub, 4 fois par jour (et à chaque modification du site) :
+#   1) de lancer le robot (scripts/actualiser.mjs),
+#   2) d'enregistrer les nouveaux articles et nouveautés,
+#   3) de publier le site à jour sur GitHub Pages.
+# =========================================================
+
+name: Actualiser et publier le site
+
+on:
+  schedule:
+    - cron: "0 5,11,17,23 * * *"   # 4 fois par jour (heures UTC)
+  push:
+    branches: [main]               # à chaque modification du site
+  workflow_dispatch:               # bouton "Run workflow" pour le lancer à la main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  actualiser-et-publier:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - name: Récupérer le site
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Lancer le robot
+        run: node scripts/actualiser.mjs
+
+      - name: Enregistrer les nouveautés
+        run: |
+          git config user.name "robot-actus"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || (git commit -m "Mise à jour automatique des actus" && git push)
+
+      - name: Préparer la publication
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Publier sur GitHub Pages
+        id: publication
+        uses: actions/deploy-pages@v4
