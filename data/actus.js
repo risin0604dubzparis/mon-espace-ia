@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-11T13:23:36.443Z",
+ "miseAJour": "2026-12-11T13:24:30.788Z",
  "articles": [
   {
    "titre": "Meta’s Muse Charm is a little too cute",
