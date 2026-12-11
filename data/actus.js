@@ -1,6 +1,94 @@
 window.ACTUS = {
- "miseAJour": "2026-12-11T13:24:30.788Z",
+ "miseAJour": "2026-12-11T18:14:43.710Z",
  "articles": [
+  {
+   "titre": "Ils peuvent conserver des informations pendant 500 ans et sont faciles à consulter: face aux cybermenaces, les microfilms font leur retour, portés par un acteur historique, Kodak",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ils-peuvent-conserver-des-informations-pendant-500-ans-et-sont-faciles-a-consulter-face-aux-cybermenaces-les-microfilms-font-leur-retour-portes-par-un-acteur-historique-kodak_AV-202612110704.html",
+   "date": "2026-12-11T17:32:35.000Z",
+   "resume": "Arrêtée en 2023, la production de microfilms a finalement repris chez Kodak. Sa durée de conservation longue durée et son caractère analogique font de ce support une solution sûre pour stocker des données sensibles en…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Google améliore son outil gratuit pour distinguer les vraies photos des images générées par IA",
+   "lien": "https://siecledigital.fr/2026/12/11/google-ameliore-son-outil-gratuit-pour-distinguer-les-vraies-photos-des-images-generees-par-ia/",
+   "date": "2026-12-11T16:20:33.000Z",
+   "resume": "Alors que les images générées par IA envahissent les sites internet et les réseaux sociaux, Google vient d’élargir les capacités de son outil de détection. Google met à jour son outil de détection SynthID Detector Si…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Anthropic estime que l’IA pourrait surpasser les meilleurs experts humains dans la plupart des disciplines dès 2028",
+   "lien": "https://siecledigital.fr/2026/12/11/anthropic-estime-que-lia-pourrait-surpasser-les-meilleurs-experts-humains-dans-la-plupart-des-disciplines-des-2028/",
+   "date": "2026-12-11T16:14:37.000Z",
+   "resume": "Alors que les modèles d’intelligence artificielle ne cessent de se perfectionner, des chercheurs d’Anthropic estiment que ces derniers pourraient être à même de surpasser les meilleurs experts humains dans de nombreux…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Plus de dix ans après son échec cuisant, Amazon pourrait revenir sur le marché des smartphones grâce à Alexa",
+   "lien": "https://siecledigital.fr/2026/12/11/plus-de-dix-ans-apres-son-echec-cuisant-amazon-pourrait-revenir-sur-le-marche-des-smartphones-grace-a-alexa/",
+   "date": "2026-12-11T16:10:28.000Z",
+   "resume": "Plus de dix ans après l’échec de son smartphone, Amazon réfléchit au développement de nouveaux appareils mobiles qui, cette fois, intégreraient Alexa en tant qu’assistant IA. Amazon travaille sur le développement…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "lien": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "date": "2026-12-11T16:10:27.000Z",
+   "resume": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "lien": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "date": "2026-12-11T16:05:06.000Z",
+   "resume": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI…",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Jensen Huang had another bad day in Congress",
+   "lien": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "date": "2026-12-11T15:59:27.000Z",
+   "resume": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "The minimalist phones are starting to figure it out",
+   "lien": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+   "date": "2026-12-11T15:00:00.000Z",
+   "resume": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Easing power grid congestion",
+   "lien": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "date": "2026-12-11T14:59:34.000Z",
+   "resume": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "source": "Google DeepMind",
+   "zone": "International"
+  },
+  {
+   "titre": "\"Leboncoin doit devenir la plateforme préférée des agents IA\"",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560199-nous-voulons-que-leboncoin-devienne-la-plateforme-preferee-des-agents-ia/",
+   "date": "2026-12-11T14:52:08.000Z",
+   "resume": "Leboncoin est désormais accessible depuis Dots, l'assistant personnel d'OpenAI, et Muse, celui de Meta. Benjamin Retourné, son chief product officer, explique au JDN comment fonctionne le serveur MCP qui ouvre les 96…",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
+   "date": "2026-12-11T14:13:18.000Z",
+   "resume": "Anthropic revoit son évaluation des risques liés à l'automatisation de la recherche en intelligence artificielle. Alors que ses modèles participent de plus en plus à la conception de leurs successeurs, son CEO, Dario…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
   {
    "titre": "Meta’s Muse Charm is a little too cute",
    "lien": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
@@ -10,7 +98,7 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Elizabeth Warren is sharpening her knives for AI industry",
+   "titre": "Elizabeth Warren is sharpening her knives for the AI industry",
    "lien": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
    "date": "2026-12-11T13:00:00.000Z",
    "resume": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able…",
@@ -77,7 +165,7 @@ window.ACTUS = {
    "titre": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
    "lien": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-11T10:23:55.000Z",
-   "resume": "IN THE LOOP · La rédaction · 11/12/2026 Accès réservé — consultez les conditions sur FrenchWeb La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter…",
+   "resume": "IN THE LOOP · La rédaction · 11/12/2026 La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre…",
    "source": "FrenchWeb",
    "zone": "France"
   },
@@ -167,6 +255,14 @@ window.ACTUS = {
    "date": "2026-12-11T00:55:42.000Z",
    "resume": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
    "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "lien": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "date": "2026-12-11T00:00:00.000Z",
+   "resume": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -450,14 +546,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "lien": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "date": "2026-12-10T13:00:00.000Z",
-   "resume": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Les agents d'IA n'ont pas inventé le « neuralese » dont parle Microsoft",
    "lien": "https://www.actuia.com/actualite/les-agents-dia-nont-pas-invente-le-neuralese-dont-parle-microsoft/",
    "date": "2026-12-10T12:08:00.000Z",
@@ -576,30 +664,6 @@ window.ACTUS = {
    "resume": "Alors que 16% des électeurs ont eu recours à l'IA pour choisir leur maire lors des municipales, 42% pourraient le faire pour arrêter leur choix sur un candidat lors de l'élection présidentielle, selon une étude.",
    "source": "BFM Tech",
    "zone": "France"
-  },
-  {
-   "titre": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "lien": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-   "date": "2026-12-10T02:00:00.000Z",
-   "resume": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Nvidia just issued a slew of new warnings about problems with its business",
-   "lien": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "date": "2026-12-10T00:38:14.000Z",
-   "resume": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "date": "2026-12-09T23:19:04.000Z",
-   "resume": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "Try your Google AI Ultra plan in eligible coding agents",
@@ -730,14 +794,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
-   "date": "2026-12-09T10:50:17.000Z",
-   "resume": "Selon une étude publiée le 9 décembre par la Banque centrale européenne, 56 % des actifs utilisant l'intelligence artificielle au travail déclarent accroître leur production, tandis que 47 % constatent une amélioration…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "A l'heure de l'intelligence artificielle, la singularité devient le nouveau luxe",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1559969-a-l-heure-de-l-intelligence-artificielle-la-singularite-devient-le-nouveau-luxe/",
    "date": "2026-12-09T10:37:42.000Z",
@@ -778,14 +834,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Votre entreprise est-elle citée par les IA ? Google et Bing commencent à vous le dire",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560015-votre-entreprise-est-elle-citee-par-les-ia-google-et-bing-commencent-a-vous-le-dire/",
-   "date": "2026-12-09T10:36:24.000Z",
-   "resume": "Les outils gratuits de Google et de Bing montrent déjà une partie de votre visibilité dans les réponses des IA. Peu de PME les ouvrent. Voici quoi y regarder.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "TRAME LABS lève 3,4 millions d’euros pour que les directions financières puissent vérifier les chiffres de leurs outils IA",
    "lien": "https://www.frenchweb.fr/trame-labs-leve-3-4-millions-d-euros-pour-que-les-directions-financieres-puissent-verifier-les-chiffres-de-leurs-outils-ia/900000106?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-09T09:48:48.000Z",
@@ -808,14 +856,6 @@ window.ACTUS = {
    "resume": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
    "source": "OpenAI",
    "zone": "International"
-  },
-  {
-   "titre": "\"On en a trop. On n'en veut plus\": de l'Irlande à la France, la fronde des riverains contre les data centers géants prend de l'ampleur",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/on-en-a-trop-on-n-en-veut-plus-de-l-irlande-a-la-france-la-fronde-des-riverains-contre-les-data-centers-geants-prend-de-l-ampleur_AD-202612090338.html",
-   "date": "2026-12-09T08:58:53.000Z",
-   "resume": "De l'Irlande à la Finlande, en passant par la France et l'Allemagne, les projets de centres de données suscitent une opposition croissante. En cause? Leur consommation massive d'électricité et d'eau, les nuisances pour…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "Scaling a coordinated response to critical vulnerabilities",
@@ -854,30 +894,6 @@ window.ACTUS = {
    "lien": "https://siecledigital.fr/2026/12/08/muse-arrive-en-europe-quelles-taches-peut-on-confier-au-nouvel-agent-ia-de-meta/",
    "date": "2026-12-08T16:17:17.000Z",
    "resume": "Déjà disponible aux États-Unis, l’agent IA de Meta, Muse, arrive enfin en Europe. Un véritable assistant autonome capable de réaliser de nombreuses tâches différentes à votre place. Muse est enfin disponible en Europe…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Sur LinkedIn, plus de quatre publications sur dix seraient désormais générées par IA",
-   "lien": "https://siecledigital.fr/2026/12/08/sur-linkedin-plus-de-quatre-publications-sur-dix-seraient-desormais-generees-par-ia/",
-   "date": "2026-12-08T16:14:07.000Z",
-   "resume": "Alors que certains sont agacés par les images générées par IA qui fleurissent sur les marchés de Noël, d’autres se lassent de LinkedIn à cause de la multiplication des contenus générés par l’intelligence artificielle.…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Microsoft craint que l’IA échappe au contrôle humain et appelle Washington à agir rapidement",
-   "lien": "https://siecledigital.fr/2026/12/08/microsoft-craint-que-lia-echappe-au-controle-humain-et-appelle-washington-a-agir-rapidement/",
-   "date": "2026-12-08T16:05:57.000Z",
-   "resume": "Alors que de nombreux pays s’inquiètent des risques liés au développement de l’IA, c’est au tour du président de Microsoft de tirer la sonnette d’alarme. Ce dernier appelle Washington à agir rapidement. Le président de…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Face à l’essor des agents IA, Apple pourrait lancer une toute nouvelle version de son App Store",
-   "lien": "https://siecledigital.fr/2026/12/07/face-a-lessor-des-agents-ia-apple-pourrait-lancer-une-toute-nouvelle-version-de-son-app-store/",
-   "date": "2026-12-08T16:01:09.000Z",
-   "resume": "Apple pourrait faire évoluer son App Store pour permettre aux développeurs d’y proposer des agents IA. Apple envisage la création d’un nouvel App Store Ces derniers mois, les agents IA se sont multipliés. Un phénomène…",
    "source": "Siècle Digital",
    "zone": "France"
   },
@@ -950,14 +966,6 @@ window.ACTUS = {
    "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "date": "2026-12-05T09:00:00.000Z",
    "resume": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Expanding AI access for California’s public servants",
-   "lien": "https://openai.com/index/expanding-ai-access-california-government",
-   "date": "2026-12-04T16:00:00.000Z",
-   "resume": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -1078,14 +1086,6 @@ window.ACTUS = {
    "lien": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
    "date": "2026-11-12T18:00:50.000Z",
    "resume": "",
-   "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "lien": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "date": "2026-11-11T15:00:15.000Z",
-   "resume": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
    "source": "Google DeepMind",
    "zone": "International"
   },

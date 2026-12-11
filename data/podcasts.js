@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-11T13:24:30.788Z",
+ "miseAJour": "2026-12-11T18:14:43.710Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "L’AFTER : La French Tech humiliée, l’Europe à la traîne, la Chine domine la robotique !",
+   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/l-after-la-french-tech-humiliee-l-europe-a-la-traine-la-chine-domine-la-robotique",
+   "audio": "https://audio.ausha.co/gkNpMtKD0ZRY.mp3?t=1797010171",
+   "date": "2026-12-11T18:00:00.000Z",
+   "duree": "2 h 04",
+   "resume": "« France is irrelevant. » Anduril, Palantir et Stripe bousculent la French Tech. Au-delà du French bashing, pourquoi la France peine-t-elle à faire émerger des champions mondiaux ? Dans cet After, on débat du décrochage technologique français et des batailles…",
+   "podcast": "Silicon Carne",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 505,
+   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
+  },
+  {
+   "titre": "Machines derniers cris et spécialistes à la pointe de la science : immersion dans un hôpital vétérinaire",
+   "lien": "https://shows.acast.com/la-story/episodes/machines-derniers-cris-et-specialistes-a-la-pointe-de-la-sci",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1c1db716994c09b673731a/media.mp3",
+   "date": "2026-12-11T15:58:47.000Z",
+   "duree": "30 min",
+   "resume": "Jeudi 10 décembre était célébré la journée internationale des droits des animaux. Ces derniers prennent une place de plus en plus importante dans les familles, d’où le développement d’une médecine spécialisée. Pour « La Story », le podcast d’actualité des «…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "Microsoft’s AI Warning, Trump’s Ukraine Threat, and Guest Zohran Mamdani",
    "lien": "",
@@ -539,19 +565,6 @@ window.PODCASTS = {
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
-   "titre": "HORS-SÉRIE GOOGLE - IA & Industrie musicale : comment faire rimer créativité et compétitivité ?",
-   "lien": "https://shows.acast.com/la-story/episodes/hors-serie-google-ia-industrie-musicale",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b113c75999d920bf343ce63/media.mp3",
-   "date": "2026-12-06T13:00:00.000Z",
-   "duree": "19 min",
-   "resume": "Après le numérique et le streaming, l’industrie musicale compose avec un nouvel instrument : l’intelligence artificielle. De la création à la production, jusqu’à la promotion, cette technologie transforme en profondeur les usages et les modèles économiques.…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "#583 - Tom Laperche - Skippeur - 6 jours et demi en état de flow pour pulvériser le record de la Route du Rhum",
    "lien": "",
    "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/76562afd-d9bb-4c84-b5c6-ddf079959236.mp3?_=1796227939",
@@ -654,19 +667,6 @@ window.PODCASTS = {
    "categorie": "IA & business",
    "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
-  },
-  {
-   "titre": "Solo Founder à 250M$ : Est-ce vraiment possible ?",
-   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/solo-founder-a-250m-est-ce-vraiment-possible",
-   "audio": "https://audio.ausha.co/GZDzVhAkX14V.mp3?t=1796298741",
-   "date": "2026-12-03T17:00:00.000Z",
-   "duree": "38 min",
-   "resume": "Polsia vaut 250 millions de dollars avec zéro salarié. Un cas qui fait rêver, et qui masque une réalité bien plus dure : 45 % des micro-entrepreneurs français déclarent zéro chiffre d'affaires, et la moyenne plafonne à quelques milliers d'euros par an.…",
-   "podcast": "Silicon Carne",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 505,
-   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
    "titre": "The risk of not taking risks, w/ Acumen’s Jacqueline Novogratz",
