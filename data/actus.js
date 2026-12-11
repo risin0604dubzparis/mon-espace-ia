@@ -1,22 +1,6 @@
 window.ACTUS = {
- "miseAJour": "2026-12-11T13:00:45.061Z",
+ "miseAJour": "2026-12-11T13:04:40.925Z",
  "articles": [
-  {
-   "titre": "Meta’s Muse Charm is a little too cute",
-   "lien": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-   "date": "2026-12-11T13:00:00.000Z",
-   "resume": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Elizabeth Warren is sharpening her knives for AI industry",
-   "lien": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-   "date": "2026-12-11T13:00:00.000Z",
-   "resume": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able…",
-   "source": "The Verge",
-   "zone": "International"
-  },
   {
    "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
    "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
@@ -79,6 +63,14 @@ window.ACTUS = {
    "date": "2026-12-11T09:45:00.000Z",
    "resume": "Anthropic estime que Model 7, son meilleur modèle, franchit le seuil de R&D automatisée de sa politique de sûreté. Le 10 décembre, elle a fait passer de « faible » à « incertain » le risque de catastrophe lié à…",
    "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "Si le développement de l'IA ne ralentit pas, l'IA a \"plus de 50% de chances\" de dépasser les capacités humaines d'ici fin 2028, met en garde Anthropic",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/si-le-developpement-de-l-ia-ne-ralentit-pas-l-ia-a-plus-de-50-de-chances-de-depasser-les-capacites-humaines-d-ici-fin-2028-met-en-garde-anthropic_AD-202612110368.html",
+   "date": "2026-12-11T09:17:41.000Z",
+   "resume": "Des économistes d'Anthropic alertent dans une étude sur le fait que l'intelligence artificielle pourrait dépasser les humains dans plusieurs domaines d'ici fin 2028. De la médecine à la conception de puces, en passant…",
+   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -594,11 +586,27 @@ window.ACTUS = {
    "zone": "International"
   },
   {
+   "titre": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+   "lien": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+   "date": "2026-12-09T18:20:18.000Z",
+   "resume": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
    "titre": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
    "lien": "https://openai.com/index/violence-interventions-in-chatgpt",
    "date": "2026-12-09T18:00:00.000Z",
    "resume": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
    "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "The transition to post-quantum cryptography is urgent but confusing",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+   "date": "2026-12-09T17:34:17.000Z",
+   "resume": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to…",
+   "source": "The Verge",
    "zone": "International"
   },
   {
@@ -816,14 +824,6 @@ window.ACTUS = {
    "resume": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
    "source": "OpenAI",
    "zone": "International"
-  },
-  {
-   "titre": "Affaire Nvidia: témoignages contradictoires, accord secret avec la Chine et montage pour échapper aux impôts, les révélations se multiplient et la pression monte autour de Jensen Huang à quelques jours d'une nouvelle audition au Congrès américain",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/affaire-nvidia-temoignages-contradictoires-accord-secret-avec-la-chine-et-montage-pour-echapper-aux-impots-les-revelations-se-multiplient-et-la-pression-monte-autour-de-jensen-huang-a-quelques-jours-d-une-nouvelle-audition-au-congres-americain_AD-202612080680.html",
-   "date": "2026-12-08T17:11:48.000Z",
-   "resume": "Alors que Jensen Huang comparaîtra devant une nouvelle commission du Congrès américain, de nouvelles révélations autour de son entreprise et de la vente de puces IA ont émergé. Il a également été contredit à plusieurs…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
