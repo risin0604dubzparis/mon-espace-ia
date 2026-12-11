@@ -1,18 +1,74 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-11T13:18:27.166Z",
+ "miseAJour": "2026-12-11T13:23:36.443Z",
  "podcasts": [
+  {
+   "nom": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "description": "Guy Raz interviews the world’s best-known entrepreneurs to learn how they built their iconic brands. In each episode, founders reveal deep, intimate moments of doubt and failure, and share insights…",
+   "lien": "https://podcasts.voxmedia.com/show/how-i-built-this-with-guy-raz?sid=644861"
+  },
+  {
+   "nom": "Pivot",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 9145,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "description": "With great power, comes great scrutiny. Every Tuesday and Friday, journalist Kara Swisher and NYU Professor Scott Galloway offer sharp, unfiltered insights into the biggest stories in tech, business,…",
+   "lien": "http://nymag.com/pivot"
+  },
+  {
+   "nom": "Acquired",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 5697,
+   "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg",
+   "description": "Every company has a story. Learn the playbooks that built the world’s greatest companies — and how you can apply them.",
+   "lien": "https://acquired.fm"
+  },
   {
    "nom": "Hard Fork",
    "zone": "International",
    "categorie": "Tech & société",
+   "avis": 5598,
    "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed",
    "description": "“Hard Fork” is a show about the future that’s already here. Each week, New York Times journalists explore and make sense of the latest in the rapidly changing world of tech. Subscribe today at…",
    "lien": "https://www.nytimes.com/column/hard-fork"
   },
   {
+   "nom": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg",
+   "description": "On Masters of Scale, iconic business leaders share lessons and strategies that have helped them grow the world's most fascinating companies. Founders, CEOs, and dynamic innovators join candid…",
+   "lien": "http://www.mastersofscale.com"
+  },
+  {
+   "nom": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "description": "Decoder is a show from The Verge about big ideas — and other problems. Verge editor-in-chief Nilay Patel talks to a diverse cast of innovators and policymakers at the frontiers of business and…",
+   "lien": "https://theverge.com"
+  },
+  {
+   "nom": "Sismique",
+   "zone": "France",
+   "categorie": "Tech & société",
+   "avis": 933,
+   "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg",
+   "description": "Notre vivons une époque sismique. Crises écologiques, accélération technologique, bouleversements géopolitiques, culturels et économiques… Les lignes de faille se précisent. Qu'est-ce qui se joue…",
+   "lien": "http://sismique.fr"
+  },
+  {
    "nom": "The AI Daily Brief",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 929,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
    "description": "A daily news analysis show on all things artificial intelligence. NLW looks at AI from multiple angles, from the explosion of creativity brought on by new tools like Midjourney and ChatGPT to the…",
    "lien": "https://aidailybrief.ai/"
@@ -21,6 +77,7 @@ window.PODCASTS = {
    "nom": "Big Technology Podcast",
    "zone": "International",
    "categorie": "Tech & business",
+   "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "description": "The Big Technology Podcast takes you behind the scenes in the tech world featuring interviews with plugged-in insiders and outside agitators. Alex Kantrowitz, a Silicon Valley journalist who's…",
    "lien": "https://www.bigtechnology.com/"
@@ -29,6 +86,7 @@ window.PODCASTS = {
    "nom": "Exponential View",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 608,
    "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed",
    "description": "How will the future unfold? What is the impact of AI and other exponential technologies on business & society? Join Azeem Azhar, founder of Exponential View, on his quest to demistify the era of…",
    "lien": "https://www.exponentialview.co"
@@ -37,22 +95,52 @@ window.PODCASTS = {
    "nom": "Silicon Carne",
    "zone": "France",
    "categorie": "Tech & business",
+   "avis": 505,
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837",
    "description": "Silicon Carne – Le seul talk-show Tech qui parle de la Silicon Valley depuis la Silicon Valley… en français 🇫🇷 🇺🇸 Chaque semaine, Carlos Diaz et sa bande de chroniqueurs décryptent sans langue de…",
    "lien": "https://www.spreaker.com/podcast/silicon-carne-un-peu-de-picante-dans-la-tech--4121375"
   },
   {
+   "nom": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg",
+   "description": "L'actualité racontée clairement et simplement. Chaque jour, la rédaction des Echos apporte son expertise, son vécu et son décryptage des événements. Pour raconter ces histoires, le journaliste…",
+   "lien": "https://www.lesechos.fr/podcasts/la-story"
+  },
+  {
+   "nom": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg",
+   "description": "Nous sommes la moyenne des personnes que nous fréquentons : GDIY est le podcast qui décortique le succès des personnes qui ont fait le grand saut. Que ce soient des entrepreneurs, des sportifs ou…",
+   "lien": "http://www.gdiy.fr"
+  },
+  {
    "nom": "Google DeepMind: The Podcast",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed",
    "description": "Join mathematician and broadcaster Professor Hannah Fry as she goes behind the scenes of the world-leading research lab to uncover the extraordinary ways AI is transforming our world. No hype. No…",
    "lien": "https://deepmind.com/podcast"
   },
   {
+   "nom": "Le RDV Tech",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 171,
+   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg",
+   "description": "On résume chaque semaine tout le monde de la tech. Un podcast pour tous, compréhensible, intéressant et fun ! Dans le RDV Tech, nous traitons des nouveautés et de l’actualité du net, des gadgets et…",
+   "lien": "https://www.rdvtech.fr/"
+  },
+  {
    "nom": "Comptoir IA",
    "zone": "France",
    "categorie": "IA & business",
+   "avis": 130,
    "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg",
    "description": "ChatGPT, Midjourney... Nous assistons à une révolution incroyable avec l'intelligence artificielle générative. ChatGPT est disponible depuis quelques mois mais compte déjà des millions d'utilisateurs…",
    "lien": "https://linktr.ee/nicoguyon"
@@ -61,6 +149,7 @@ window.PODCASTS = {
    "nom": "Music Business Worldwide",
    "zone": "International",
    "categorie": "Musique & IA",
+   "avis": 28,
    "image": "https://media.rss.com/music-business-worldwide/podcast_cover.jpg",
    "description": "Music Business Worldwide (MBW) is the leading information and jobs service for the global music industry. Its regular podcasts, featuring MBW founder Tim Ingham, delve behind the music biz's biggest…",
    "lien": "http://www.musicbizworldwide.com"
@@ -69,6 +158,7 @@ window.PODCASTS = {
    "nom": "IA encore du taf ?!",
    "zone": "France",
    "categorie": "Travail & emploi",
+   "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg",
    "description": "🎙️ IA encore du taf ?! — le podcast qui raconte l’intelligence artificielle à hauteur d’hommes et de femmes et explore ses usages concrets dans le monde du travail. Que change réellement l’IA dans…",
    "lien": "https://shows.acast.com/ia-encore-du-taf"
@@ -77,12 +167,26 @@ window.PODCASTS = {
    "nom": "Music Ally Focus",
    "zone": "International",
    "categorie": "Musique & IA",
+   "avis": 2,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/4766671/4766671-1649925396924-a9bb483a757f1.jpg",
    "description": "Analysing vital music business topics in detail, as they emerge: Joe Sparrow breaks down important stories with expert guests in about 25 minutes. It'll keep you on the cutting edge, and it'll take…",
    "lien": "https://musically.com/"
   }
  ],
  "episodes": [
+  {
+   "titre": "Microsoft’s AI Warning, Trump’s Ukraine Threat, and Guest Zohran Mamdani",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5615500043.mp3",
+   "date": "2026-12-11T11:00:00.000Z",
+   "duree": "1 h 07",
+   "resume": "Kara and Scott dig into Microsoft’s warning that AI is slipping beyond human control, Trump’s threat to cut off aid to Ukraine, and the questions raised by Nvidia’s latest filing. Plus, the Fed hikes interest rates again, and why is everyone talking about…",
+   "podcast": "Pivot",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 9145,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
   {
    "titre": "The Chips at the Center of Everything",
    "lien": "https://www.nytimes.com/column/hard-fork",
@@ -93,6 +197,7 @@ window.PODCASTS = {
    "podcast": "Hard Fork",
    "zone": "International",
    "categorie": "Tech & société",
+   "avis": 5598,
    "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
   },
   {
@@ -105,6 +210,7 @@ window.PODCASTS = {
    "podcast": "The AI Daily Brief",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 929,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
@@ -117,7 +223,73 @@ window.PODCASTS = {
    "podcast": "Silicon Carne",
    "zone": "France",
    "categorie": "Tech & business",
+   "avis": 505,
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
+  },
+  {
+   "titre": "Christine Lagarde, une pionnière à la tête des institutions économiques mondiales",
+   "lien": "https://shows.acast.com/la-story/episodes/christine-lagarde-une-pionniere-a-la-tete-des-institutions-e",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1ac0a2c291d40ae09aa76d/media.mp3",
+   "date": "2026-12-10T15:50:00.000Z",
+   "duree": "30 min",
+   "resume": "PERSONNALITES DE L’ANNE (2/4) - Elle a annoncé cet automne quitter la tête de la BCE et elle prendra celle du forum économique mondial de Davos en mars prochain. Dans « La Story », le podcast d’actualité des « Echos », Margaux Boulte et ses invités dressent…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
+  {
+   "titre": "Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3",
+   "date": "2026-12-10T14:57:00.000Z",
+   "duree": "1 h 21",
+   "resume": "Ric Cabot grew up surrounded by socks. His father opened a hosiery mill in Northfield, Vermont, when Ric was 13, and by the 1990s the family business was making socks for brands like Gap, Banana Republic, and J.Crew. Then, one by one, those customers began…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Meet the man who designed Anthropic’s wild corporate structure",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5098820588.mp3",
+   "date": "2026-12-10T14:43:00.000Z",
+   "duree": "1 h 05",
+   "resume": "My guest today is Noah Feldman, a Harvard constitutional law professor who designed two of the most unusual corporate governance experiments in tech: Facebook's Oversight Board and Anthropic's Long-Term Benefit Trust. Now that Anthropic is public, and in the…",
+   "podcast": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "How Calendly built a $3 billion business on its own terms",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/eb22d299-8e10-4ad4-ae83-af672d4c98ce.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-10T10:00:00.000Z",
+   "duree": "34 min",
+   "resume": "Tope Awotona is the founder and CEO of Calendly, the company that transformed the way people schedule meetings. He talks with host Jeff Berman about betting his savings on an idea, building a business without a traditional Silicon Valley playbook, and finding…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
+  {
+   "titre": "Lady Gaga & Atom Factory: Troy Carter. How a Down-and-Out Manager Built a Global Superstar (2017)",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5177502671.mp3",
+   "date": "2026-12-10T05:00:00.000Z",
+   "duree": "49 min",
+   "resume": "Troy Carter grew up dreaming of becoming a rapper, but discovered he was better at managing musicians. He helped take Lady Gaga from an unknown performer to a global star, helping shape both her music and her brand. Through his company Atom Factory, he then…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "The Quiet Nationalization of AI",
@@ -129,7 +301,21 @@ window.PODCASTS = {
    "podcast": "The AI Daily Brief",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 929,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
+  {
+   "titre": "« Le plaisir, avec les inconvénients en moins » : la tendance des alternatives au sucre",
+   "lien": "https://shows.acast.com/la-story/episodes/le-plaisir-avec-les-inconvenients-en-moins-la-tendance-des",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1973e4f376a841f515ac89/media.mp3",
+   "date": "2026-12-09T15:50:00.000Z",
+   "duree": "29 min",
+   "resume": "La tendance du sans sucre ou du moins sucré se fait une place dans l’agroalimentaire. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et ses invités décryptent ce marché et ses produits. Vous vous informez beaucoup… mais retenez-vous…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
   },
   {
    "titre": "AWS CEO: Open-Source AI Debate, Competing With Nvidia, AI Boom's Sustainability",
@@ -141,7 +327,21 @@ window.PODCASTS = {
    "podcast": "Big Technology Podcast",
    "zone": "International",
    "categorie": "Tech & business",
+   "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "178. Peut-on encore freiner l'IA ? - FLAVIEN CHERVET",
+   "lien": "https://shows.acast.com/sismique/episodes/6b187d85399c9f4997cab03d",
+   "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6b187d85399c9f4997cab03d/media.mp3",
+   "date": "2026-12-09T07:00:00.000Z",
+   "duree": "1 h 50",
+   "resume": "L'IA va-t-elle déjà plus vite que notre capacité à la comprendre ? Et qui décide encore de sa trajectoire ? Recherche, cyber, énergie, guerre : ce qui a changé en quelques mois, et ce que ça déplace dans les rapports de puissance. 👉 Découvrez l'offre…",
+   "podcast": "Sismique",
+   "zone": "France",
+   "categorie": "Tech & société",
+   "avis": 933,
+   "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
   },
   {
    "titre": "Apparently Anthropic Just Solved Math",
@@ -153,6 +353,7 @@ window.PODCASTS = {
    "podcast": "The AI Daily Brief",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 929,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
@@ -165,7 +366,60 @@ window.PODCASTS = {
    "podcast": "Silicon Carne",
    "zone": "France",
    "categorie": "Tech & business",
+   "avis": 505,
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
+  },
+  {
+   "titre": "Comment la brasserie Guinness a rajeuni son image",
+   "lien": "https://shows.acast.com/la-story/episodes/comment-la-brasserie-guinness-a-rajeuni-son-image",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b18105b77818589a1683994/media.mp3",
+   "date": "2026-12-08T15:50:00.000Z",
+   "duree": "18 min",
+   "resume": "La brasserie Guinness, née il y a plus de 250 ans se réinvente alors que le marché de l’alcool souffre. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et Florence Bauchard racontent la relance de cette entreprise. Vous vous informez…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
+  {
+   "titre": "RDV Tech, le Netflix de la tech – RDV Tech",
+   "lien": "https://frenchspin.fr/2026/12/rdv-tech-le-netflix-de-la-tech-rdv-tech/",
+   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b1810bdced573913bba9a9a/media.mp3",
+   "date": "2026-12-08T14:30:00.000Z",
+   "duree": "1 h 20",
+   "resume": "Au programme: Pourquoi le monde du chiffrement panique Jensen Huang rate son grand oral Le reste de l’actualité : Dots & Muse arrivent dans l’UE, FSD dans l’UE, Mathocalypse, Slopaganda… Infos: Animé par Patrick Beja ( Bluesky ) et Laetitia Lamari ( LinkedIn…",
+   "podcast": "Le RDV Tech",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 171,
+   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
+  },
+  {
+   "titre": "Tesla and SpaceX Call It Off, Schumer Eyes Retirement, and Trump’s TikTok Money",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7247674894.mp3",
+   "date": "2026-12-08T11:00:00.000Z",
+   "duree": "57 min",
+   "resume": "Scott and Kara break down the canceled Tesla and SpaceX merger, along with Wall Street’s new (and unpopular) 23/5 trading period. The two also discuss the latest on Jensen Huang, including Attorney General Todd Blanche’s defense of Huang and Nvidia. Then,…",
+   "podcast": "Pivot",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 9145,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "GTA VI, A24, and Hollywood's holiday reckoning, with The Ankler's Janice Min",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/564a7d42-3e95-4fe5-9fb1-97927a04335d.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-08T10:00:00.000Z",
+   "duree": "28 min",
+   "resume": "The most cinematic release of the year may not be a movie. The Ankler CEO, Janice Min, joins Bob Safian to explain why GTA VI's economics dwarf anything the movie business can produce, why Rockstar won't license it to a single studio, and what that says about…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
   },
   {
    "titre": "🏖️ À la plage pendant que ses agents IA travaillent : Julien Talbot et Hermes Agent",
@@ -177,6 +431,7 @@ window.PODCASTS = {
    "podcast": "Comptoir IA",
    "zone": "France",
    "categorie": "IA & business",
+   "avis": 130,
    "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
   },
   {
@@ -189,6 +444,7 @@ window.PODCASTS = {
    "podcast": "IA encore du taf ?!",
    "zone": "France",
    "categorie": "Travail & emploi",
+   "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
   },
   {
@@ -201,6 +457,7 @@ window.PODCASTS = {
    "podcast": "Big Technology Podcast",
    "zone": "International",
    "categorie": "Tech & business",
+   "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
@@ -213,6 +470,7 @@ window.PODCASTS = {
    "podcast": "The AI Daily Brief",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 929,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
@@ -225,7 +483,47 @@ window.PODCASTS = {
    "podcast": "Silicon Carne",
    "zone": "France",
    "categorie": "Tech & business",
+   "avis": 505,
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
+  },
+  {
+   "titre": "Pourquoi tant de Chinois s'installent au Japon ?",
+   "lien": "https://shows.acast.com/la-story/episodes/pourquoi-tant-de-chinois-sinstallent-au-japon",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b16bb66211ae0db4636b1ce/media.mp3",
+   "date": "2026-12-07T15:50:00.000Z",
+   "duree": "23 min",
+   "resume": "En crise démographique, le Japon attire de plus en plus les populations chinoises aisées. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et Yann Rousseau reviennent sur un phénomène qui inquiète au Japon dans un contexte de tensions…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
+  {
+   "titre": "Are tech CEOs dictators?",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9089673059.mp3",
+   "date": "2026-12-07T10:00:00.000Z",
+   "duree": "46 min",
+   "resume": "Hey everybody, it’s Nilay. Decoder is off this week, but we'll be back with new episodes this Thursday, and we’ve got a great run of shows through the end of the year. In the meantime, we wanted to share a conversation from our friends at Vox’s The Gray Area.…",
+   "podcast": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "LEGO",
+   "lien": "https://www.acquired.fm/episodes/lego",
+   "audio": "https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3",
+   "date": "2026-12-07T03:09:48.000Z",
+   "duree": "4 h 01",
+   "resume": "The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the…",
+   "podcast": "Acquired",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 5697,
+   "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg"
   },
   {
    "titre": "15 Ways to Do More With AI Right Now",
@@ -237,7 +535,60 @@ window.PODCASTS = {
    "podcast": "The AI Daily Brief",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 929,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
+  {
+   "titre": "HORS-SÉRIE GOOGLE - IA & Industrie musicale : comment faire rimer créativité et compétitivité ?",
+   "lien": "https://shows.acast.com/la-story/episodes/hors-serie-google-ia-industrie-musicale",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b113c75999d920bf343ce63/media.mp3",
+   "date": "2026-12-06T13:00:00.000Z",
+   "duree": "19 min",
+   "resume": "Après le numérique et le streaming, l’industrie musicale compose avec un nouvel instrument : l’intelligence artificielle. De la création à la production, jusqu’à la promotion, cette technologie transforme en profondeur les usages et les modèles économiques.…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
+  {
+   "titre": "#583 - Tom Laperche - Skippeur - 6 jours et demi en état de flow pour pulvériser le record de la Route du Rhum",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/76562afd-d9bb-4c84-b5c6-ddf079959236.mp3?_=1796227939",
+   "date": "2026-12-06T03:00:00.000Z",
+   "duree": "2 h 18",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY 6 jours, 13 heures, 27 minutes et 40 secondes : c'est le nouveau record de la Route du Rhum, explosé par Tom Laperche début novembre.Seul sur…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "[EXTRAIT] Tom Laperche - Entrer en état de flow et ne plus en ressortir pendant 6 jours",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/15b74d52-a119-45ee-914f-9088afecd919.mp3?_=1796221319",
+   "date": "2026-12-06T02:55:00.000Z",
+   "duree": "10 min",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#583 - Tom Laperche - Skippeur - 6 jours et demi en état de flow pour pulvériser le record de la Route…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2540408302.mp3",
+   "date": "2026-12-05T10:00:00.000Z",
+   "duree": "58 min",
+   "resume": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron, the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real…",
+   "podcast": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Is OpenAI Stuck?, Jensen's Washington Disaster, AI Cybersecurity Madness",
@@ -249,6 +600,7 @@ window.PODCASTS = {
    "podcast": "Big Technology Podcast",
    "zone": "International",
    "categorie": "Tech & business",
+   "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
@@ -261,6 +613,7 @@ window.PODCASTS = {
    "podcast": "Silicon Carne",
    "zone": "France",
    "categorie": "Tech & business",
+   "avis": 505,
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
@@ -273,7 +626,21 @@ window.PODCASTS = {
    "podcast": "Hard Fork",
    "zone": "International",
    "categorie": "Tech & société",
+   "avis": 5598,
    "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
+  },
+  {
+   "titre": "Jensen Huang’s Congressional Grilling, Big Tech’s Encryption Warning, and Warren Buffett’s Legacy",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6926452190.mp3",
+   "date": "2026-12-04T11:00:00.000Z",
+   "duree": "1 h 16",
+   "resume": "Kara and Scott break down Jensen Huang’s testimony on Capitol Hill — what he revealed, the questions left unanswered, and what comes next. Then, they dig into Big Tech sounding the alarm on threats to encryption. Plus, a look back at the lives and legacies of…",
+   "podcast": "Pivot",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 9145,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Reading between the data: AI & economic growth",
@@ -285,6 +652,7 @@ window.PODCASTS = {
    "podcast": "Google DeepMind: The Podcast",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
   },
   {
@@ -297,7 +665,47 @@ window.PODCASTS = {
    "podcast": "Silicon Carne",
    "zone": "France",
    "categorie": "Tech & business",
+   "avis": 505,
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
+  },
+  {
+   "titre": "The risk of not taking risks, w/ Acumen’s Jacqueline Novogratz",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/1ce9a8cb-9612-4355-a4f1-db83f882f143.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-03T10:00:00.000Z",
+   "duree": "35 min",
+   "resume": "Jacqueline Novogratz is the founder and CEO of Acumen, the global organization that fights poverty through patient investment in mission-driven entrepreneurs. She talks with host Jeff Berman about how Acumen’s decades of investing have changed the lives of…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
+  {
+   "titre": "The head of Zocdoc is preparing for a world without websites",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5244985983.mp3",
+   "date": "2026-12-03T10:00:00.000Z",
+   "duree": "1 h 01",
+   "resume": "My guest today is Oliver Kharraz, the CEO of Zocdoc. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation…",
+   "podcast": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8553671103.mp3",
+   "date": "2026-12-03T05:00:00.000Z",
+   "duree": "1 h 00",
+   "resume": "Kathleen King began selling homemade cookies at her family’s Long Island farm stand when she was 11. She went on to open her own bakery and supply gourmet shops in Manhattan. After nearly twenty years, she brought in two partners, hoping to grow the business…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Jensen Huang Goes To Washington — With Josh Rogin",
@@ -309,7 +717,73 @@ window.PODCASTS = {
    "podcast": "Big Technology Podcast",
    "zone": "International",
    "categorie": "Tech & business",
+   "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "#582 - Graffi Rathamohan - PNY - Devenir l'institution des burgers",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/8b11e8ac-94a8-4718-b042-3acafaece0be.mp3?_=1795700662",
+   "date": "2026-12-02T03:00:00.000Z",
+   "duree": "2 h 40",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY On nous répète depuis des années que le burger, c'est de la malbouffe.Graffi Rathamohan n'est pas d'accord.Pour elle, un burger, ça reste de la…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "[EXTRAIT] Graffi Rathamohan - \"J'ai choisi de ralentir alors que mes investisseurs voulaient doubler\"",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/007ed796-5e51-4453-8f2a-a0fd9a9568b3.mp3?_=1795701432",
+   "date": "2026-12-02T02:55:00.000Z",
+   "duree": "15 min",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#582 - Graffi Rathamohan - PNY - Devenir l'institution des burgers\" sur votre plateforme d'écoute.…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "Anthropic Galactic - RDV Tech",
+   "lien": "https://frenchspin.fr/2026/12/anthropic-galactic-rdv-tech",
+   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b0ede42a251010def3afb6f/media.mp3",
+   "date": "2026-12-01T15:00:00.000Z",
+   "duree": "1 h 26",
+   "resume": "Au programme: Anthropic fait plouf en cryptographie ? Les avertissements autour de l'IA Le reste de l'actualité : satellites, Nvidia, Huawei et HarmonyOS... Infos: Animé par Patrick Beja ( Bluesky ) et Cédric de Luca ( Bluesky ). Produit par Patrick Beja (…",
+   "podcast": "Le RDV Tech",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 171,
+   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
+  },
+  {
+   "titre": "Elon’s Bad Week, Jensen in the Hot Seat, and Anthropic Hits the Breaks",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4822955478.mp3",
+   "date": "2026-12-01T11:00:00.000Z",
+   "duree": "1 h 07",
+   "resume": "It’s been a busy week for Elon. Kara and Scott dig in to new reports that Iran used Starlink to take out drones. They also discuss Elon’s recent comments on USAID, and the FCC’s push to put one million data centers in space. Then, they talk about what to…",
+   "podcast": "Pivot",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 9145,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Is AI a “higher power?” Ethan Mollick on trust, temptation, and Co-Existence",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/077590fc-3215-4027-84ec-41e299d6ea0e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-01T10:00:00.000Z",
+   "duree": "21 min",
+   "resume": "AI is sometimes smarter than we are. So how much faith should we put in it? Recorded live at Masters of Scale Summit in San Francisco, Bob Safian talks with Wharton professor and AI researcher Ethan Mollick, author of the new book Co-Existence. Together they…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
   },
   {
    "titre": "📱 L'agent IA qui lit toute votre vie avant de vous répondre – Vincent Nallatamby (Quest)",
@@ -321,6 +795,7 @@ window.PODCASTS = {
    "podcast": "Comptoir IA",
    "zone": "France",
    "categorie": "IA & business",
+   "avis": 130,
    "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
   },
   {
@@ -333,7 +808,60 @@ window.PODCASTS = {
    "podcast": "IA encore du taf ?!",
    "zone": "France",
    "categorie": "Travail & emploi",
+   "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
+  },
+  {
+   "titre": "Grindr’s CEO says straight dating apps are doing it wrong",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2938580419.mp3",
+   "date": "2026-11-30T10:00:00.000Z",
+   "duree": "1 h 07",
+   "resume": "For this one, we asked you, our beloved audience, for the questions you wanted Grinder CEO George Arison to answer. And they were really good questions, about capacity, crashes, UX, AI, and more. Grindr as an app is “iconically bad,” as one of you wrote, and…",
+   "podcast": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3",
+   "date": "2026-11-30T08:10:00.000Z",
+   "duree": "1 h 19",
+   "resume": "Adam Goldberg had never worked in food when he started baking bagels with his cousin during the summer of 2020. It was supposed to be a pandemic hobby. Then friends began asking for bags, friends of friends followed, and soon Adam was handing orders through…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "⁠#581 - Adrien Miniatti - Luni & Shorts - De l'App Store à Hollywood",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/23ddae28-8971-4b80-991d-57e1563ad555.mp3?_=1795613187",
+   "date": "2026-11-29T03:00:00.000Z",
+   "duree": "2 h 40",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Connaissez-vous les micro-dramas ? À 32 ans, Adrien Miniatti s'est lancé dans cet univers avec un objectif : se faire une place face aux géants…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "Allies, pals, and companions: Adam Grant on relationships that make or break business",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/45c195b2-b353-45cd-aa1a-007d03ceb44e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-11-28T10:00:00.000Z",
+   "duree": "24 min",
+   "resume": "Only about half the people you call friends see you the same way, according to research Adam Grant describes in this special episode, recorded live at the Masters of Scale Summit in San Francisco. The bestselling author and organizational psychologist joins…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
   },
   {
    "titre": "Nvidia’s Undoing?, China’s AI Decline, Alexandr Wang’s Superintelligence Warning",
@@ -345,6 +873,7 @@ window.PODCASTS = {
    "podcast": "Big Technology Podcast",
    "zone": "International",
    "categorie": "Tech & business",
+   "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
@@ -357,7 +886,47 @@ window.PODCASTS = {
    "podcast": "Music Business Worldwide",
    "zone": "International",
    "categorie": "Musique & IA",
+   "avis": 28,
    "image": "https://media.rss.com/music-business-worldwide/podcast_cover.jpg"
+  },
+  {
+   "titre": "A Stanford Psychiatrist on Escaping the Addiction Economy | Prof G Pod",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1870611180.mp3",
+   "date": "2026-11-27T11:00:00.000Z",
+   "duree": "1 h 05",
+   "resume": "Scott and Kara are off for Thanksgiving, so we're bringing you a little treat from our friends over at the Prof G Pod. Dr. Anna Lembke, Stanford psychiatrist and bestselling author of Dopamine Nation, joins Scott Galloway to discuss our dependence on…",
+   "podcast": "Pivot",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 9145,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "177. La fin d'un monde, et après ? 50 ans de géopolitique - PIERRE HASKI",
+   "lien": "https://shows.acast.com/sismique/episodes/6b08c2686f4fe95e2d31ae19",
+   "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6b08c2686f4fe95e2d31ae19/media.mp3",
+   "date": "2026-11-27T05:00:00.000Z",
+   "duree": "1 h 07",
+   "resume": "Cinquante ans de reportage pour comprendre ce qui se défait de l'ordre né en 1945, et ce qui le remplace. 👉 Découvrez l'offre FairPhone + Commown : https://shorturl.at/c5c37 Que reste-t-il des règles et des institutions bâties après la Seconde Guerre…",
+   "podcast": "Sismique",
+   "zone": "France",
+   "categorie": "Tech & société",
+   "avis": 933,
+   "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
+  },
+  {
+   "titre": "Wikipedia: Jimmy Wales. The Man Who Trusted Strangers to Build an Encyclopedia (2018)",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5702291377.mp3",
+   "date": "2026-11-26T05:00:00.000Z",
+   "duree": "42 min",
+   "resume": "While running an internet search business in the late 1990s, Jimmy Wales began exploring an ambitious idea: an encyclopedia built for the web. His first attempt relied on experts and moved painfully slowly. But in 2001, he launched Wikipedia, inviting…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "The brain helped us build AI. Now AI is explaining the brain.",
@@ -369,7 +938,21 @@ window.PODCASTS = {
    "podcast": "Google DeepMind: The Podcast",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
+  },
+  {
+   "titre": "Jensen Huang, le retour du Jensen – RDV Tech",
+   "lien": "https://frenchspin.fr/2026/11/jensen-huang-le-retour-du-jensen-rdv-tech/",
+   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b05a0daa1933fc906e7d381/media.mp3",
+   "date": "2026-11-24T15:00:00.000Z",
+   "duree": "1 h 36",
+   "resume": "Au programme: Jensen Huang, le retour iPhone Duo: Apple sacrifie la sécurité…? Olala, nouveau champion IA français ? GTA VI – comprendre le phénomène Le reste de l’actualité Infos: Animé par Patrick Beja ( Bluesky ), Guillaume Vendé ( Bluesky ) et Nelly…",
+   "podcast": "Le RDV Tech",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 171,
+   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
   },
   {
    "titre": "🧠 « La superintelligence est déjà là » : il ouvre la boîte noire de l'IA – Raphaël Sarfati",
@@ -381,6 +964,7 @@ window.PODCASTS = {
    "podcast": "Comptoir IA",
    "zone": "France",
    "categorie": "IA & business",
+   "avis": 130,
    "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
   },
   {
@@ -393,6 +977,7 @@ window.PODCASTS = {
    "podcast": "IA encore du taf ?!",
    "zone": "France",
    "categorie": "Travail & emploi",
+   "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
   },
   {
@@ -405,7 +990,21 @@ window.PODCASTS = {
    "podcast": "Google DeepMind: The Podcast",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
+  },
+  {
+   "titre": "Jensen Huang, la chute et la disgrâce – RDV Tech",
+   "lien": "https://frenchspin.fr/2026/11/jensen-huang-la-chute-et-la-disgrace-rdv-tech/",
+   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6afc2d9427224dadceb3d52d/media.mp3",
+   "date": "2026-11-17T14:00:00.000Z",
+   "duree": "59 min",
+   "resume": "Au programme: Jensen Huang démissionne Fable 5.2 ouvre la porte de l’AGI Le reste de l’actualité : pannes Microsoft et FAA, Reddit Reviews, sortie GTA VI… Infos: Animé par Patrick Beja ( Bluesky ), Marion Doumeingts ( Instagram , Bluesky , Twitter ) et Jeff…",
+   "podcast": "Le RDV Tech",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 171,
+   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
   },
   {
    "titre": "🚂 « On ne va pas regarder passer les trains » : l'IA dans les fonds, Séverine Grégoire (VistIQ)",
@@ -417,6 +1016,7 @@ window.PODCASTS = {
    "podcast": "Comptoir IA",
    "zone": "France",
    "categorie": "IA & business",
+   "avis": 130,
    "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
   },
   {
@@ -429,7 +1029,34 @@ window.PODCASTS = {
    "podcast": "IA encore du taf ?!",
    "zone": "France",
    "categorie": "Travail & emploi",
+   "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
+  },
+  {
+   "titre": "176. L’État de droit est-il en danger ? - MAGALI LAFOURCADE",
+   "lien": "https://shows.acast.com/sismique/episodes/6af1fc58e7c6d309d13f7a65",
+   "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6af1fc58e7c6d309d13f7a65/media.mp3",
+   "date": "2026-11-16T05:00:00.000Z",
+   "duree": "59 min",
+   "resume": "Justice, politique : comprendre ce qui se joue derrière les affaires et la critique des institutions. 👉 Découvrez l'offre FairPhone + Commown : https://shorturl.at/c5c37 Qu’est-ce qui empêche un dirigeant élu de s’affranchir des contre-pouvoirs ? Et quelle…",
+   "podcast": "Sismique",
+   "zone": "France",
+   "categorie": "Tech & société",
+   "avis": 933,
+   "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
+  },
+  {
+   "titre": "(Sponso) L'impact de l'IA sur le recrutement – RDV Tech",
+   "lien": "https://shows.acast.com/le-rdv-tech/episodes/6aed910867359c8373b5dd52",
+   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6aed910867359c8373b5dd52/media.mp3",
+   "date": "2026-11-12T09:00:00.000Z",
+   "duree": "40 min",
+   "resume": "Cet épisode est sponsorisé par Ranstad. L'IA est aussi en train de transformer la recherche d'emploi. Des annonces aux candidatures et à la sélection, on parle des conséquences, des erreurs et des solutions du domaine avec Gilles. --- (Sponso) L'impact de…",
+   "podcast": "Le RDV Tech",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 171,
+   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
   },
   {
    "titre": "AlphaGenome 2: Teaching AI to read the entire human genome",
@@ -441,6 +1068,7 @@ window.PODCASTS = {
    "podcast": "Google DeepMind: The Podcast",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
   },
   {
@@ -453,6 +1081,7 @@ window.PODCASTS = {
    "podcast": "Comptoir IA",
    "zone": "France",
    "categorie": "IA & business",
+   "avis": 130,
    "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
   },
   {
@@ -465,7 +1094,21 @@ window.PODCASTS = {
    "podcast": "IA encore du taf ?!",
    "zone": "France",
    "categorie": "Travail & emploi",
+   "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
+  },
+  {
+   "titre": "175. Devenir des machines ou rester vivants ? - GILLES BABINET",
+   "lien": "https://shows.acast.com/sismique/episodes/6af1b77c4639eb370f4bde6e",
+   "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6af1b77c4639eb370f4bde6e/media.mp3",
+   "date": "2026-11-09T12:07:24.000Z",
+   "duree": "1 h 21",
+   "resume": "IA, Silicon Valley, pouvoir : que voulons-nous préserver de l’humain ? 👉 Découvrez l'offre FairPhone + Commown : https://shorturl.at/c5c37 Que révèle l’IA de notre rapport au progrès, au pouvoir et à la technique ? Avec Gilles Babinet, entrepreneur du…",
+   "podcast": "Sismique",
+   "zone": "France",
+   "categorie": "Tech & société",
+   "avis": 933,
+   "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
   },
   {
    "titre": "Boom, crash or takeover: Anthropic's IPO and the future of the AI economy (ft. Noah Smith)",
@@ -477,6 +1120,7 @@ window.PODCASTS = {
    "podcast": "Exponential View",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 608,
    "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
   },
   {
@@ -489,7 +1133,21 @@ window.PODCASTS = {
    "podcast": "Exponential View",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 608,
    "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
+  },
+  {
+   "titre": "174. Le difficile problème de la confiance - ETIENNE KLEIN",
+   "lien": "https://shows.acast.com/sismique/episodes/6acf4d8039599f7c561e0722",
+   "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6acf4d8039599f7c561e0722/media.mp3",
+   "date": "2026-11-02T06:00:00.000Z",
+   "duree": "1 h 12",
+   "resume": "À qui et à quoi faire confiance ? Etienne Klein sur le plagiat, la vérité, la confiance. 👉 Découvrez l'offre FairPhone + Commown : https://shorturl.at/c5c37 À qui faire confiance quand nous ne pouvons pas tout vérifier nous-mêmes ? Sur quoi fonder notre…",
+   "podcast": "Sismique",
+   "zone": "France",
+   "categorie": "Tech & société",
+   "avis": 933,
+   "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
   },
   {
    "titre": "GEMA took on Suno in court and won – we speak to the German performing rights society's Lead Counsel Dr. Kai Welp about what happens next",
@@ -501,6 +1159,7 @@ window.PODCASTS = {
    "podcast": "Music Ally Focus",
    "zone": "International",
    "categorie": "Musique & IA",
+   "avis": 2,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/4766671/4766671-1649925396924-a9bb483a757f1.jpg"
   },
   {
@@ -513,6 +1172,7 @@ window.PODCASTS = {
    "podcast": "Hard Fork",
    "zone": "International",
    "categorie": "Tech & société",
+   "avis": 5598,
    "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
   },
   {
@@ -525,7 +1185,21 @@ window.PODCASTS = {
    "podcast": "Exponential View",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 608,
    "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
+  },
+  {
+   "titre": "Seinfeld",
+   "lien": "https://www.acquired.fm/episodes/seinfeld",
+   "audio": "https://pscrb.fm/rss/p/media.transistor.fm/96a5f313/515377c5.mp3",
+   "date": "2026-10-19T04:00:46.000Z",
+   "duree": "3 h 50",
+   "resume": "Seinfeld, which ended three decades ago, has been watched by 72 million Americans so far THIS YEAR. Behind that incredible stat is an equally incredible business story: obsessive creators, perfect market timing, an ownership structure that aligned incentives…",
+   "podcast": "Acquired",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 5697,
+   "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg"
   },
   {
    "titre": "From deepfakes to DNA: the science of watermarking AI",
@@ -537,7 +1211,21 @@ window.PODCASTS = {
    "podcast": "Google DeepMind: The Podcast",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
+  },
+  {
+   "titre": "The Home Depot",
+   "lien": "https://www.acquired.fm/episodes/home-depot",
+   "audio": "https://pscrb.fm/rss/p/media.transistor.fm/8ecb4ed4/568b6b7a.mp3",
+   "date": "2026-09-14T03:35:03.000Z",
+   "duree": "3 h 35",
+   "resume": "The Home Depot's founding story is like an Avengers movie… if the Avengers got fired, went broke, and stacked empty paint cans ten feet high to look legitimate. After being unceremoniously fired from their previous hardware chain at ages 48 and 35, Bernie…",
+   "podcast": "Acquired",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 5697,
+   "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg"
   },
   {
    "titre": "Forget AI – more humans than ever are making music. So how do you build a DAW that keeps them all happy? FL Studio's CEO and CTO talk AI, creators – and Boards Of Canada",
@@ -549,7 +1237,34 @@ window.PODCASTS = {
    "podcast": "Music Ally Focus",
    "zone": "International",
    "categorie": "Musique & IA",
+   "avis": 2,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/4766671/4766671-1649925396924-a9bb483a757f1.jpg"
+  },
+  {
+   "titre": "Disney: The Renaissance and the Empire",
+   "lien": "https://www.acquired.fm/episodes/disney-the-renaissance-and-the-empire",
+   "audio": "https://pscrb.fm/rss/p/media.transistor.fm/4bcdc326/22e5d62f.mp3",
+   "date": "2026-08-10T04:41:43.000Z",
+   "duree": "4 h 33",
+   "resume": "In 1984, the Walt Disney Company was worth more dead than alive. Disney Animation — the heart of Walt's famous flywheel — had stagnated for years, bleeding away talent while corporate raiders circled, salivating over offers to sell off the film library to MGM…",
+   "podcast": "Acquired",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 5697,
+   "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg"
+  },
+  {
+   "titre": "The Walt Disney Company",
+   "lien": "https://www.acquired.fm/episodes/the-walt-disney-company",
+   "audio": "https://pscrb.fm/rss/p/media.transistor.fm/04eefe71/39c635fd.mp3",
+   "date": "2026-06-22T05:54:28.000Z",
+   "duree": "4 h 31",
+   "resume": "The Walt Disney Company is the most successful enterprise ever created for monetizing human nostalgia. Today it’s the king of global entertainment, holding the intellectual property rights to the childhood memories of billions of people (including, likely,…",
+   "podcast": "Acquired",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 5697,
+   "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg"
   },
   {
    "titre": "Why AI isn’t showing up on your bottom line",
@@ -561,6 +1276,7 @@ window.PODCASTS = {
    "podcast": "Exponential View",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 608,
    "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
   },
   {
@@ -573,6 +1289,7 @@ window.PODCASTS = {
    "podcast": "Exponential View",
    "zone": "International",
    "categorie": "IA & business",
+   "avis": 608,
    "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
   },
   {
@@ -585,6 +1302,7 @@ window.PODCASTS = {
    "podcast": "Music Ally Focus",
    "zone": "International",
    "categorie": "Musique & IA",
+   "avis": 2,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/4766671/4766671-1649925396924-a9bb483a757f1.jpg"
   },
   {
@@ -597,6 +1315,7 @@ window.PODCASTS = {
    "podcast": "Music Ally Focus",
    "zone": "International",
    "categorie": "Musique & IA",
+   "avis": 2,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/4766671/4766671-1649925396924-a9bb483a757f1.jpg"
   },
   {
@@ -609,6 +1328,7 @@ window.PODCASTS = {
    "podcast": "Music Ally Focus",
    "zone": "International",
    "categorie": "Musique & IA",
+   "avis": 2,
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/4766671/4766671-1649925396924-a9bb483a757f1.jpg"
   }
  ]

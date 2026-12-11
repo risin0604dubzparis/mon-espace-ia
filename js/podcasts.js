@@ -8,7 +8,7 @@
    ========================================================= */
 
 const donnees = window.PODCASTS || { podcasts: [], episodes: [] };
-const choix = { zone: "Toutes", categorie: "Toutes", podcast: "", masquerEcoutes: false };
+const choix = { zone: "Toutes", categorie: "Toutes", podcast: "", masquerEcoutes: false, tri: "⭐ Les plus populaires" };
 
 // --- Petite mémoire du navigateur ---
 function lire(cle, defaut) {
@@ -65,6 +65,24 @@ function afficherFiltres() {
   creerBoutons("filtres-zone", ["Toutes", "France", "International"], "zone");
   const categories = [...new Set(donnees.podcasts.map(function (p) { return p.categorie; }))].sort();
   creerBoutons("filtres-categorie", ["Toutes"].concat(categories), "categorie");
+  creerBoutons("filtres-tri", ["⭐ Les plus populaires", "🕒 Les plus récents"], "tri");
+}
+
+// Tri "les plus populaires" : on prend le dernier épisode de chaque podcast,
+// du plus populaire au moins populaire, puis le 2e épisode de chacun, etc.
+// (Les plateformes ne publient pas le nombre d'écoutes par épisode :
+//  on se base donc sur la popularité du podcast, mesurée par ses avis.)
+function trierParPopularite(liste) {
+  const parPodcast = {};
+  liste.forEach(function (e) { (parPodcast[e.podcast] = parPodcast[e.podcast] || []).push(e); });
+  const groupes = Object.values(parPodcast)
+    .map(function (g) { return g.sort(function (a, b) { return new Date(b.date) - new Date(a.date); }); })
+    .sort(function (a, b) { return (b[0].avis || 0) - (a[0].avis || 0); });
+  const resultat = [];
+  for (let tour = 0; resultat.length < liste.length; tour++) {
+    groupes.forEach(function (g) { if (g[tour]) resultat.push(g[tour]); });
+  }
+  return resultat;
 }
 
 // =========================================================
@@ -74,13 +92,14 @@ function afficherEpisodes() {
   const ecoutes = lire(ECOUTES, []);
   const positions = lire(POSITIONS, {});
 
-  const liste = donnees.episodes.filter(function (e) {
+  let liste = donnees.episodes.filter(function (e) {
     if (choix.podcast && e.podcast !== choix.podcast) return false;
     if (choix.zone !== "Toutes" && e.zone !== choix.zone) return false;
     if (choix.categorie !== "Toutes" && e.categorie !== choix.categorie) return false;
     if (choix.masquerEcoutes && ecoutes.includes(e.audio)) return false;
     return true;
   });
+  if (choix.tri === "⭐ Les plus populaires") liste = trierParPopularite(liste);
 
   const conteneur = document.getElementById("liste-episodes");
   if (donnees.episodes.length === 0) {

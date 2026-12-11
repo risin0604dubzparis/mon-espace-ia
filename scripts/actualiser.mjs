@@ -44,18 +44,33 @@ const DATE_MINIMUM = new Date("2025-01-01"); // on ignore tout ce qui est plus a
 //    filtreIA : true = on ne garde que les épisodes qui parlent d'IA
 // ---------------------------------------------------------
 const PODCASTS = [
-  // Classés du plus populaire au moins populaire (nombre d'avis sur Apple Podcasts, décembre 2026).
-  // L'ordre de cette liste = l'ordre des pochettes sur la page Podcasts.
-  { nom: "Hard Fork",              zone: "International", categorie: "Tech & société",    url: "https://feeds.simplecast.com/6HKOhNgS" },             // ~106 000 avis
-  { nom: "The AI Daily Brief",     zone: "International", categorie: "IA & business",     url: "https://anchor.fm/s/f7cac464/podcast/rss" },          // ~930 avis
-  { nom: "Big Technology Podcast", zone: "International", categorie: "Tech & business",   url: "https://feeds.megaphone.fm/LI3617121267" },           // ~640 avis
-  { nom: "Exponential View",       zone: "International", categorie: "IA & business",     url: "https://feeds.simplecast.com/e_GRxR9a" },             // ~610 avis
-  { nom: "Silicon Carne",          zone: "France", categorie: "Tech & business",     url: "https://feed.ausha.co/vVW80F6lQwAm" },                    // ~500 avis
-  { nom: "Google DeepMind: The Podcast", zone: "International", categorie: "IA & business", url: "https://feeds.simplecast.com/JT6pbPkg" },           // ~200 avis
-  { nom: "Comptoir IA",            zone: "France", categorie: "IA & business",       url: "https://feeds.acast.com/public/shows/64d7fb0db4d0da0010a2f09d" }, // ~130 avis
-  { nom: "Music Business Worldwide", zone: "International", categorie: "Musique & IA", url: "https://media.rss.com/music-business-worldwide/feed.xml", filtreIA: true }, // ~30 avis
-  { nom: "IA encore du taf ?!",    zone: "France", categorie: "Travail & emploi",    url: "https://feeds.acast.com/public/shows/687be06d0de40e9a7ca282f0" }, // ~10 avis (récent)
-  { nom: "Music Ally Focus",       zone: "International", categorie: "Musique & IA", url: "https://anchor.fm/s/1d01f35c/podcast/rss", filtreIA: true }, // quelques avis
+  // avis : nombre d'avis sur Apple Podcasts (relevé en décembre 2026).
+  // Le robot classe les podcasts du plus populaire au moins populaire grâce à ce chiffre.
+  // --- Entrepreneuriat ---
+  { nom: "How I Built This",          zone: "International", categorie: "Entrepreneuriat", avis: 29748, url: "https://feeds.megaphone.fm/VMP2035168248" },
+  { nom: "Masters of Scale",          zone: "International", categorie: "Entrepreneuriat", avis: 3959,  url: "https://rss.art19.com/masters-of-scale" },
+  { nom: "Génération Do It Yourself", zone: "France",        categorie: "Entrepreneuriat", avis: 297,   url: "https://feeds.audiomeans.fr/feed/b4a5ee3a-9230-4f9f-988d-2ae156a2d5a9.xml" },
+  // --- Tech & business ---
+  { nom: "Pivot",                     zone: "International", categorie: "Tech & business", avis: 9145,  url: "https://feeds.megaphone.fm/pivot" },
+  { nom: "Acquired",                  zone: "International", categorie: "Tech & business", avis: 5697,  url: "https://feeds.transistor.fm/acquired" },
+  { nom: "Decoder",                   zone: "International", categorie: "Tech & business", avis: 3175,  url: "https://feeds.megaphone.fm/recodedecode" },
+  { nom: "Big Technology Podcast",    zone: "International", categorie: "Tech & business", avis: 638,   url: "https://feeds.megaphone.fm/LI3617121267" },
+  { nom: "Silicon Carne",             zone: "France",        categorie: "Tech & business", avis: 505,   url: "https://feed.ausha.co/vVW80F6lQwAm" },
+  { nom: "La Story (Les Echos)",      zone: "France",        categorie: "Tech & business", avis: 372,   url: "https://feeds.acast.com/public/shows/07b210dd-7af5-5b41-b04d-e4eb2a19e708" },
+  { nom: "Le RDV Tech",               zone: "France",        categorie: "Tech & business", avis: 171,   url: "https://feeds.acast.com/public/shows/le-rdv-tech" },
+  // --- Tech & société ---
+  { nom: "Hard Fork",                 zone: "International", categorie: "Tech & société",  avis: 5598,  url: "https://feeds.simplecast.com/6HKOhNgS" },
+  { nom: "Sismique",                  zone: "France",        categorie: "Tech & société",  avis: 933,   url: "https://feeds.acast.com/public/shows/9851446c-d9b9-47a2-99a9-26d0a4968cc3" },
+  // --- IA & business ---
+  { nom: "The AI Daily Brief",        zone: "International", categorie: "IA & business",   avis: 929,   url: "https://anchor.fm/s/f7cac464/podcast/rss" },
+  { nom: "Exponential View",          zone: "International", categorie: "IA & business",   avis: 608,   url: "https://feeds.simplecast.com/e_GRxR9a" },
+  { nom: "Google DeepMind: The Podcast", zone: "International", categorie: "IA & business", avis: 197,  url: "https://feeds.simplecast.com/JT6pbPkg" },
+  { nom: "Comptoir IA",               zone: "France",        categorie: "IA & business",   avis: 130,   url: "https://feeds.acast.com/public/shows/64d7fb0db4d0da0010a2f09d" },
+  // --- Travail & emploi ---
+  { nom: "IA encore du taf ?!",       zone: "France",        categorie: "Travail & emploi", avis: 13,   url: "https://feeds.acast.com/public/shows/687be06d0de40e9a7ca282f0" },
+  // --- Musique & IA (seulement les épisodes qui parlent d'IA) ---
+  { nom: "Music Business Worldwide",  zone: "International", categorie: "Musique & IA",    avis: 28,    url: "https://media.rss.com/music-business-worldwide/feed.xml", filtreIA: true },
+  { nom: "Music Ally Focus",          zone: "International", categorie: "Musique & IA",    avis: 2,     url: "https://anchor.fm/s/1d01f35c/podcast/rss", filtreIA: true },
 ];
 
 const EPISODES_PAR_PODCAST = 5;   // nombre max d'épisodes gardés par podcast
@@ -226,15 +241,16 @@ async function recupererPodcasts() {
   const podcasts = [];
   const episodes = [];
   const bilan = [];
-  for (const p of PODCASTS) {
+  const parPopularite = [...PODCASTS].sort((a, b) => (b.avis || 0) - (a.avis || 0));
+  for (const p of parPopularite) {
     try {
       const infos = lirePodcast(await telecharger(p.url));
       let liste = infos.episodes.filter((e) => e.titre && e.audio && !isNaN(e.date) && e.date >= DATE_MINIMUM);
       if (p.filtreIA) liste = liste.filter((e) => MOTS_IA.test(e.titre + " " + e.resume));
       liste.sort((a, b) => b.date - a.date);
       liste = liste.slice(0, EPISODES_PAR_PODCAST);
-      podcasts.push({ nom: p.nom, zone: p.zone, categorie: p.categorie, image: infos.image, description: infos.description, lien: infos.lienSite });
-      liste.forEach((e) => episodes.push({ ...e, date: e.date.toISOString(), podcast: p.nom, zone: p.zone, categorie: p.categorie, image: infos.image }));
+      podcasts.push({ nom: p.nom, zone: p.zone, categorie: p.categorie, avis: p.avis || 0, image: infos.image, description: infos.description, lien: infos.lienSite });
+      liste.forEach((e) => episodes.push({ ...e, date: e.date.toISOString(), podcast: p.nom, zone: p.zone, categorie: p.categorie, avis: p.avis || 0, image: infos.image }));
       bilan.push("🎧 " + p.nom + " : " + liste.length + " épisodes");
     } catch (erreur) {
       bilan.push("⚠️  " + p.nom + " : échec (" + erreur.message + ")");
