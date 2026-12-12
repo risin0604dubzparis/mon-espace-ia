@@ -1,6 +1,14 @@
 window.ACTUS = {
- "miseAJour": "2026-12-11T23:54:24.785Z",
+ "miseAJour": "2026-12-12T06:18:16.147Z",
  "articles": [
+  {
+   "titre": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "lien": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "date": "2026-12-12T00:11:21.000Z",
+   "resume": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Google’s SynthID Detector is checking for C2PA metadata now",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
@@ -32,6 +40,14 @@ window.ACTUS = {
    "resume": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into…",
    "source": "The Verge",
    "zone": "International"
+  },
+  {
+   "titre": "Ils peuvent conserver des informations pendant 500 ans et sont faciles à consulter: face aux cybermenaces, les microfilms font leur retour, portés par un acteur historique, Kodak",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ils-peuvent-conserver-des-informations-pendant-500-ans-et-sont-faciles-a-consulter-face-aux-cybermenaces-les-microfilms-font-leur-retour-portes-par-un-acteur-historique-kodak_AV-202612110704.html",
+   "date": "2026-12-11T17:32:35.000Z",
+   "resume": "Arrêtée en 2023, la production de microfilms a finalement repris chez Kodak. Sa durée de conservation longue durée et son caractère analogique font de ce support une solution sûre pour stocker des données sensibles en…",
+   "source": "BFM Tech",
+   "zone": "France"
   },
   {
    "titre": "Google améliore son outil gratuit pour distinguer les vraies photos des images générées par IA",
@@ -450,14 +466,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-   "lien": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-   "date": "2026-12-10T15:20:13.000Z",
-   "resume": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Investing in San Francisco",
    "lien": "https://openai.com/index/investing-in-san-francisco-housing",
    "date": "2026-12-10T15:00:00.000Z",
@@ -856,14 +864,6 @@ window.ACTUS = {
    "resume": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
    "source": "OpenAI",
    "zone": "International"
-  },
-  {
-   "titre": "\"On en a trop. On n'en veut plus\": de l'Irlande à la France, la fronde des riverains contre les data centers géants prend de l'ampleur",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/on-en-a-trop-on-n-en-veut-plus-de-l-irlande-a-la-france-la-fronde-des-riverains-contre-les-data-centers-geants-prend-de-l-ampleur_AD-202612090338.html",
-   "date": "2026-12-09T08:58:53.000Z",
-   "resume": "De l'Irlande à la Finlande, en passant par la France et l'Allemagne, les projets de centres de données suscitent une opposition croissante. En cause? Leur consommation massive d'électricité et d'eau, les nuisances pour…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "Scaling a coordinated response to critical vulnerabilities",

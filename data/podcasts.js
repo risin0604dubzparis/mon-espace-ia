@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-11T23:54:24.785Z",
+ "miseAJour": "2026-12-12T06:18:16.147Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "AI Buildout in Trouble?, Sam Altman’s Future, Dario Unleashed",
+   "lien": "",
+   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP3621508714.mp3",
+   "date": "2026-12-12T01:29:00.000Z",
+   "duree": "58 min",
+   "resume": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) The growing troubles facing the AI infrastructure buildout 2) Nvidia's reluctance to backstop neocloud financing 3) How rising interest rates and political…",
+   "podcast": "Big Technology Podcast",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 638,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
   {
    "titre": "An AI Pause Is Becoming a Real Possibility",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98",
@@ -862,19 +875,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 3959,
    "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
-  },
-  {
-   "titre": "Nvidia’s Undoing?, China’s AI Decline, Alexandr Wang’s Superintelligence Warning",
-   "lien": "",
-   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP3382939825.mp3",
-   "date": "2026-11-28T00:13:00.000Z",
-   "duree": "58 min",
-   "resume": "Brian McCullough from the Tech Brew Ride Home Podcast is back for our weekly discussion of the latest tech news. We cover: 1) New reporting linking Alice Huang with Nvidia Blackwelll chips in China 2) How much Nvidia demand can be traced to China 3) If…",
-   "podcast": "Big Technology Podcast",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 638,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Warner's Big Year, Tidal's AI Ban and What 2027 Holds",
