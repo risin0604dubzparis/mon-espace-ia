@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2026-12-12T17:53:28.983Z",
+ "miseAJour": "2026-12-12T23:52:46.123Z",
  "articles": [
+  {
+   "titre": "Google may have paused its work with data labeling startup Mercor",
+   "lien": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "date": "2026-12-12T20:50:56.000Z",
+   "resume": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Researchers derailed AI cyberattacks with video games",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "date": "2026-12-12T19:13:02.000Z",
+   "resume": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "lien": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "date": "2026-12-12T18:00:00.000Z",
+   "resume": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "OpenAI reportedly sees major revenue slowdown",
    "lien": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
@@ -338,14 +362,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "lien": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "date": "2026-12-10T21:28:16.000Z",
-   "resume": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
    "lien": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
    "date": "2026-12-10T21:20:03.000Z",
@@ -368,14 +384,6 @@ window.ACTUS = {
    "resume": "La programmation dans l'espace des poids, décrite par le MIT CSAIL le 2 novembre, consiste à faire corriger un modèle par un agent d'IA qui réécrit directement quelques-uns de ses poids, sans réentraînement. Plusieurs…",
    "source": "ActuIA",
    "zone": "France"
-  },
-  {
-   "titre": "Gemini in Chrome can now automatically apply saved AI skills",
-   "lien": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "date": "2026-12-10T18:49:39.000Z",
-   "resume": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "\"Les grille-pains sont davantage réglementés que l'IA\": Elizabeth Warren réclame un tour de vis contre les géants du secteur et menace leurs dirigeants de prison",
@@ -415,14 +423,6 @@ window.ACTUS = {
    "date": "2026-12-10T17:00:00.000Z",
    "resume": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
    "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
-   "titre": "Instinct brings its AI agent to Google Messages with RCS support",
-   "lien": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "date": "2026-12-10T16:39:55.000Z",
-   "resume": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
