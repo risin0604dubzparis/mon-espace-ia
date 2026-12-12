@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2026-12-12T11:56:00.379Z",
+ "miseAJour": "2026-12-12T17:53:28.983Z",
  "articles": [
+  {
+   "titre": "OpenAI reportedly sees major revenue slowdown",
+   "lien": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "date": "2026-12-12T17:27:55.000Z",
+   "resume": "OpenAI reportedly missed most of its revenue targets in November.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI’s new water and power numbers are missing the big picture",
+   "lien": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "date": "2026-12-12T17:24:57.000Z",
+   "resume": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "AI fan films have none of their low-budget predecessors’ human charm",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "date": "2026-12-12T12:00:00.000Z",
+   "resume": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
    "lien": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -40,6 +64,14 @@ window.ACTUS = {
    "resume": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into…",
    "source": "The Verge",
    "zone": "International"
+  },
+  {
+   "titre": "Ils peuvent conserver des informations pendant 500 ans et sont faciles à consulter: face aux cybermenaces, les microfilms font leur retour, portés par un acteur historique, Kodak",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ils-peuvent-conserver-des-informations-pendant-500-ans-et-sont-faciles-a-consulter-face-aux-cybermenaces-les-microfilms-font-leur-retour-portes-par-un-acteur-historique-kodak_AV-202612110704.html",
+   "date": "2026-12-11T17:32:35.000Z",
+   "resume": "Arrêtée en 2023, la production de microfilms a finalement repris chez Kodak. Sa durée de conservation longue durée et son caractère analogique font de ce support une solution sûre pour stocker des données sensibles en…",
+   "source": "BFM Tech",
+   "zone": "France"
   },
   {
    "titre": "Google améliore son outil gratuit pour distinguer les vraies photos des images générées par IA",
@@ -338,14 +370,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Google’s new Gemini transcription models are built right into the app",
-   "lien": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "date": "2026-12-10T19:29:32.000Z",
-   "resume": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Gemini in Chrome can now automatically apply saved AI skills",
    "lien": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
    "date": "2026-12-10T18:49:39.000Z",
@@ -360,14 +384,6 @@ window.ACTUS = {
    "resume": "Face à la montée en puissance de l’intelligence artificielle, la sénatrice démocrate Elizabeth Warren veut mettre fin à l’autorégulation des géants de la tech. Elle défend un encadrement beaucoup plus strict du secteur,…",
    "source": "BFM Tech",
    "zone": "France"
-  },
-  {
-   "titre": "Cryptography for normies",
-   "lien": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-   "date": "2026-12-10T17:37:01.000Z",
-   "resume": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "Accurate, robust transcription for real-world audio",
@@ -415,14 +431,6 @@ window.ACTUS = {
    "date": "2026-12-10T16:00:00.000Z",
    "resume": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
    "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
-   "titre": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-   "lien": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-   "date": "2026-12-10T16:00:00.000Z",
-   "resume": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -856,14 +864,6 @@ window.ACTUS = {
    "resume": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
    "source": "OpenAI",
    "zone": "International"
-  },
-  {
-   "titre": "\"On en a trop. On n'en veut plus\": de l'Irlande à la France, la fronde des riverains contre les data centers géants prend de l'ampleur",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/on-en-a-trop-on-n-en-veut-plus-de-l-irlande-a-la-france-la-fronde-des-riverains-contre-les-data-centers-geants-prend-de-l-ampleur_AD-202612090338.html",
-   "date": "2026-12-09T08:58:53.000Z",
-   "resume": "De l'Irlande à la Finlande, en passant par la France et l'Allemagne, les projets de centres de données suscitent une opposition croissante. En cause? Leur consommation massive d'électricité et d'eau, les nuisances pour…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "Scaling a coordinated response to critical vulnerabilities",

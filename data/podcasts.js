@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-12T11:56:00.379Z",
+ "miseAJour": "2026-12-12T17:53:28.983Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -218,7 +218,7 @@ window.PODCASTS = {
    "lien": "",
    "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP3621508714.mp3",
    "date": "2026-12-12T01:29:00.000Z",
-   "duree": "58 min",
+   "duree": "55 min",
    "resume": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) The growing troubles facing the AI infrastructure buildout 2) Nvidia's reluctance to backstop neocloud financing 3) How rising interest rates and political…",
    "podcast": "Big Technology Podcast",
    "zone": "International",
@@ -329,19 +329,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 372,
    "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
-   "titre": "Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3",
-   "date": "2026-12-10T14:57:00.000Z",
-   "duree": "1 h 21",
-   "resume": "Ric Cabot grew up surrounded by socks. His father opened a hosiery mill in Northfield, Vermont, when Ric was 13, and by the 1990s the family business was making socks for brands like Gap, Banana Republic, and J.Crew. Then, one by one, those customers began…",
-   "podcast": "How I Built This",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 29748,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Meet the man who designed Anthropic’s wild corporate structure",
@@ -589,6 +576,19 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 3175,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3",
+   "date": "2026-12-07T08:10:00.000Z",
+   "duree": "1 h 21",
+   "resume": "Ric Cabot grew up surrounded by socks. His father opened a hosiery mill in Northfield, Vermont, when Ric was 13, and by the 1990s the family business was making socks for brands like Gap, Banana Republic, and J.Crew. Then, one by one, those customers began…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "LEGO",
