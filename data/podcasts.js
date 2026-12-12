@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-12T06:18:16.147Z",
+ "miseAJour": "2026-12-12T11:56:00.379Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,45 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Business History: How Warren Buffett Found Value No One Else Saw",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/a88ae3fe-1ede-4444-b03d-64be66880c9f.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-12T10:00:00.000Z",
+   "duree": "44 min",
+   "resume": "Today, we’re sharing an episode from Business History, a podcast from former Planet Money hosts Jacob Goldstein and Robert Smith. Business History brings to life the greatest innovations, the boldest entrepreneurs and the craziest mavericks in the annals of…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
+  {
+   "titre": "Why the SpaceX-Tesla merger fell apart",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4432531841.mp3",
+   "date": "2026-12-12T10:00:00.000Z",
+   "duree": "43 min",
+   "resume": "My guest today is Sean O'Kane, a former Verge reporter who just joined The Wall Street Journal to cover Tesla. He'd barely started at the Journal when Tesla and SpaceX called off their merger talks, right as a lot of people thought a deal was about to be…",
+   "podcast": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "[BONUS] - Les mots écos. Présidentielle 2027 : Comment est taxé l'héritage en France ?",
+   "lien": "https://shows.acast.com/la-story/episodes/bonus-les-mots-ecos-presidentielle-2027-comment-est-taxe-lhe",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1c380816994c09b6830e2d/media.mp3",
+   "date": "2026-12-12T08:50:00.000Z",
+   "duree": "11 min",
+   "resume": "Le sujet des droits de succession agite la campagne présidentielle. Dans le bonus de «La Story», le podcast d’actualité des «Echos», Clara Grouzis et Marie-Eve Frénay décryptent la manière dont l’héritage est taxé en France. Vous vous informez beaucoup… mais…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "AI Buildout in Trouble?, Sam Altman’s Future, Dario Unleashed",
    "lien": "",
@@ -539,19 +578,6 @@ window.PODCASTS = {
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
-   "titre": "Pourquoi tant de Chinois s'installent au Japon ?",
-   "lien": "https://shows.acast.com/la-story/episodes/pourquoi-tant-de-chinois-sinstallent-au-japon",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b16bb66211ae0db4636b1ce/media.mp3",
-   "date": "2026-12-07T15:50:00.000Z",
-   "duree": "23 min",
-   "resume": "En crise démographique, le Japon attire de plus en plus les populations chinoises aisées. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et Yann Rousseau reviennent sur un phénomène qui inquiète au Japon dans un contexte de tensions…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "Are tech CEOs dictators?",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9089673059.mp3",
@@ -825,19 +851,6 @@ window.PODCASTS = {
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
   },
   {
-   "titre": "Grindr’s CEO says straight dating apps are doing it wrong",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2938580419.mp3",
-   "date": "2026-11-30T10:00:00.000Z",
-   "duree": "1 h 07",
-   "resume": "For this one, we asked you, our beloved audience, for the questions you wanted Grinder CEO George Arison to answer. And they were really good questions, about capacity, crashes, UX, AI, and more. Grindr as an app is “iconically bad,” as one of you wrote, and…",
-   "podcast": "Decoder",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 3175,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
    "titre": "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3",
@@ -862,19 +875,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 297,
    "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
-   "titre": "Allies, pals, and companions: Adam Grant on relationships that make or break business",
-   "lien": "",
-   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/45c195b2-b353-45cd-aa1a-007d03ceb44e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-11-28T10:00:00.000Z",
-   "duree": "24 min",
-   "resume": "Only about half the people you call friends see you the same way, according to research Adam Grant describes in this special episode, recorded live at the Masters of Scale Summit in San Francisco. The bestselling author and organizational psychologist joins…",
-   "podcast": "Masters of Scale",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 3959,
-   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
   },
   {
    "titre": "Warner's Big Year, Tidal's AI Ban and What 2027 Holds",

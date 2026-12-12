@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-12T06:18:16.147Z",
+ "miseAJour": "2026-12-12T11:56:00.379Z",
  "articles": [
   {
    "titre": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -40,14 +40,6 @@ window.ACTUS = {
    "resume": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into…",
    "source": "The Verge",
    "zone": "International"
-  },
-  {
-   "titre": "Ils peuvent conserver des informations pendant 500 ans et sont faciles à consulter: face aux cybermenaces, les microfilms font leur retour, portés par un acteur historique, Kodak",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ils-peuvent-conserver-des-informations-pendant-500-ans-et-sont-faciles-a-consulter-face-aux-cybermenaces-les-microfilms-font-leur-retour-portes-par-un-acteur-historique-kodak_AV-202612110704.html",
-   "date": "2026-12-11T17:32:35.000Z",
-   "resume": "Arrêtée en 2023, la production de microfilms a finalement repris chez Kodak. Sa durée de conservation longue durée et son caractère analogique font de ce support une solution sûre pour stocker des données sensibles en…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "Google améliore son outil gratuit pour distinguer les vraies photos des images générées par IA",
@@ -864,6 +856,14 @@ window.ACTUS = {
    "resume": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
    "source": "OpenAI",
    "zone": "International"
+  },
+  {
+   "titre": "\"On en a trop. On n'en veut plus\": de l'Irlande à la France, la fronde des riverains contre les data centers géants prend de l'ampleur",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/on-en-a-trop-on-n-en-veut-plus-de-l-irlande-a-la-france-la-fronde-des-riverains-contre-les-data-centers-geants-prend-de-l-ampleur_AD-202612090338.html",
+   "date": "2026-12-09T08:58:53.000Z",
+   "resume": "De l'Irlande à la Finlande, en passant par la France et l'Allemagne, les projets de centres de données suscitent une opposition croissante. En cause? Leur consommation massive d'électricité et d'eau, les nuisances pour…",
+   "source": "BFM Tech",
+   "zone": "France"
   },
   {
    "titre": "Scaling a coordinated response to critical vulnerabilities",
