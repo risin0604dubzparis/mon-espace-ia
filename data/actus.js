@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-13T17:53:54.484Z",
+ "miseAJour": "2026-12-13T23:48:37.449Z",
  "articles": [
+  {
+   "titre": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "lien": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "date": "2026-12-13T21:51:05.000Z",
+   "resume": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Claude users’ biggest request is AI safety",
+   "lien": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "date": "2026-12-13T19:33:17.000Z",
+   "resume": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "There’s more to the AI viking slop that’s circulating the internet",
    "lien": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
@@ -338,14 +354,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "lien": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "date": "2026-12-11T07:41:20.000Z",
-   "resume": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "SEO et intelligence artificielle : comment l’expertise métier permet de concevoir ses propres outils",
    "lien": "https://www.frenchweb.fr/seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-ses-propres-outils/900000113?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-11T06:17:17.000Z",
@@ -360,14 +368,6 @@ window.ACTUS = {
    "resume": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
    "source": "FrenchWeb",
    "zone": "France"
-  },
-  {
-   "titre": "Nvidia’s stock gives back its Huang bump entirely",
-   "lien": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "date": "2026-12-11T00:55:42.000Z",
-   "resume": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
