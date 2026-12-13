@@ -1,5 +1,5 @@
 window.NOUVEAUTES = {
- "miseAJour": "2026-12-13T11:57:34.431Z",
+ "miseAJour": "2026-12-13T17:53:54.484Z",
  "premiereVeille": "2026-12-10",
  "elements": [
   {

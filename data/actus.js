@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-13T11:57:34.431Z",
+ "miseAJour": "2026-12-13T17:53:54.484Z",
  "articles": [
+  {
+   "titre": "There’s more to the AI viking slop that’s circulating the internet",
+   "lien": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "date": "2026-12-13T16:00:00.000Z",
+   "resume": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "lien": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "date": "2026-12-13T15:00:00.000Z",
+   "resume": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
    "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
@@ -367,22 +383,6 @@ window.ACTUS = {
    "date": "2026-12-10T21:59:56.000Z",
    "resume": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the…",
    "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "lien": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "date": "2026-12-10T21:20:03.000Z",
-   "resume": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Google engineer resigns over ‘reckless pace of AI development’",
-   "lien": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "date": "2026-12-10T21:14:59.000Z",
-   "resume": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {

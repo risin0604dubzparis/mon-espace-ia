@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-13T11:57:34.431Z",
+ "miseAJour": "2026-12-13T17:53:54.484Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "The AI Gap Is Becoming a Chasm",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131295421/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439261921-44100-2-bd07d41c652a58.mp3",
+   "date": "2026-12-13T13:13:35.000Z",
+   "duree": "26 min",
+   "resume": "While leading companies are seeing compounding returns from AI agents, others are watching the value of their AI investments flatline or even decline. Drawing on a new essay from Microsoft CEO Satya Nadella, NLW explores how workslop, security challenges and…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "#584 - Alexandre Bompard - Carrefour - Diriger 300 000 personnes sans perdre le goût du risque",
    "lien": "",
@@ -563,19 +576,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "AI Reignites the Fight Over Who Controls Encryption",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/130880848/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438689170-44100-2-3490ba72b58778.mp3",
-   "date": "2026-12-07T19:33:51.000Z",
-   "duree": "29 min",
-   "resume": "During the Crypto Wars of the 1990s, Washington tried to keep strong encryption out of the public’s hands. Now OpenAI and Anthropic say their unreleased models found weaknesses in some of the encryption that protects the internet. The NSA reportedly wants the…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "Alerte crypto : que nous cache la NSA ?",
