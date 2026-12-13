@@ -1,6 +1,14 @@
 window.ACTUS = {
- "miseAJour": "2026-12-13T06:55:31.581Z",
+ "miseAJour": "2026-12-13T11:57:34.431Z",
  "articles": [
+  {
+   "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+   "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
+   "date": "2026-12-13T11:02:19.000Z",
+   "resume": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Dans…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
   {
    "titre": "Google may have paused its work with data labeling startup Mercor",
    "lien": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -759,14 +767,6 @@ window.ACTUS = {
    "date": "2026-12-09T14:30:04.000Z",
    "resume": "Déployé dans Workspace à partir du 9 décembre, l'assistant autonome de Mountain View arrive avec des \"minis\", des agents spécialisés qui rejoignent les équipes comme de nouvelles recrues.",
    "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données",
-   "lien": "https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/",
-   "date": "2026-12-09T14:05:00.000Z",
-   "resume": "D'après le volet français de la deuxième enquête Ipsos pour Deezer, paru le 17 novembre et diffusé en France le 8 décembre, 88 % des Français veulent un signalement systématique de la musique entièrement générée par IA…",
-   "source": "ActuIA",
    "zone": "France"
   },
   {
