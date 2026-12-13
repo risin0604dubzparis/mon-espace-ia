@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-12T23:52:46.123Z",
+ "miseAJour": "2026-12-13T06:55:31.581Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "#584 - Alexandre Bompard - Carrefour - Diriger 300 000 personnes sans perdre le goût du risque",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/d837f0cb-7578-4df2-b0e0-606e414c5577.mp3?_=1796923865",
+   "date": "2026-12-13T03:00:00.000Z",
+   "duree": "2 h 58",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Cet épisode s'inscrit dans une série de rencontres avec des patrons de sociétés du CAC 40. Sur GDIY, nous recevons habituellement uniquement…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "[EXTRAIT] Alexandre Bompard - Le nouveau modèle économique de Carrefour",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/cb666197-0410-4b33-8e94-57f2636e955b.mp3?_=1796748228",
+   "date": "2026-12-13T02:55:00.000Z",
+   "duree": "13 min",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#584 - Alexandre Bompard - Carrefour - Diriger 300 000 personnes sans perdre le goût du risque\" sur…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
   {
    "titre": "Business History: How Warren Buffett Found Value No One Else Saw",
    "lien": "",
@@ -773,19 +799,6 @@ window.PODCASTS = {
    "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
   },
   {
-   "titre": "[EXTRAIT] Graffi Rathamohan - \"J'ai choisi de ralentir alors que mes investisseurs voulaient doubler\"",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/007ed796-5e51-4453-8f2a-a0fd9a9568b3.mp3?_=1795701432",
-   "date": "2026-12-02T02:55:00.000Z",
-   "duree": "15 min",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#582 - Graffi Rathamohan - PNY - Devenir l'institution des burgers\" sur votre plateforme d'écoute.…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
    "titre": "Anthropic Galactic - RDV Tech",
    "lien": "https://frenchspin.fr/2026/12/anthropic-galactic-rdv-tech",
    "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b0ede42a251010def3afb6f/media.mp3",
@@ -862,19 +875,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 29748,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "⁠#581 - Adrien Miniatti - Luni & Shorts - De l'App Store à Hollywood",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/23ddae28-8971-4b80-991d-57e1563ad555.mp3?_=1795613187",
-   "date": "2026-11-29T03:00:00.000Z",
-   "duree": "2 h 40",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Connaissez-vous les micro-dramas ? À 32 ans, Adrien Miniatti s'est lancé dans cet univers avec un objectif : se faire une place face aux géants…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
   },
   {
    "titre": "Warner's Big Year, Tidal's AI Ban and What 2027 Holds",
