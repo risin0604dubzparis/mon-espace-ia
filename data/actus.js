@@ -1,6 +1,110 @@
 window.ACTUS = {
- "miseAJour": "2026-12-14T06:55:48.639Z",
+ "miseAJour": "2026-12-14T12:27:01.165Z",
  "articles": [
+  {
+   "titre": "\"Verkada construit le système d'exploitation de l'IA physique\"",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560375-nous-construisons-le-systeme-d-exploitation-de-l-ia-physique/",
+   "date": "2026-12-14T11:52:10.000Z",
+   "resume": "De la vidéosurveillance au pilotage des magasins et des usines, Verkada se diversifie au-delà de la sécurité. Son cofondateur et CEO Filip Kaliszan détaille au JDN sa feuille de route pour imposer sa plateforme.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Neuralese : quand les agents IA n'ont plus besoin de notre langage",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560189-neuralese-quand-les-agents-ia-n-ont-plus-besoin-de-notre-langage/",
+   "date": "2026-12-14T11:50:03.000Z",
+   "resume": "Le prochain défi de l'IA ne sera peut-être plus de comprendre ce que nous disons, mais de garder le contrôle quand les agents n'ont plus besoin de notre langage.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Meta Muse vs OpenAI Dots : le match des agents IA qui agissent à votre place",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560379-meta-muse-vs-openai-dots-le-match-des-agents-ia-qui-agissent-a-votre-place/",
+   "date": "2026-12-14T11:20:14.000Z",
+   "resume": "Lancés en France début décembre, les agents IA du groupe de Mark Zuckerberg et du créateur de ChatGPT réservent, comparent et remplissent des formulaires à votre place. Nous les avons testés sur quatre cas concrets.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "L'IA, élixir de jouvence des géants de la Silicon Valley ?",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560331-l-ia-elixir-de-jouvence-des-geants-de-la-silicon-valley/",
+   "date": "2026-12-14T11:10:04.000Z",
+   "resume": "Avec Retro Biosciences, le patron d'OpenAI met l'IA au service de la longévité. Une quête qui soulève une question : qui vivra plus longtemps, et à quel prix ?",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "L'Otan teste de nouvelles solutions d'IA avec Oracle et Palantir",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/l-otan-teste-de-nouvelles-solutions-d-ia-avec-oracle-et-palantir",
+   "date": "2026-12-14T11:01:17.000Z",
+   "resume": "Oracle, Palantir et l'accélérateur d'innovation de défense de l'Otan (DIANA) ont collaboré pour permettre à des entreprises spécialisées dans les technologies de défense de tester leurs solutions d'intelligence…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "L’armée de l’Air teste une IA embarquée à bord d’un Mirage 2000D",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/l-armee-de-l-air-teste-une-ia-embarquee-a-bord-d-un-mirage-2000d",
+   "date": "2026-12-14T10:33:20.000Z",
+   "resume": "L’armée de l’Air et de l’Espace a réalisé un premier vol expérimental d’un Mirage 2000D équipé d’un logiciel d’IA développé par Thales. L’expérimentation porte sur l’aide à la décision en vol, avec pour objectif de…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Suppressions de postes : l'IA déclenche-t-elle vraiment la décision ?",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560343-suppressions-de-postes-l-ia-declenche-t-elle-vraiment-la-decision/",
+   "date": "2026-12-14T10:30:09.000Z",
+   "resume": "L'IA peut déclencher des suppressions de postes, orienter leur choix ou accompagner les départs. L'annonce seule ne permet pas de trancher.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Google étend mondialement son agent Gemini aux entreprises",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-etend-mondialement-son-agent-gemini-aux-entreprises",
+   "date": "2026-12-14T10:15:27.000Z",
+   "resume": "Intégré à Workspace et connecté aux principales applications métiers, il doit automatiser des processus complexes. Le groupe introduit également des agents spécialisés, baptisés minis, et prévoit d'intégrer des modèles…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+   "lien": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
+   "date": "2026-12-14T09:25:15.000Z",
+   "resume": "Nvidia tire 93 % de son chiffre d'affaires des centres de données. Vingt ans de code d'IA se sont écrits pour CUDA, son logiciel présenté en 2006, et la mémoire embarquée fixe la taille du modèle qu'une machine charge.…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé",
+   "lien": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
+   "date": "2026-12-14T09:20:00.000Z",
+   "resume": "PANAME, publié par la CNIL, l'ANSSI, Inria et le PEReN, rejoue sur un modèle d'IA les attaques d'inférence d'appartenance et de reconstruction, et rend praticables les tests que l'avis 28/2024 du CEPD attend d'un modèle…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "IA en entreprise : pourquoi le socle de données précède le modèle",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele",
+   "date": "2026-12-14T08:45:00.000Z",
+   "resume": "Le 10 décembre 2026, Palantir et Thinking Machines Lab ont annoncé un partenariat permettant aux entreprises clientes de spécialiser des modèles d’intelligence artificielle à partir de leurs données opérationnelles.…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "OpenAI accuse un retard de 42 % sur ses objectifs de ventes aux entreprises",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-un-retard-de-42-sur-ses-objectifs-de-ventes-aux-entreprises",
+   "date": "2026-12-14T08:30:00.000Z",
+   "resume": "OpenAI peine à tenir ses objectifs commerciaux, particulièrement sur le marché des entreprises. Selon des données financières internes révélées par le Wall Street Journal, ses revenus professionnels progressent moins…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Bill Gates réitère son soutien à OpenAI et Anthropic pour encadrer la puissance de l’IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia",
+   "date": "2026-12-14T07:35:00.000Z",
+   "resume": "Le cofondateur de Microsoft renouvelle son soutien aux propositions des dirigeants d’OpenAI et d’Anthropic visant à encadrer le développement des modèles d’intelligence artificielle les plus avancés. Ralentissement de…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
   {
    "titre": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
    "lien": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
@@ -538,14 +642,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Meta FAIR reconstruit l'image, le son et les dialogues de films à partir de l'IRM",
-   "lien": "https://www.actuia.com/actualite/meta-fair-reconstruit-limage-le-son-et-les-dialogues-de-films-a-partir-de-lirm/",
-   "date": "2026-12-10T14:15:00.000Z",
-   "resume": "Brain Perception Decoder, publié le 10 décembre par Meta FAIR avec l'ENS, l'Inserm, Inria et le CEA, s'appuie sur une version IRM d'Universal Brain Model, présenté la veille. Le modèle prédit, à partir de 30 secondes…",
-   "source": "ActuIA",
-   "zone": "France"
-  },
-  {
    "titre": "Honoring human rights defenders",
    "lien": "https://openai.com/index/honoring-human-rights-defenders",
    "date": "2026-12-10T14:00:00.000Z",
@@ -570,30 +666,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "IA : les modèles à poids ouverts captent 78 % des tokens sur OpenRouter",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-les-modeles-a-poids-ouverts-captent-78-des-tokens-sur-openrouter",
-   "date": "2026-12-10T13:28:19.000Z",
-   "resume": "Portés par la montée en puissance de l'IA agentique et la percée des fournisseurs chinois, les modèles à poids ouverts concentrent désormais 78 % des tokens traités sur OpenRouter. Les modèles propriétaires conservent…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "AMD accélère de 84 % la génération vidéo avec ComfyUI sur Radeon AI Pro R9700",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/amd-accelere-de-84-la-generation-video-avec-comfyui-sur-radeon-ai-pro-r9700",
-   "date": "2026-12-10T13:10:41.000Z",
-   "resume": "En optimisant ComfyUI pour sa carte graphique Radeon AI Pro R9700, AMD annonce des gains de performances allant jusqu'à 84 % pour la génération vidéo, 66 % pour l'image et 54 % pour la musique. Ces améliorations…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Les agents d'IA n'ont pas inventé le « neuralese » dont parle Microsoft",
-   "lien": "https://www.actuia.com/actualite/les-agents-dia-nont-pas-invente-le-neuralese-dont-parle-microsoft/",
-   "date": "2026-12-10T12:08:00.000Z",
-   "resume": "Le 8 décembre, Brad Smith, président de Microsoft, a écrit que des agents d'IA communiquent en « neuralese », sans exemple ni modèle nommé, dans un texte qui réclame une loi fédérale sur la sécurité de l'IA au premier…",
-   "source": "ActuIA",
-   "zone": "France"
-  },
-  {
    "titre": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
    "lien": "https://www.anthropic.com/news/risk-report-updates",
    "date": "2026-12-10T12:00:00.000Z",
@@ -610,27 +682,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "DeepSeek vise une valorisation de 250 Md$ pour son introduction en Bourse",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-vise-une-valorisation-de-250-md-pour-son-introduction-en-bourse",
-   "date": "2026-12-10T10:22:17.000Z",
-   "resume": "La start-up chinoise spécialisée dans l'IA envisagerait une introduction à la Bourse de Shanghai avec une valorisation proche de 250 Md$. Selon Reuters, DeepSeek souhaite déposer son dossier d'ici au 6 février 2027,…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "L’IA ouvre aux PME les portes du logiciel métier sur mesure",
    "lien": "https://www.maddyness.com/2026/12/10/lia-ouvre-aux-pme-les-portes-du-logiciel-metier-sur-mesure/",
    "date": "2026-12-10T10:00:06.000Z",
    "resume": "L’article L’IA ouvre aux PME les portes du logiciel métier sur mesure est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "source": "Maddyness",
-   "zone": "France"
-  },
-  {
-   "titre": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
-   "date": "2026-12-10T09:19:37.000Z",
-   "resume": "Selon une étude publiée le 9 décembre 2026 par OpenAI, la consommation électrique moyenne d'une requête adressée à ChatGPT ou Codex a diminué de 27 % entre mars et juillet, tandis que la consommation d'eau directe dans…",
-   "source": "Le Monde Informatique",
    "zone": "France"
   },
   {
@@ -655,14 +711,6 @@ window.ACTUS = {
    "date": "2026-12-10T08:37:42.000Z",
    "resume": "FACTORIAL signe un accord pour racheter KENJO et acquiert AGYN pour lancer son laboratoire d’IA",
    "source": "FrenchWeb",
-   "zone": "France"
-  },
-  {
-   "titre": "Know Your Agent : qui autorise un agent IA à engager une entreprise ?",
-   "lien": "https://www.maddyness.com/2026/12/10/know-your-agent-qui-autorise-un-agent-ia-a-engager-une-entreprise/",
-   "date": "2026-12-10T08:00:52.000Z",
-   "resume": "L’article Know Your Agent : qui autorise un agent IA à engager une entreprise ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-   "source": "Maddyness",
    "zone": "France"
   },
   {
@@ -778,67 +826,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Gemini Agent : la riposte de Google à Claude et ChatGPT dans l'entreprise",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560059-gemini-agent-la-riposte-de-google-a-claude-et-chatgpt-dans-l-entreprise/",
-   "date": "2026-12-09T14:30:04.000Z",
-   "resume": "Déployé dans Workspace à partir du 9 décembre, l'assistant autonome de Mountain View arrive avec des \"minis\", des agents spécialisés qui rejoignent les équipes comme de nouvelles recrues.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "Ces derniers modèles menacent les bases de la sécurité du net, Anthropic bride désormais son IA pour empêcher la recherche de nouvelles failles dans le chiffrement",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ces-derniers-modeles-menacent-les-bases-de-la-securite-du-net-anthropic-bride-desormais-son-ia-pour-empecher-la-recherche-de-nouvelles-failles-dans-le-chiffrement_AD-202612090518.html",
    "date": "2026-12-09T13:27:53.000Z",
    "resume": "La start-up américaine Anthropic a annoncé mardi une nouvelle règle, qui interdit l'utilisation de son IA pour \"résoudre les problèmes\" dont dépend la sécurité du chiffrement, domaine dans lequel ses modèles et ceux…",
    "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Accenture et HEC Paris s’allient pour former les futurs managers de l’IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/accenture-et-hec-paris-s-allient-pour-former-les-futurs-managers-de-l-ia",
-   "date": "2026-12-09T13:16:07.000Z",
-   "resume": "Accenture renforce son partenariat avec HEC Paris autour d’une chaire d’enseignement consacrée à l’IA. D’une durée de trois ans, cette collaboration vise à rapprocher les compétences académiques des besoins…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Nano Banana 3 : Google affine la retouche d'images par IA avec les calques",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/nano-banana-3-google-affine-la-retouche-d-images-par-ia-avec-les-calques",
-   "date": "2026-12-09T12:08:35.000Z",
-   "resume": "Google enrichit son modèle de génération d'images par intelligence artificielle avec des fonctions d'édition ciblée, de décomposition des visuels en calques et d'export de fichiers SVG contenant du texte modifiable.…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "A l'heure de l'intelligence artificielle, la singularité devient le nouveau luxe",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1559969-a-l-heure-de-l-intelligence-artificielle-la-singularite-devient-le-nouveau-luxe/",
-   "date": "2026-12-09T10:37:42.000Z",
-   "resume": "Jamais les marques n'ont disposé d'autant de moyens pour se différencier. Et pourtant, jamais elles n'ont autant risqué de se ressembler.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Agents IA : le vrai chantier, c'est la mémoire qu'on leur donne",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1559983-agents-ia-le-vrai-chantier-c-est-la-memoire-qu-on-leur-donne/",
-   "date": "2026-12-09T10:37:30.000Z",
-   "resume": "Un agent IA sans mémoire comble le vide avec du plausible. Retour d'expérience : la donnée historisée, les décisions écrites et le contexte partagé comptent plus que le modèle.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Produits d'IA : Il faut remettre la conformité au premier plan, dès la phase de conception",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1559989-produits-d-ia-il-faut-remettre-la-conformite-au-premier-plan-des-la-phase-de-conception/",
-   "date": "2026-12-09T10:37:20.000Z",
-   "resume": "Avec l'AI Act, la conformité des produits d'IA se joue dès leur conception, en associant juristes et équipes produit.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "IA en RH : 91% de DRH à l'aise, mais sans gouvernance",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1559991-ia-en-rh-91-de-drh-a-l-aise-mais-sans-gouvernance/",
-   "date": "2026-12-09T10:37:10.000Z",
-   "resume": "Derrière l'optimisme déclaratif de 91% des DRH, le manque de gouvernance IA expose les entreprises face au CSE et à l'AI Act.",
-   "source": "Journal du Net",
    "zone": "France"
   },
   {
@@ -950,14 +942,6 @@ window.ACTUS = {
    "lien": "https://www.frenchweb.fr/seo-geo-quand-google-repond-que-vaut-encore-le-clic-en-2027/900000095?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-07T08:01:14.000Z",
    "resume": "MARKETING IRL · Richard Menneveux · 07/12/2026 Les assistants IA peuvent faire entrer une marque dans la sélection d’un acheteur avant sa première visite sur un site marchand. Dans cet entretien avec FRENCHWEB, Alban…",
-   "source": "FrenchWeb",
-   "zone": "France"
-  },
-  {
-   "titre": "YOUTUBE exclut les titres entièrement générés par IA des revenus d’abonnement",
-   "lien": "https://www.frenchweb.fr/breaking-news/youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement/d45fe937-5fb7-4d9f-9f30-0fdf960e2006?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "date": "2026-12-06T06:34:37.000Z",
-   "resume": "YOUTUBE exclut les titres entièrement générés par IA des revenus d’abonnement",
    "source": "FrenchWeb",
    "zone": "France"
   },

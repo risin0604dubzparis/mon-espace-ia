@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-14T06:55:48.639Z",
+ "miseAJour": "2026-12-14T12:27:01.165Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Stack Overflow’s boss insists it isn’t dying",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7441440683.mp3",
+   "date": "2026-12-14T10:00:00.000Z",
+   "duree": "1 h 09",
+   "resume": "My guest today is Prashanth Chandrasekar, the CEO of Stack Overflow. This is Prashanth's third time on Decoder, and every time we talk, Stack Overflow is a different company, because AI keeps changing how people write code. Agents are now writing a huge…",
+   "podcast": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Zynga: Mark Pincus. How FarmVille took over Facebook",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9745332538.mp3",
+   "date": "2026-12-14T08:10:00.000Z",
+   "duree": "1 h 23",
+   "resume": "After being pushed out of two companies he founded, Mark Pincus was determined to stay in control of his next venture. Then, in 2007, when Facebook opened its platform to outside developers, he saw an opportunity to build a business around social gaming.…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
   {
    "titre": "The AI Gap Is Becoming a Chasm",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant",
@@ -747,19 +773,6 @@ window.PODCASTS = {
    "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
   },
   {
-   "titre": "The head of Zocdoc is preparing for a world without websites",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5244985983.mp3",
-   "date": "2026-12-03T10:00:00.000Z",
-   "duree": "1 h 01",
-   "resume": "My guest today is Oliver Kharraz, the CEO of Zocdoc. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation…",
-   "podcast": "Decoder",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 3175,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
    "titre": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8553671103.mp3",
@@ -914,19 +927,6 @@ window.PODCASTS = {
    "categorie": "Tech & société",
    "avis": 933,
    "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
-  },
-  {
-   "titre": "Wikipedia: Jimmy Wales. The Man Who Trusted Strangers to Build an Encyclopedia (2018)",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5702291377.mp3",
-   "date": "2026-11-26T05:00:00.000Z",
-   "duree": "42 min",
-   "resume": "While running an internet search business in the late 1990s, Jimmy Wales began exploring an ambitious idea: an encyclopedia built for the web. His first attempt relied on experts and moved painfully slowly. But in 2001, he launched Wikipedia, inviting…",
-   "podcast": "How I Built This",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 29748,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "The brain helped us build AI. Now AI is explaining the brain.",
