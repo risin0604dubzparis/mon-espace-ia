@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-14T12:27:01.165Z",
+ "miseAJour": "2026-12-14T18:07:28.637Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "GPT-6.3 Astra : OpenAI reprend le pouvoir !",
+   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/gpt-6-3-astra-openai-reprend-le-pouvoir",
+   "audio": "https://audio.ausha.co/jzrNXuxJYGKG.mp3?t=1797265585",
+   "date": "2026-12-14T17:00:00.000Z",
+   "duree": "36 min",
+   "resume": "Le 11 décembre, OpenAI dévoile GPT-6.3 Astra et reprend l’avantage sur Anthropic dans le domaine du code, avec un coût par tâche jusqu’à 11 fois inférieur sur certains benchmarks. Une offensive qui tombe au moment où Anthropic a décidé de ralentir la sortie…",
+   "podcast": "Silicon Carne",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 505,
+   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
+  },
+  {
+   "titre": "Ce que l'IA fait déjà aux métiers",
+   "lien": "https://shows.acast.com/la-story/episodes/ce-que-lia-fait-deja-a-certains-metiers",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1ff9c4a4ef7152c937803f/media.mp3",
+   "date": "2026-12-14T15:50:00.000Z",
+   "duree": "27 min",
+   "resume": "Collaborateurs et entreprises s’emparent, chacun à leur niveau et à leur échelle de l’intelligence artificielle (IA). Dans « La Story », le podcast d’actualité des « Échos», Pierrick Fay et Matthieu Quiret décryptent l’impact qu’a déjà cette technologie sur…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "Stack Overflow’s boss insists it isn’t dying",
    "lien": "",
@@ -513,19 +539,6 @@ window.PODCASTS = {
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
-   "titre": "Comment la brasserie Guinness a rajeuni son image",
-   "lien": "https://shows.acast.com/la-story/episodes/comment-la-brasserie-guinness-a-rajeuni-son-image",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b18105b77818589a1683994/media.mp3",
-   "date": "2026-12-08T15:50:00.000Z",
-   "duree": "18 min",
-   "resume": "La brasserie Guinness, née il y a plus de 250 ans se réinvente alors que le marché de l’alcool souffre. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et Florence Bauchard racontent la relance de cette entreprise. Vous vous informez…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "RDV Tech, le Netflix de la tech – RDV Tech",
    "lien": "https://frenchspin.fr/2026/12/rdv-tech-le-netflix-de-la-tech-rdv-tech/",
    "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b1810bdced573913bba9a9a/media.mp3",
@@ -706,19 +719,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "L’AFTER : Jensen Huang acculé, OpenAI dévisse, Musk sous pression !",
-   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/l-after-jensen-huang-accule-openai-devisse-musk-sous-pression",
-   "audio": "https://audio.ausha.co/1P3K2hpgErRX.mp3?t=1796403550",
-   "date": "2026-12-04T18:15:00.000Z",
-   "duree": "1 h 54",
-   "resume": "Jensen Huang mis en cause au Sénat, des puces Nvidia retrouvées en Chine malgré les sanctions et Trump qui fait la promotion de Nvidia depuis le Bureau ovale : qui contrôle vraiment la tech américaine ? Pendant ce temps, OpenAI dévisse, Dario Amodei veut…",
-   "podcast": "Silicon Carne",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 505,
-   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
    "titre": "Can A.I. Help You Get a Second Date?",
