@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-14T18:07:28.637Z",
+ "miseAJour": "2026-12-14T23:58:52.916Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "How GPT-6.3 Astra Changes What You Can Build With AI",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131390921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439394054-44100-2-02a5f230fea0f8.mp3",
+   "date": "2026-12-14T19:37:11.000Z",
+   "duree": "29 min",
+   "resume": "OpenAI’s GPT-6.3 Astra is making some of the most ambitious uses of AI dramatically more affordable. NLW explores the controversy around viral game development demos, the economics of frontier intelligence and why native audio and video understanding could…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "GPT-6.3 Astra : OpenAI reprend le pouvoir !",
    "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/gpt-6-3-astra-openai-reprend-le-pouvoir",
@@ -511,19 +524,6 @@ window.PODCASTS = {
    "categorie": "Tech & société",
    "avis": 933,
    "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
-  },
-  {
-   "titre": "Apparently Anthropic Just Solved Math",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Apparently-Anthropic-Just-Solved-Math-e3trf2i",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/130972178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438815456-44100-2-1a00cfe560b1b.mp3",
-   "date": "2026-12-08T22:28:22.000Z",
-   "duree": "26 min",
-   "resume": "Anthropic mathematician Levent Alpöge says he and a colleague used Claude to find a single definition that could settle the abc conjecture and several other major problems in number theory. Alpöge has yet to publish the full proofs. If they hold up, what…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "Maths vs IA : La fin d'une ère pour les chercheurs ?",

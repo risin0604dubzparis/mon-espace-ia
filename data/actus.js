@@ -1,11 +1,75 @@
 window.ACTUS = {
- "miseAJour": "2026-12-14T18:07:28.637Z",
+ "miseAJour": "2026-12-14T23:58:52.916Z",
  "articles": [
+  {
+   "titre": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+   "lien": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "date": "2026-12-14T20:41:52.000Z",
+   "resume": "Perplexity's pivot to enterprise AI is working.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
    "lien": "https://openai.com/index/norad-tracks-santa-2026",
    "date": "2026-12-14T20:00:00.000Z",
-   "resume": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+   "resume": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "lien": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "date": "2026-12-14T19:38:11.000Z",
+   "resume": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "lien": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "date": "2026-12-14T19:32:28.000Z",
+   "resume": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "date": "2026-12-14T19:00:00.000Z",
+   "resume": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Apple’s iOS 27.3 update expands Siri AI",
+   "lien": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "date": "2026-12-14T18:32:19.000Z",
+   "resume": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Apple is delaying Siri Recap and Live Rewind",
+   "lien": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "date": "2026-12-14T18:16:12.000Z",
+   "resume": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Meet Skydive",
+   "lien": "https://openai.com/index/meet-skydive",
+   "date": "2026-12-14T18:00:00.000Z",
+   "resume": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "Is insurance the answer?",
+   "lien": "https://openai.com/index/is-insurance-the-answer",
+   "date": "2026-12-14T18:00:00.000Z",
+   "resume": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -31,6 +95,14 @@ window.ACTUS = {
    "date": "2026-12-14T17:00:00.000Z",
    "resume": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the…",
    "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "lien": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "date": "2026-12-14T17:00:00.000Z",
+   "resume": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -194,6 +266,14 @@ window.ACTUS = {
    "zone": "France"
   },
   {
+   "titre": "Preserving human understanding in the age of superintelligence",
+   "lien": "https://openai.com/index/preserving-human-understanding",
+   "date": "2026-12-14T12:00:00.000Z",
+   "resume": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
    "titre": "\"Verkada construit le système d'exploitation de l'IA physique\"",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560375-nous-construisons-le-systeme-d-exploitation-de-l-ia-physique/",
    "date": "2026-12-14T11:52:10.000Z",
@@ -207,14 +287,6 @@ window.ACTUS = {
    "date": "2026-12-14T11:01:17.000Z",
    "resume": "Oracle, Palantir et l'accélérateur d'innovation de défense de l'Otan (DIANA) ont collaboré pour permettre à des entreprises spécialisées dans les technologies de défense de tester leurs solutions d'intelligence…",
    "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "\"Nous ne savons pas ce qui se passe à l'intérieur\": Dario Amodei, patron d'Anthropic, réitère ses avertissements sur les dangers de l'intelligence artificielle",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-ne-savons-pas-ce-qui-se-passe-a-l-interieur-dario-amodei-patron-d-anthropic-reitere-ses-avertissements-sur-les-dangers-de-l-intelligence-artificielle_AD-202612140413.html",
-   "date": "2026-12-14T10:49:43.000Z",
-   "resume": "Interrogé par la chaîne de télévision américaine CBS, Dario Amodei, dirigeant de l'entreprise Anthropic, qui développe l'IA Claude, a réaffirmé ses positions sur l'incompréhension et les dangers liés à cette technologie.",
-   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -290,6 +362,14 @@ window.ACTUS = {
    "zone": "France"
   },
   {
+   "titre": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "lien": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "date": "2026-12-14T00:00:00.000Z",
+   "resume": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
    "titre": "In 2027, Apple could launch smart glasses and so many iPhones",
    "lien": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
    "date": "2026-12-13T21:51:05.000Z",
@@ -306,8 +386,8 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "There’s more to the AI viking slop that’s circulating the internet",
-   "lien": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "titre": "There’s more to the AI Viking slop that’s circulating on the internet",
+   "lien": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
    "date": "2026-12-13T16:00:00.000Z",
    "resume": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
    "source": "TechCrunch",
@@ -330,7 +410,7 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Google may have paused its work with data labeling startup Mercor",
+   "titre": "Google may have paused its work with data-labeling startup Mercor",
    "lien": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
    "date": "2026-12-12T20:50:56.000Z",
    "resume": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
@@ -378,43 +458,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "lien": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "date": "2026-12-12T00:11:21.000Z",
-   "resume": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "date": "2026-12-11T23:13:05.000Z",
-   "resume": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "lien": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "date": "2026-12-11T20:57:05.000Z",
-   "resume": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Introducing GPT‑6.3 Astra",
    "lien": "https://openai.com/index/introducing-gpt-6-3-astra",
    "date": "2026-12-11T19:00:00.000Z",
    "resume": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
    "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "date": "2026-12-11T19:00:00.000Z",
-   "resume": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into…",
-   "source": "The Verge",
    "zone": "International"
   },
   {
@@ -448,30 +496,6 @@ window.ACTUS = {
    "resume": "Plus de dix ans après l’échec de son smartphone, Amazon réfléchit au développement de nouveaux appareils mobiles qui, cette fois, intégreraient Alexa en tant qu’assistant IA. Amazon travaille sur le développement…",
    "source": "Siècle Digital",
    "zone": "France"
-  },
-  {
-   "titre": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "lien": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "date": "2026-12-11T16:10:27.000Z",
-   "resume": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "lien": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "date": "2026-12-11T16:05:06.000Z",
-   "resume": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI…",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "The minimalist phones are starting to figure it out",
-   "lien": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-   "date": "2026-12-11T15:00:00.000Z",
-   "resume": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "Easing power grid congestion",
@@ -834,14 +858,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "lien": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "date": "2026-12-09T16:00:00.000Z",
-   "resume": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "\"Nous nous intéressons activement à ces propositions de loi et nous saluons globalement leur introduction\": plaidant pour un ralentissement de la course à l'IA, le patron d'Anthropic accueille favorablement les projets californiens de régulation",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-nous-interessons-activement-a-ces-propositions-de-loi-et-nous-saluons-globalement-leur-introduction-plaidant-pour-un-ralentissement-de-la-course-a-l-ia-le-patron-d-anthropic-accueille-favorablement-les-projets-californiens-de-regulation_AD-202612090629.html",
    "date": "2026-12-09T15:48:10.000Z",
@@ -866,20 +882,12 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "How much water and electricity does AI use?",
-   "lien": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "date": "2026-12-09T09:00:00.000Z",
-   "resume": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Scaling a coordinated response to critical vulnerabilities",
-   "lien": "https://openai.com/index/vulnerability-response-with-ai",
-   "date": "2026-12-08T18:00:00.000Z",
-   "resume": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "source": "OpenAI",
-   "zone": "International"
+   "titre": "Tuerie de Tumbler Ridge: OpenAI accusée d’avoir ignoré les signaux d’alerte et d’avoir permis à ChatGPT d’aider la suspecte",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/tuerie-de-tumbler-ridge-open-ai-accusee-d-avoir-ignore-les-signaux-d-alerte-et-d-avoir-permis-a-chat-gpt-d-aider-la-suspecte_AD-202612090358.html",
+   "date": "2026-12-09T09:41:29.000Z",
+   "resume": "La famille d'une victime de la tuerie de Tumbler Ridge, qui a fait huit morts en février 2026, accuse OpenAI d'avoir permis à ChatGPT d’encourager l’attaque sans alerter les autorités. L'entreprise californienne…",
+   "source": "BFM Tech",
+   "zone": "France"
   },
   {
    "titre": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -912,14 +920,6 @@ window.ACTUS = {
    "resume": "RETHINK SHOPPING · Richard Menneveux · 08/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Lancé dans l’Union européenne, Muse peut rechercher des offres et préparer un achat ou une réservation depuis…",
    "source": "FrenchWeb",
    "zone": "France"
-  },
-  {
-   "titre": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "lien": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "date": "2026-12-08T08:00:00.000Z",
-   "resume": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "source": "OpenAI",
-   "zone": "International"
   },
   {
    "titre": "Join Google and Kaggle’s new AI Evaluation Intensive",
