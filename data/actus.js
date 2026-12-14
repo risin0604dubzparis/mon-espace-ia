@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2026-12-13T23:48:37.449Z",
+ "miseAJour": "2026-12-14T06:55:48.639Z",
  "articles": [
+  {
+   "titre": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
+   "lien": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
+   "date": "2026-12-14T06:40:00.000Z",
+   "resume": "Le Data Act interdit à partir du 12 janvier 2027 les frais de changement de fournisseur de services en ligne ; Mistral AI l'applique déjà à ses produits d'IA, alors que les conditions d'OpenAI, d'Anthropic, de Microsoft…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "GPT-6.3 Astra : OpenAI mise sur les coûts d'inférence pour se démarquer",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/gpt-6-3-astra-openai-mise-sur-les-couts-d-inference-pour-se-demarquer",
+   "date": "2026-12-14T06:30:00.000Z",
+   "resume": "Avec GPT-6.3 Astra, OpenAI améliore les capacités de son modèle phare en programmation, en ingénierie et dans le traitement de contenus audiovisuels. Si l'éditeur revendique un meilleur rapport entre performances et…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Les IA ont développé leur propre langue pour échapper au contrôle des humains, les spécialistes s'alarment",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560041-ia-langue/",
+   "date": "2026-12-14T05:55:01.000Z",
+   "resume": "Les intelligences artificielles développent un langage incompréhensible pour les humains, qui risquent de perdre le contrôle.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
   {
    "titre": "In 2027, Apple could launch smart glasses and so many iPhones",
    "lien": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
@@ -602,14 +626,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Le transformer antifraude de Mollie bat un LightGBM qui voyait les mêmes paiements",
-   "lien": "https://www.actuia.com/actualite/le-transformer-antifraude-de-mollie-bat-un-lightgbm-qui-voyait-les-memes-paiements/",
-   "date": "2026-12-10T09:35:00.000Z",
-   "resume": "Le 3 décembre, Mollie a décrit sur arXiv Chopper, un transformer antifraude de 6,2 millions de paramètres qui lit jusqu'à 512 paiements reçus par un marchand ; un responsable de NVIDIA cosigne l'article. Sur un mois de…",
-   "source": "ActuIA",
-   "zone": "France"
-  },
-  {
    "titre": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
    "date": "2026-12-10T09:19:37.000Z",
@@ -794,14 +810,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Cloudflare et Nebius associent leurs infrastructures pour sécuriser l'IA en production",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-et-nebius-associent-leurs-infrastructures-pour-securiser-l-ia-en-production",
-   "date": "2026-12-09T11:30:23.000Z",
-   "resume": "L'accord prévoit d'intégrer les services de sécurité et de gestion du trafic de Cloudflare directement dans la plateforme cloud dédiée à l'IA de Nebius. L'objectif est de simplifier l'exploitation des applications tout…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "A l'heure de l'intelligence artificielle, la singularité devient le nouveau luxe",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1559969-a-l-heure-de-l-intelligence-artificielle-la-singularite-devient-le-nouveau-luxe/",
    "date": "2026-12-09T10:37:42.000Z",
@@ -830,14 +838,6 @@ window.ACTUS = {
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1559991-ia-en-rh-91-de-drh-a-l-aise-mais-sans-gouvernance/",
    "date": "2026-12-09T10:37:10.000Z",
    "resume": "Derrière l'optimisme déclaratif de 91% des DRH, le manque de gouvernance IA expose les entreprises face au CSE et à l'AI Act.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "La confiance dans l'IA se construit",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1559999-la-confiance-dans-l-ia-se-construit/",
-   "date": "2026-12-09T10:36:39.000Z",
-   "resume": "Sur quoi fonde-t-on la décision de déléguer une tâche à une IA ? La confiance n'est ni un acte de foi ni un risque à réduire au minimum. Elle doit se construire au niveau du système, et non du modèle.",
    "source": "Journal du Net",
    "zone": "France"
   },
