@@ -1,8 +1,32 @@
 window.ACTUS = {
- "miseAJour": "2026-12-14T23:58:52.916Z",
+ "miseAJour": "2026-12-15T06:28:39.939Z",
  "articles": [
   {
-   "titre": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+   "titre": "IA en entreprise : à quel moment un pilote devient-il rentable ?",
+   "lien": "https://www.frenchweb.fr/ia-en-entreprise-a-quel-moment-un-pilote-devient-il-rentable/900000117?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "date": "2026-12-15T06:27:29.000Z",
+   "resume": "PARTNER'S VOICE · Partner's Voice · 15/12/2026 Pour mesurer le retour sur investissement d’un pilote IA, une entreprise compare les gains observés sur les dossiers réellement traités au coût complet du déploiement. Deux…",
+   "source": "FrenchWeb",
+   "zone": "France"
+  },
+  {
+   "titre": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
+   "lien": "https://www.frenchweb.fr/breaking-news/avec-skydive-openai-permet-de-piloter-son-mac-a-la-voix-depuis-chatgpt/674a23d1-29a0-42ba-9727-771e0d9b32c0?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "date": "2026-12-15T04:59:05.000Z",
+   "resume": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
+   "source": "FrenchWeb",
+   "zone": "France"
+  },
+  {
+   "titre": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "lien": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "date": "2026-12-15T00:46:47.000Z",
+   "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Perplexity raises at $35B valuation with participation from Nvidia",
    "lien": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
    "date": "2026-12-14T20:41:52.000Z",
    "resume": "Perplexity's pivot to enterprise AI is working.",
@@ -290,6 +314,14 @@ window.ACTUS = {
    "zone": "France"
   },
   {
+   "titre": "\"Nous ne savons pas ce qui se passe à l'intérieur\": Dario Amodei, patron d'Anthropic, réitère ses avertissements sur les dangers de l'intelligence artificielle",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-ne-savons-pas-ce-qui-se-passe-a-l-interieur-dario-amodei-patron-d-anthropic-reitere-ses-avertissements-sur-les-dangers-de-l-intelligence-artificielle_AD-202612140413.html",
+   "date": "2026-12-14T10:49:43.000Z",
+   "resume": "Interrogé par la chaîne de télévision américaine CBS, Dario Amodei, dirigeant de l'entreprise Anthropic, qui développe l'IA Claude, a réaffirmé ses positions sur l'incompréhension et les dangers liés à cette technologie.",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
    "titre": "L’armée de l’Air teste une IA embarquée à bord d’un Mirage 2000D",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/l-armee-de-l-air-teste-une-ia-embarquee-a-bord-d-un-mirage-2000d",
    "date": "2026-12-14T10:33:20.000Z",
@@ -362,10 +394,26 @@ window.ACTUS = {
    "zone": "France"
   },
   {
+   "titre": "How teams across MIXI build software with Codex",
+   "lien": "https://openai.com/business/customer-stories/mixi-codex",
+   "date": "2026-12-14T00:00:00.000Z",
+   "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
    "titre": "At CodeRabbit, a designer turns ideas into software with Codex",
    "lien": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "date": "2026-12-14T00:00:00.000Z",
    "resume": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "lien": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "date": "2026-12-14T00:00:00.000Z",
+   "resume": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -430,14 +478,6 @@ window.ACTUS = {
    "lien": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
    "date": "2026-12-12T18:00:00.000Z",
    "resume": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI reportedly sees major revenue slowdown",
-   "lien": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "date": "2026-12-12T17:27:55.000Z",
-   "resume": "OpenAI reportedly missed most of its revenue targets in November.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -778,14 +818,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Reconstructing molecular structures with AI",
-   "lien": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "date": "2026-12-10T08:00:00.000Z",
-   "resume": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Une requête sur ChatGPT coûte \"l'équivalent en électricité d'un peu plus de 2 minutes de télévision\" et 1ml d'eau, selon une publication de OpenAI",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/une-requete-sur-chat-gpt-coute-l-equivalent-en-electricite-d-un-peu-plus-de-2-minutes-de-television-et-1ml-d-eau-selon-une-publication-de-open-ai_AD-202612100179.html",
    "date": "2026-12-10T06:37:16.000Z",
@@ -815,14 +847,6 @@ window.ACTUS = {
    "date": "2026-12-09T22:30:00.000Z",
    "resume": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "lien": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "date": "2026-12-09T18:00:00.000Z",
-   "resume": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -882,14 +906,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Tuerie de Tumbler Ridge: OpenAI accusée d’avoir ignoré les signaux d’alerte et d’avoir permis à ChatGPT d’aider la suspecte",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/tuerie-de-tumbler-ridge-open-ai-accusee-d-avoir-ignore-les-signaux-d-alerte-et-d-avoir-permis-a-chat-gpt-d-aider-la-suspecte_AD-202612090358.html",
-   "date": "2026-12-09T09:41:29.000Z",
-   "resume": "La famille d'une victime de la tuerie de Tumbler Ridge, qui a fait huit morts en février 2026, accuse OpenAI d'avoir permis à ChatGPT d’encourager l’attaque sans alerter les autorités. L'entreprise californienne…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
    "lien": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
    "date": "2026-12-08T17:00:00.000Z",
@@ -928,14 +944,6 @@ window.ACTUS = {
    "resume": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "source": "Google (IA & Gemini)",
    "zone": "International"
-  },
-  {
-   "titre": "SEO/GEO : Quand GOOGLE répond, que vaut encore le clic en 2027?",
-   "lien": "https://www.frenchweb.fr/seo-geo-quand-google-repond-que-vaut-encore-le-clic-en-2027/900000095?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "date": "2026-12-07T08:01:14.000Z",
-   "resume": "MARKETING IRL · Richard Menneveux · 07/12/2026 Les assistants IA peuvent faire entrer une marque dans la sélection d’un acheteur avant sa première visite sur un site marchand. Dans cet entretien avec FRENCHWEB, Alban…",
-   "source": "FrenchWeb",
-   "zone": "France"
   },
   {
    "titre": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",

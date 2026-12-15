@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-14T23:58:52.916Z",
+ "miseAJour": "2026-12-15T06:28:39.939Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "#58 \"Rester capable\" à l’ère de l’IA - avec Jean-Noël Chaintreuil, analyste RH et consultant indépendant",
+   "lien": "https://shows.acast.com/ia-encore-du-taf/episodes/rester-capable-a-lere-de-lia-avec-jean-noel-chaintreuil",
+   "audio": "https://sphinx.acast.com/p/open/s/687be06d0de40e9a7ca282f0/e/6b204082a4ef7152c95fa4af/media.mp3",
+   "date": "2026-12-15T05:00:00.000Z",
+   "duree": "29 min",
+   "resume": "L’IA au travail nous fait gagner du temps. Mais qu’apprend-on encore quand elle résout les problèmes à notre place ? Cette question est au coeur de l'échange avec Jean-Noël Chaintreuil, analyste et consultant indépendant sur l’IA et le futur du travail, et…",
+   "podcast": "IA encore du taf ?!",
+   "zone": "France",
+   "categorie": "Travail & emploi",
+   "avis": 13,
+   "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
+  },
   {
    "titre": "How GPT-6.3 Astra Changes What You Can Build With AI",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809",
@@ -1083,19 +1096,6 @@ window.PODCASTS = {
    "categorie": "IA & business",
    "avis": 130,
    "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
-  },
-  {
-   "titre": "#53 Moi, Benjamin Pernet, président : je rendrais l’IA accessible aux clubs sportifs pour faire face au manque de moyens et de bénévoles",
-   "lien": "https://shows.acast.com/ia-encore-du-taf/episodes/moi-benjamin-pernet-president-acces-ia-clubs-sportifs",
-   "audio": "https://sphinx.acast.com/p/open/s/687be06d0de40e9a7ca282f0/e/6af2324443e2f445c2139b7c/media.mp3",
-   "date": "2026-11-10T05:00:00.000Z",
-   "duree": "2 min",
-   "resume": "Moins de bénévoles, des moyens limités et des contraintes administratives de plus en plus lourdes : et si l’IA pouvait aider les clubs sportifs à faire face ? Dans « Moi, président ! », le bonus d’« IA encore du taf ?! », je demande à chaque invité quelle…",
-   "podcast": "IA encore du taf ?!",
-   "zone": "France",
-   "categorie": "Travail & emploi",
-   "avis": 13,
-   "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
   },
   {
    "titre": "175. Devenir des machines ou rester vivants ? - GILLES BABINET",
