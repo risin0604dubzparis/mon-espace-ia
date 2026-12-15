@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-15T12:15:51.397Z",
+ "miseAJour": "2026-12-15T18:09:20.405Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "10 millions de dollars pour des emails : la guerre des données a commencé !",
+   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/100-millions-pour-des-emails-la-guerre-des-donnees-a-commence",
+   "audio": "https://audio.ausha.co/z5DWdia8jGA6.mp3?t=1797330997",
+   "date": "2026-12-15T17:00:00.000Z",
+   "duree": "41 min",
+   "resume": "Google débourse 10 millions de dollars pour acquérir les données internes de Spirit Airlines. Les géants de l’IA ne cherchent plus seulement des données, mais notre savoir-faire. Sommes-nous en train de vendre aux machines les compétences qui leur permettront…",
+   "podcast": "Silicon Carne",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 505,
+   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
+  },
+  {
+   "titre": "« Le phénomène de cette campagne » : comment David Lisnard s'est imposé dans la course à l'Elysée",
+   "lien": "https://shows.acast.com/la-story/episodes/le-phenomene-de-cette-campagne-comment-david-lisnard-sest-i",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b215f03c923f293a169e746/media.mp3",
+   "date": "2026-12-15T15:50:00.000Z",
+   "duree": "33 min",
+   "resume": "Le maire de Cannes bouscule l'élection présidentielle. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay reçoit Ulysse Legavre-Jérôme, journaliste politique, et Cécile Cornudet, éditorialiste politique pour décrypter l'irruption de David…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "Dites au revoir à vos DNS (merci la FIFA) – RDV Tech",
    "lien": "https://frenchspin.fr/2026/12/dites-au-revoir-a-vos-dns-merci-la-fifa-rdv-tech/",
@@ -539,19 +565,6 @@ window.PODCASTS = {
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
-   "titre": "« Le plaisir, avec les inconvénients en moins » : la tendance des alternatives au sucre",
-   "lien": "https://shows.acast.com/la-story/episodes/le-plaisir-avec-les-inconvenients-en-moins-la-tendance-des",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1973e4f376a841f515ac89/media.mp3",
-   "date": "2026-12-09T15:50:00.000Z",
-   "duree": "29 min",
-   "resume": "La tendance du sans sucre ou du moins sucré se fait une place dans l’agroalimentaire. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et ses invités décryptent ce marché et ses produits. Vous vous informez beaucoup… mais retenez-vous…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "AWS CEO: Open-Source AI Debate, Competing With Nvidia, AI Boom's Sustainability",
    "lien": "",
    "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP8417441131.mp3",
@@ -667,19 +680,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "Alerte crypto : que nous cache la NSA ?",
-   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/alerte-crypto-que-nous-cache-la-nsa",
-   "audio": "https://audio.ausha.co/yOdvw6fnm2g5.mp3?t=1796658820",
-   "date": "2026-12-07T17:00:00.000Z",
-   "duree": "44 min",
-   "resume": "La NSA sonne l’alarme : l’IA pourrait compromettre le chiffrement de nos comptes bancaires, de nos emails et de nos cryptos bien avant l’arrivée des ordinateurs quantiques. Bitcoin décroche, les géants de la cybersécurité s’envolent et les banques semblent…",
-   "podcast": "Silicon Carne",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 505,
-   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
    "titre": "Are tech CEOs dictators?",
