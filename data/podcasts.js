@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-15T06:28:39.939Z",
+ "miseAJour": "2026-12-15T12:15:51.397Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,45 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Dites au revoir à vos DNS (merci la FIFA) – RDV Tech",
+   "lien": "https://frenchspin.fr/2026/12/dites-au-revoir-a-vos-dns-merci-la-fifa-rdv-tech/",
+   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b21136ca8d7c843381c142d/media.mp3",
+   "date": "2026-12-15T12:00:00.000Z",
+   "duree": "1 h 02",
+   "resume": "Au programme: Nano Banana 3 attaque Photoshop Pourquoi les DNS quittent la France Le reste de l’actualité Infos: Animé par Patrick Beja ( Bluesky ), Marion Doumeingts ( Instagram , Bluesky , Twitter ), Jeff Clavier ( Instagram , Twitter ) et Stéphane Le…",
+   "podcast": "Le RDV Tech",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 171,
+   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
+  },
+  {
+   "titre": "Lutnick’s Future, Vance’s Populist Makeover, and OpenAI’s Revenue Miss",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4800430552.mp3",
+   "date": "2026-12-15T11:00:00.000Z",
+   "duree": "1 h 05",
+   "resume": "Kara and Scott tackle FOBO and what it says about the job market. Then, they preview Howard Lutnick’s date with the Senate Banking Committee, and break down JD Vance’s sudden populist pitch. Also on the agenda: OpenAI misses nearly every major revenue target…",
+   "podcast": "Pivot",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 9145,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Southwest's Bob Jordan on seating shake-ups, $1B fuel bills, and grounded skies",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/bca30c68-a623-46b1-a382-bd95e8dff656.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-15T10:00:00.000Z",
+   "duree": "32 min",
+   "resume": "It's been a turbulent year for airlines, yet Southwest is reportedly one of only three carriers on track for profitability. CEO Bob Jordan joins host Bob Safian to explain how the airline got there. He scrapped open seating, added premium lounges, and pushed…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
   {
    "titre": "#58 \"Rester capable\" à l’ère de l’IA - avec Jean-Noël Chaintreuil, analyste RH et consultant indépendant",
    "lien": "https://shows.acast.com/ia-encore-du-taf/episodes/rester-capable-a-lere-de-lia-avec-jean-noel-chaintreuil",
@@ -851,19 +890,6 @@ window.PODCASTS = {
    "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
-   "titre": "Is AI a “higher power?” Ethan Mollick on trust, temptation, and Co-Existence",
-   "lien": "",
-   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/077590fc-3215-4027-84ec-41e299d6ea0e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-12-01T10:00:00.000Z",
-   "duree": "21 min",
-   "resume": "AI is sometimes smarter than we are. So how much faith should we put in it? Recorded live at Masters of Scale Summit in San Francisco, Bob Safian talks with Wharton professor and AI researcher Ethan Mollick, author of the new book Co-Existence. Together they…",
-   "podcast": "Masters of Scale",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 3959,
-   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
-  },
-  {
    "titre": "📱 L'agent IA qui lit toute votre vie avant de vous répondre – Vincent Nallatamby (Quest)",
    "lien": "https://www.youtube.com/watch?v=jcY7yLFxhcA",
    "audio": "https://sphinx.acast.com/p/open/s/64d7fb0db4d0da0010a2f09d/e/6b0e186485a2d798d7752fc0/media.mp3",
@@ -914,19 +940,6 @@ window.PODCASTS = {
    "categorie": "Musique & IA",
    "avis": 28,
    "image": "https://media.rss.com/music-business-worldwide/podcast_cover.jpg"
-  },
-  {
-   "titre": "A Stanford Psychiatrist on Escaping the Addiction Economy | Prof G Pod",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1870611180.mp3",
-   "date": "2026-11-27T11:00:00.000Z",
-   "duree": "1 h 05",
-   "resume": "Scott and Kara are off for Thanksgiving, so we're bringing you a little treat from our friends over at the Prof G Pod. Dr. Anna Lembke, Stanford psychiatrist and bestselling author of Dopamine Nation, joins Scott Galloway to discuss our dependence on…",
-   "podcast": "Pivot",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 9145,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "177. La fin d'un monde, et après ? 50 ans de géopolitique - PIERRE HASKI",
@@ -1057,19 +1070,6 @@ window.PODCASTS = {
    "categorie": "Tech & société",
    "avis": 933,
    "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
-  },
-  {
-   "titre": "(Sponso) L'impact de l'IA sur le recrutement – RDV Tech",
-   "lien": "https://shows.acast.com/le-rdv-tech/episodes/6aed910867359c8373b5dd52",
-   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6aed910867359c8373b5dd52/media.mp3",
-   "date": "2026-11-12T09:00:00.000Z",
-   "duree": "40 min",
-   "resume": "Cet épisode est sponsorisé par Ranstad. L'IA est aussi en train de transformer la recherche d'emploi. Des annonces aux candidatures et à la sélection, on parle des conséquences, des erreurs et des solutions du domaine avec Gilles. --- (Sponso) L'impact de…",
-   "podcast": "Le RDV Tech",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 171,
-   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
   },
   {
    "titre": "AlphaGenome 2: Teaching AI to read the entire human genome",

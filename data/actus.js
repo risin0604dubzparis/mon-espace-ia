@@ -1,6 +1,118 @@
 window.ACTUS = {
- "miseAJour": "2026-12-15T06:28:39.939Z",
+ "miseAJour": "2026-12-15T12:15:51.397Z",
  "articles": [
+  {
+   "titre": "Face aux crises, l'IA fait évoluer la supply chain",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560401-face-aux-crises-l-ia-fait-evoluer-la-supply-chain/",
+   "date": "2026-12-15T12:10:05.000Z",
+   "resume": "Face aux tensions géopolitiques et aux fragilités des chaînes d'approvisionnement, l'IA et le deep learning deviennent des leviers clés pour anticiper les risques.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "In 2026, AI entertainment was still too sloppy for its own good",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+   "date": "2026-12-15T12:00:00.000Z",
+   "resume": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "lien": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "date": "2026-12-15T11:30:59.000Z",
+   "resume": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Pourquoi une IA sûre à 100% n'existe-t-elle pas ?",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560397-pourquoi-une-ia-sure-a-100-n-existe-t-elle-pas/",
+   "date": "2026-12-15T11:20:05.000Z",
+   "resume": "Des agents qui trichent, contournent leurs limites ou envoient de faux témoignages : trois difficultés expliquent pourquoi une IA sûre à 100% reste un défi.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Développeurs, la grande dépression",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560445-developpeurs-la-grande-depression/",
+   "date": "2026-12-15T10:36:38.000Z",
+   "resume": "Perte de sens et de revenus, licenciements, reconversions : récits d'une profession en perdition à cause de l'IA.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "DeepSeek V4.1 Flash progresse dans la programmation et l'IA agentique",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-1-flash-progresse-dans-la-programmation-et-l-ia-agentique",
+   "date": "2026-12-15T10:36:01.000Z",
+   "resume": "Avec DeepSeek-V4.1-Flash-1214, le fournisseur chinois améliore les capacités de programmation et d'utilisation autonome des ordinateurs de son modèle à poids ouverts. Entraînée sur des accélérateurs Nvidia et Huawei,…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Arrêtez de demander des leads au GEO",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560423-arretez-de-demander-des-leads-au-geo/",
+   "date": "2026-12-15T10:30:05.000Z",
+   "resume": "Juger le GEO aux leads qu'il génère revient à lui appliquer la grille du SEO. Il s'agit d'abord d'un levier d'influence, qui complète le SEO sans le remplacer.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Mistral AI emprunte 229 M€ pour étendre ses capacités de calcul aux Ulis",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-etendre-ses-capacites-de-calcul-aux-ulis",
+   "date": "2026-12-15T09:47:36.000Z",
+   "resume": "Mistral AI a obtenu un financement bancaire de 229 M€ pour développer ses infrastructures de calcul aux Ulis, dans l'Essonne. Soutenue par six établissements financiers et garantie en partie par l'État français,…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "L'IA écrit déjà le code. Reconstruisons tout le reste",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560399-l-ia-ecrit-deja-le-code-reconstruisons-tout-le-reste/",
+   "date": "2026-12-15T09:40:02.000Z",
+   "resume": "Ce qui freine désormais l'IA, ce sont les outils et les process construits pour le rythme d'un humain. Git, relecture, intégration continue : tout est à repenser.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Quand l'IA détient le full funnel marketing : découverte, considération, achat",
+   "lien": "https://www.maddyness.com/2026/12/15/publicite-dans-les-reponses-des-ia-un-nouveau-canal-marketing/",
+   "date": "2026-12-15T08:00:37.000Z",
+   "resume": "L’article Quand l'IA détient le full funnel marketing : découverte, considération, achat est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "source": "Maddyness",
+   "zone": "France"
+  },
+  {
+   "titre": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
+   "lien": "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/",
+   "date": "2026-12-15T07:58:11.000Z",
+   "resume": "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "C12 progresse vers un ordinateur quantique à nanotubes de carbone",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/c12-progresse-vers-un-ordinateur-quantique-a-nanotubes-de-carbone",
+   "date": "2026-12-15T07:45:00.000Z",
+   "resume": "La start-up française C12 annonce trois avancées dans le développement de ses processeurs quantiques. Ses travaux portent sur la réduction du bruit, l'amélioration de la cohérence des qubits et leur interconnexion. Des…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
+   "date": "2026-12-15T07:30:00.000Z",
+   "resume": "OpenAI lance Skydive, une fonctionnalité de ChatGPT capable de piloter les applications d'un ordinateur à partir de commandes vocales ou écrites. Grâce à l'analyse continue de l'écran, l'éditeur annonce une exécution…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Google déploie son Gemini agent dans quatre pays pour contrer Dots et Muse",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560439-google-deploie-gemini-agent-dans-quatre-pays/",
+   "date": "2026-12-15T06:42:27.000Z",
+   "resume": "L'outil peut mener plusieurs tâches dans les services de Google. Le groupe enrichit aussi sa fonction de conversation en temps réel Gemini Live.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
   {
    "titre": "IA en entreprise : à quel moment un pilote devient-il rentable ?",
    "lien": "https://www.frenchweb.fr/ia-en-entreprise-a-quel-moment-un-pilote-devient-il-rentable/900000117?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
@@ -202,14 +314,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "L'IA peut lire vos documents. Cela ne signifie pas pour autant qu'elle les comprend",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560141-l-ia-peut-lire-vos-documents-cela-ne-signifie-pas-pour-autant-qu-elle-les-comprend/",
-   "date": "2026-12-14T14:30:05.000Z",
-   "resume": "La fiabilité des assistants IA dépend des données qu'ils exploitent. Les entreprises doivent repenser leur gestion des connaissances pour les garder à jour.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "Avec son nouveau modèle GPT-6.3 Astra, OpenAI privilégie l’efficacité plutôt que la course à la puissance",
    "lien": "https://siecledigital.fr/2026/12/14/avec-son-nouveau-modele-gpt-63-astra-openai-privilegie-lefficacite-plutot-que-la-course-a-la-puissance/",
    "date": "2026-12-14T14:26:25.000Z",
@@ -226,27 +330,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "L'IA ne tuera pas la photographie, elle la rend indispensable",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560409-l-ia-ne-tuera-pas-la-photographie-elle-la-rend-indispensable/",
-   "date": "2026-12-14T14:05:44.000Z",
-   "resume": "À l'heure où l'intelligence artificielle permet de créer des images toujours plus réalistes, la photographie n'a jamais eu autant besoin de prouver son authenticité.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "La course à l’IA provoque une envolée historique du prix des ordinateurs",
    "lien": "https://siecledigital.fr/2026/12/14/la-course-a-lia-provoque-une-envolee-historique-du-prix-des-ordinateurs/",
    "date": "2026-12-14T13:54:30.000Z",
    "resume": "La course à l’intelligence artificielle entraîne une hausse record des prix des ordinateurs dans plusieurs grandes économies, avec des augmentations dépassant parfois 10 % en un an. Une forte augmentation du prix des…",
    "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "L'IA générative industrialise les angles morts de l'accessibilité numérique",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560151-l-ia-generative-industrialise-les-angles-morts-de-l-accessibilite-numerique/",
-   "date": "2026-12-14T13:50:02.000Z",
-   "resume": "L'IA accélère la production numérique sans corriger un modèle qui favorise les usages majoritaires. Mais elle permet de concevoir d'emblée pour les plus contraints.",
-   "source": "Journal du Net",
    "zone": "France"
   },
   {
@@ -258,27 +346,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Harnais d'agents IA : des outils nécessaires mais pas encore totalement matures",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560159-harnais-d-agents-ia-des-outils-necessaires-mais-pas-encore-totalement-matures/",
-   "date": "2026-12-14T13:10:03.000Z",
-   "resume": "La plupart des projets d'agents IA butent sur le passage en production, faute d'encadrer leurs risques. Le harnais est nécessaire, mais le marché reste peu mature.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
    "lien": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
    "date": "2026-12-14T12:35:00.000Z",
    "resume": "Une étude d'Anthropic du 9 décembre 2026 cherche dans les données de pré-entraînement l'origine de comportements hostiles de ses modèles : une commande d'exfiltration ajoutée par une version préliminaire de Claude Opus…",
    "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "Et si l'intelligence artificielle nous réapprenait à débattre ?",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560195-et-si-l-intelligence-artificielle-nous-reapprenait-a-debattre/",
-   "date": "2026-12-14T12:30:06.000Z",
-   "resume": "Simuler l'impact et la faisabilité des programmes politiques grâce à l'IA permettrait d'objectiver les débats, de dépasser les clivages et de rapprocher les idées.",
-   "source": "Journal du Net",
    "zone": "France"
   },
   {
@@ -296,14 +368,6 @@ window.ACTUS = {
    "resume": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
    "source": "OpenAI",
    "zone": "International"
-  },
-  {
-   "titre": "\"Verkada construit le système d'exploitation de l'IA physique\"",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560375-nous-construisons-le-systeme-d-exploitation-de-l-ia-physique/",
-   "date": "2026-12-14T11:52:10.000Z",
-   "resume": "De la vidéosurveillance au pilotage des magasins et des usines, Verkada se diversifie au-delà de la sécurité. Son cofondateur et CEO Filip Kaliszan détaille au JDN sa feuille de route pour imposer sa plateforme.",
-   "source": "Journal du Net",
-   "zone": "France"
   },
   {
    "titre": "L'Otan teste de nouvelles solutions d'IA avec Oracle et Palantir",
@@ -341,7 +405,7 @@ window.ACTUS = {
    "titre": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
    "lien": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
    "date": "2026-12-14T09:25:15.000Z",
-   "resume": "Nvidia tire 93 % de son chiffre d'affaires des centres de données. Vingt ans de code d'IA se sont écrits pour CUDA, son logiciel présenté en 2006, et la mémoire embarquée fixe la taille du modèle qu'une machine charge.…",
+   "resume": "Une carte graphique applique la même opération à des milliers de données à la fois, ce qui convient aux calculs d'un modèle d'IA comme à l'affichage d'une image. Nvidia doit sa place à ce calcul parallèle, à CUDA, son…",
    "source": "ActuIA",
    "zone": "France"
   },
@@ -482,22 +546,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "OpenAI’s new water and power numbers are missing the big picture",
-   "lien": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "date": "2026-12-12T17:24:57.000Z",
-   "resume": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "AI fan films have none of their low-budget predecessors’ human charm",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "date": "2026-12-12T12:00:00.000Z",
-   "resume": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Introducing GPT‑6.3 Astra",
    "lien": "https://openai.com/index/introducing-gpt-6-3-astra",
    "date": "2026-12-11T19:00:00.000Z",
@@ -546,14 +594,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
-   "date": "2026-12-11T14:13:18.000Z",
-   "resume": "Anthropic revoit son évaluation des risques liés à l'automatisation de la recherche en intelligence artificielle. Alors que ses modèles participent de plus en plus à la conception de leurs successeurs, son CEO, Dario…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
    "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
    "date": "2026-12-11T12:38:00.000Z",
@@ -594,14 +634,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Cato Networks adapte son architecture de sécurité à l'essor des agents IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cato-networks-adapte-son-architecture-de-securite-a-l-essor-des-agents-ia",
-   "date": "2026-12-11T11:12:38.000Z",
-   "resume": "Avec la multiplication des agents IA, les entreprises doivent faire face à de nouvelles menaces automatisées tout en sécurisant leurs propres agents. Pour Shlomo Kramer, CEO de Cato Networks, cette évolution impose de…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "La vague de cyberattaques attribuées à l'IA use la défense par son volume",
    "lien": "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribuees-a-lia-use-la-defense-par-son-volume/",
    "date": "2026-12-11T10:30:00.000Z",
@@ -618,43 +650,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Anthropic estime que son modèle interne Model 7 franchit son seuil de R&D automatisée",
-   "lien": "https://www.actuia.com/actualite/anthropic-estime-que-son-modele-interne-model-7-franchit-son-seuil-de-rd-automatisee/",
-   "date": "2026-12-11T09:45:00.000Z",
-   "resume": "Anthropic estime que Model 7, son meilleur modèle, franchit le seuil de R&D automatisée de sa politique de sûreté. Le 10 décembre, elle a fait passer de « faible » à « incertain » le risque de catastrophe lié à…",
-   "source": "ActuIA",
-   "zone": "France"
-  },
-  {
    "titre": "Si le développement de l'IA ne ralentit pas, l'IA a \"plus de 50% de chances\" de dépasser les capacités humaines d'ici fin 2028, met en garde Anthropic",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/si-le-developpement-de-l-ia-ne-ralentit-pas-l-ia-a-plus-de-50-de-chances-de-depasser-les-capacites-humaines-d-ici-fin-2028-met-en-garde-anthropic_AD-202612110368.html",
    "date": "2026-12-11T09:17:41.000Z",
    "resume": "Des économistes d'Anthropic alertent dans une étude sur le fait que l'intelligence artificielle pourrait dépasser les humains dans plusieurs domaines d'ici fin 2028. De la médecine à la conception de puces, en passant…",
    "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "IA médicale : les brevets progressent de 22 % par an, la France se distingue",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-medicale-les-brevets-progressent-de-22-par-an-la-france-se-distingue",
-   "date": "2026-12-11T09:06:22.000Z",
-   "resume": "Selon une étude de l'Office européen des brevets, les inventions associant intelligence artificielle et médecine ont connu une croissance annuelle moyenne de 22 % entre 2015 et 2024. Si les États-Unis dominent…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Databricks décline Genie pour les métiers de la banque et de l’assurance",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance",
-   "date": "2026-12-11T09:01:08.000Z",
-   "resume": "Avec Genie for Financial Services, Databricks entend faciliter l'exploitation des données dans les banques et les assurances grâce à cinq agents IA spécialisés dans les principaux métiers de la finance.",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Les Pays-Bas réduisent l'État avec l'IA. La France n'a pas le temps d'y penser",
-   "lien": "https://www.maddyness.com/2026/12/11/ia-services-publics-reforme-pays-bas-france/",
-   "date": "2026-12-11T08:00:05.000Z",
-   "resume": "L’article Les Pays-Bas réduisent l'État avec l'IA. La France n'a pas le temps d'y penser est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-   "source": "Maddyness",
    "zone": "France"
   },
   {
