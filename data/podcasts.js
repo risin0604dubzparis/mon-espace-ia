@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-16T17:25:51.868Z",
+ "miseAJour": "2026-12-16T23:21:25.646Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "The Two Great Fears Driving the AI Debate",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Two-Great-Fears-Driving-the-AI-Debate-e3uddio",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131560472/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F439630602-44100-2-bad874ca9dea3.mp3",
+   "date": "2026-12-16T22:07:57.000Z",
+   "duree": "30 min",
+   "resume": "For years, the AI safety debate has revolved around p(doom) — the probability that AI wipes out humanity. Now there's p(Orwell) — the risk that safety efforts usher in an era of authoritarian control. As world leaders warn of an impending AI crisis in 2027,…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
+  {
+   "titre": "179. La science face aux nouveaux obscurantisme - BARRAU & KLEIN",
+   "lien": "https://shows.acast.com/sismique/episodes/6b22d2484164413c504161b9",
+   "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6b22d2484164413c504161b9/media.mp3",
+   "date": "2026-12-16T18:02:47.000Z",
+   "duree": "1 h 19",
+   "resume": "Une table ronde en public sur la vérité, le doute et ce que la science peut, ou ne peut pas, pour nos sociétés. 👉 Découvrez l'offre FairPhone + Commown : https://shorturl.at/c5c37 Que vaut encore une vérité scientifique quand chacun se sent libre de choisir…",
+   "podcast": "Sismique",
+   "zone": "France",
+   "categorie": "Tech & société",
+   "avis": 933,
+   "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
+  },
   {
    "titre": "The Case For Open Source AI — With Clem Delangue",
    "lien": "",
@@ -537,19 +563,6 @@ window.PODCASTS = {
    "categorie": "Tech & société",
    "avis": 5598,
    "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
-  },
-  {
-   "titre": "I Made 47 Predictions About AI. Here’s How I Did",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/I-Made-47-Predictions-About-AI--Heres-How-I-Did-e3tvr7c",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131115692/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F439018098-44100-2-2f94bc176e547.mp3",
-   "date": "2026-12-10T21:33:50.000Z",
-   "duree": "35 min",
-   "resume": "NLW grades the 47 AI predictions he made last December. He saw ads coming to ChatGPT and called the rise of personal software, but he thought Anthropic would wait until 2027 to go public. And how much credit does he get for predicting the sale of Cursor when…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "Mistral vs Amazon Ergo : Qui gagnera la guerre de l'open source ?",
@@ -1135,19 +1148,6 @@ window.PODCASTS = {
    "categorie": "IA & business",
    "avis": 608,
    "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
-  },
-  {
-   "titre": "174. Le difficile problème de la confiance - ETIENNE KLEIN",
-   "lien": "https://shows.acast.com/sismique/episodes/6acf4d8039599f7c561e0722",
-   "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6acf4d8039599f7c561e0722/media.mp3",
-   "date": "2026-11-02T06:00:00.000Z",
-   "duree": "1 h 12",
-   "resume": "À qui et à quoi faire confiance ? Etienne Klein sur le plagiat, la vérité, la confiance. 👉 Découvrez l'offre FairPhone + Commown : https://shorturl.at/c5c37 À qui faire confiance quand nous ne pouvons pas tout vérifier nous-mêmes ? Sur quoi fonder notre…",
-   "podcast": "Sismique",
-   "zone": "France",
-   "categorie": "Tech & société",
-   "avis": 933,
-   "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
   },
   {
    "titre": "GEMA took on Suno in court and won – we speak to the German performing rights society's Lead Counsel Dr. Kai Welp about what happens next",

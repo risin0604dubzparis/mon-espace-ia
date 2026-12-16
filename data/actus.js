@@ -1,6 +1,94 @@
 window.ACTUS = {
- "miseAJour": "2026-12-16T17:25:51.868Z",
+ "miseAJour": "2026-12-16T23:21:25.646Z",
  "articles": [
+  {
+   "titre": "Google launches Titanium, its first dedicated frontier cyber model",
+   "lien": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "date": "2026-12-16T22:01:11.000Z",
+   "resume": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "State AGs say they don’t need new laws to rein in frontier AI",
+   "lien": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "date": "2026-12-16T20:48:54.000Z",
+   "resume": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "The unfolding Jensen Huang scandal: a timeline",
+   "lien": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "date": "2026-12-16T20:40:00.000Z",
+   "resume": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Muse arrives on Meta AI glasses in the US",
+   "lien": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "date": "2026-12-16T20:38:07.000Z",
+   "resume": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "lien": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "date": "2026-12-16T20:03:38.000Z",
+   "resume": "",
+   "source": "Google DeepMind",
+   "zone": "International"
+  },
+  {
+   "titre": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "lien": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "date": "2026-12-16T19:13:34.000Z",
+   "resume": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "You can talk to Muse on Meta’s AI smart glasses now",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "date": "2026-12-16T18:30:00.000Z",
+   "resume": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Google scraps plan to force schools to allow AI summaries to use search",
+   "lien": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "date": "2026-12-16T18:20:59.000Z",
+   "resume": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Le moindre de nos gestes est-il devenu une faille de sécurité? En ligne, les démonstrations se multiplient, elles montrent comment, à partir d'une simple vidéo, GPT-6.3 Astra peut trouver votre mot de passe ou savoir ce que vous écrivez",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/le-moindre-de-nos-gestes-est-il-devenu-une-faille-de-securite-en-ligne-les-videos-se-multiplient-elles-montrent-comment-a-partir-d-une-simple-video-gpt-6-3-astra-peut-trouver-votre-mot-de-passe-ou-savoir-ce-que-vous-ecrivez_AN-202612160720.html",
+   "date": "2026-12-16T18:00:24.000Z",
+   "resume": "La dernière version de GPT est capable d'analyser des fichiers vidéo et audio. Elle peut ainsi deviner le texte que vos doigts saisissent sur un clavier, sans voir ce dernier, ou le code que vous tapez sur un smartphone…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "lien": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "date": "2026-12-16T18:00:00.000Z",
+   "resume": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "lien": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "date": "2026-12-16T17:39:53.000Z",
+   "resume": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
    "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
@@ -26,6 +114,14 @@ window.ACTUS = {
    "zone": "International"
   },
   {
+   "titre": "Le cinéma chinois en route pour le 100% IA ?",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/video-le-cinema-chinois-en-route-pour-le-100-ia_VN-202612160609.html",
+   "date": "2026-12-16T16:00:04.000Z",
+   "resume": "Malgré son flop, le premier film 100% IA sorti en salle en Chine, \"Sanxingdui : Future Past\", ouvre la porte d'une industrie sans acteurs ni réalisateurs, juste des prompts, dans la lignée de la vague des micro-dramas.",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
    "titre": "Advancing frontier cyber defense with Gemini Titanium",
    "lien": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "date": "2026-12-16T16:00:00.000Z",
@@ -34,7 +130,7 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Ramp’s valuation nearly doubles in six months with $3B raise",
+   "titre": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
    "lien": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
    "date": "2026-12-16T15:54:58.000Z",
    "resume": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
@@ -202,11 +298,27 @@ window.ACTUS = {
    "zone": "France"
   },
   {
+   "titre": "\"On devient des machines soumises aux machines\": une pétition s'oppose au tout-IA et veut que les consommateurs et les usagers des services publics aient la garantie de pouvoir parler à un interlocuteur humain",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/on-devient-des-machines-soumises-aux-machines-une-petition-s-oppose-au-tout-ia-et-veut-que-les-consommateurs-et-les-usagers-des-services-publics-aient-la-garantie-de-pouvoir-parler-a-un-interlocuteur-humain_AD-202612160384.html",
+   "date": "2026-12-16T10:46:10.000Z",
+   "resume": "Alors que l'intelligence artificielle s'immisce dans toujours plus de secteurs, les syndicats des prestataires de services s'unissent pour demander un droit à choisir entre un interlocuteur humain et une IA pour les…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
    "titre": "Google fait évoluer la création musicale par IA avec son modèle Lyria 4",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-fait-evoluer-la-creation-musicale-par-ia-avec-son-modele-lyria-4",
    "date": "2026-12-16T09:51:07.000Z",
    "resume": "Google fait évoluer son modèle de génération musicale avec Lyria 4, une IA capable de construire une composition complète à partir d'une courte séquence audio. Au-delà de la création, le groupe mise sur des fonctions…",
    "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "\"Il y a un véritable décalage entre ce que les Américains veulent et ce qui se passe\": aux États-Unis, 130 centrales à gaz prévues pour alimenter des usines d'IA pollueraient, chaque année, plus que l'Allemagne",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/il-y-a-un-veritable-decalage-entre-ce-que-les-americains-veulent-et-ce-qui-se-passe-aux-etats-unis-130-centrales-a-gaz-prevues-pour-alimenter-des-usines-d-ia-pollueraient-chaque-annee-plus-que-l-allemagne_AD-202612160348.html",
+   "date": "2026-12-16T09:50:43.000Z",
+   "resume": "Avec les projets de data centers qui se multiplient, ceux de centrales à gaz destinés à les alimenter pullulent aussi. Aux Etats-Unis, 130 centrales en projet pourraient à elles seules polluer autant que l'Allemagne,…",
+   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -229,7 +341,7 @@ window.ACTUS = {
    "titre": "Meta brings Muse to India after forcing Instinct off WhatsApp",
    "lien": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
    "date": "2026-12-16T03:42:00.000Z",
-   "resume": "Muse app will be available only on iOS in India at launch",
+   "resume": "The Muse app will be available only on iOS in India at launch.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -258,14 +370,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "lien": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "date": "2026-12-15T23:35:00.000Z",
-   "resume": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Gemini’s computer use is now free on Mac",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
    "date": "2026-12-15T21:45:14.000Z",
@@ -274,43 +378,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "lien": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "date": "2026-12-15T21:34:10.000Z",
-   "resume": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "The New York Times reaches AI licensing deal with Google",
    "lien": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
    "date": "2026-12-15T21:09:49.000Z",
    "resume": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include…",
    "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "A new kind of cyberattack is targeting coding agents",
-   "lien": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "date": "2026-12-15T20:49:47.000Z",
-   "resume": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Will a cuter robot get physical AI into homes faster?",
-   "lien": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "date": "2026-12-15T20:28:45.000Z",
-   "resume": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "AI agents are running into a busywork problem",
-   "lien": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "date": "2026-12-15T19:48:51.000Z",
-   "resume": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -328,22 +400,6 @@ window.ACTUS = {
    "resume": "L’article Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "source": "Maddyness",
    "zone": "France"
-  },
-  {
-   "titre": "Muse AI now has a Windows app",
-   "lien": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "date": "2026-12-15T18:46:25.000Z",
-   "resume": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-   "date": "2026-12-15T18:12:17.000Z",
-   "resume": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM,…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "Lyria 4: Evolving music generation into co-production",
@@ -426,14 +482,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Nvidia reportedly pauses AI chip shipments to China",
-   "lien": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-   "date": "2026-12-15T15:11:14.000Z",
-   "resume": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "How scientists really use AI, according to new data",
    "lien": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
    "date": "2026-12-15T15:00:00.000Z",
@@ -455,14 +503,6 @@ window.ACTUS = {
    "date": "2026-12-15T14:00:00.000Z",
    "resume": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
    "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
-   "titre": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "lien": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "date": "2026-12-15T14:00:00.000Z",
-   "resume": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -615,14 +655,6 @@ window.ACTUS = {
    "date": "2026-12-15T08:34:35.000Z",
    "resume": "Selon l’Organisation internationale du travail (OIT), près d’un secteur de l’emploi mondial sur quatre serait exposé à l’intelligence artificielle générative, de manière plus ou moins importante. Si certaines tâches…",
    "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Quand l'IA détient le full funnel marketing : découverte, considération, achat",
-   "lien": "https://www.maddyness.com/2026/12/15/publicite-dans-les-reponses-des-ia-un-nouveau-canal-marketing/",
-   "date": "2026-12-15T08:00:37.000Z",
-   "resume": "L’article Quand l'IA détient le full funnel marketing : découverte, considération, achat est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-   "source": "Maddyness",
    "zone": "France"
   },
   {
@@ -858,27 +890,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "\"Un pistolet sur la tempe\": les Etats-Unis veulent forcer leurs alliés à appliquer les restrictions sur les puces qu'ils imposent à la Chine, au nom de leur souveraineté, les acteurs européens tentent de faire barrage",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/un-pistolet-sur-la-tempe-les-etats-unis-veulent-forcer-leurs-allies-a-appliquer-les-restrictions-sur-les-puces-qu-ils-imposent-a-la-chine-au-nom-de-leur-souverainete-les-acteurs-europeens-tentent-de-faire-barrage_AN-202612110479.html",
-   "date": "2026-12-11T11:45:58.000Z",
-   "resume": "Washington veut contraindre les entreprises étrangères à appliquer ses contrôles à l’exportation vers la Chine, y compris lorsqu’elles ne sont pas américaines. Une perspective qui inquiète particulièrement les Pays-Bas,…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
    "lien": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-11T10:23:55.000Z",
    "resume": "IN THE LOOP · La rédaction · 11/12/2026 La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre…",
    "source": "FrenchWeb",
-   "zone": "France"
-  },
-  {
-   "titre": "Si le développement de l'IA ne ralentit pas, l'IA a \"plus de 50% de chances\" de dépasser les capacités humaines d'ici fin 2028, met en garde Anthropic",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/si-le-developpement-de-l-ia-ne-ralentit-pas-l-ia-a-plus-de-50-de-chances-de-depasser-les-capacites-humaines-d-ici-fin-2028-met-en-garde-anthropic_AD-202612110368.html",
-   "date": "2026-12-11T09:17:41.000Z",
-   "resume": "Des économistes d'Anthropic alertent dans une étude sur le fait que l'intelligence artificielle pourrait dépasser les humains dans plusieurs domaines d'ici fin 2028. De la médecine à la conception de puces, en passant…",
-   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -895,14 +911,6 @@ window.ACTUS = {
    "date": "2026-12-11T04:40:10.000Z",
    "resume": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
    "source": "FrenchWeb",
-   "zone": "France"
-  },
-  {
-   "titre": "\"Les grille-pains sont davantage réglementés que l'IA\": Elizabeth Warren réclame un tour de vis contre les géants du secteur et menace leurs dirigeants de prison",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/les-grille-pains-sont-davantage-reglementes-que-l-ia-elizabeth-warren-reclame-un-tour-de-vis-contre-les-geants-du-secteur-et-menace-leurs-dirigeants-de-prison_AV-202612100791.html",
-   "date": "2026-12-10T18:30:12.000Z",
-   "resume": "Face à la montée en puissance de l’intelligence artificielle, la sénatrice démocrate Elizabeth Warren veut mettre fin à l’autorégulation des géants de la tech. Elle défend un encadrement beaucoup plus strict du secteur,…",
-   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -944,14 +952,6 @@ window.ACTUS = {
    "resume": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
    "source": "Google (IA & Gemini)",
    "zone": "International"
-  },
-  {
-   "titre": "\"Si nous ne voulons pas perdre la bataille de la frontière, il faut faire bloc sur cet acteur de référence\": Emmanuel Macron appelle à soutenir Mistral AI pour que l'Europe reste dans la course face aux modèles chinois et américains",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/si-nous-ne-voulons-pas-perdre-la-bataille-de-la-frontiere-il-faut-faire-bloc-sur-cet-acteur-de-reference-emmanuel-macron-appelle-a-soutenir-mistral-ai-pour-que-l-europe-reste-dans-la-course-face-aux-modeles-chinois-et-americains_AD-202612100636.html",
-   "date": "2026-12-10T15:48:51.000Z",
-   "resume": "Lors de son discours à l'École de la guerre, Emmanuel Macron a appelé l'Europe à \"faire bloc\" pour soutenir Mistral AI, seule entreprise européenne capable de développer un modèle de pointe face aux États-Unis et à la…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "AlphaFold Kinome: Mapping the internal wiring of the cell",
@@ -1070,14 +1070,6 @@ window.ACTUS = {
    "lien": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
    "date": "2026-11-24T13:07:53.000Z",
    "resume": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "Finding faster quantum algorithms with agents and formal verification",
-   "lien": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "date": "2026-11-23T16:59:40.000Z",
-   "resume": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
    "source": "Google DeepMind",
    "zone": "International"
   },
