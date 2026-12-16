@@ -1,6 +1,14 @@
 window.ACTUS = {
- "miseAJour": "2026-12-15T23:59:48.029Z",
+ "miseAJour": "2026-12-16T05:29:20.631Z",
  "articles": [
+  {
+   "titre": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "lien": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "date": "2026-12-16T03:42:00.000Z",
+   "resume": "Muse app will be available only on iOS in India at launch",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
    "lien": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
@@ -45,7 +53,7 @@ window.ACTUS = {
    "titre": "A new kind of cyberattack is targeting coding agents",
    "lien": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
    "date": "2026-12-15T20:49:47.000Z",
-   "resume": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+   "resume": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -512,14 +520,6 @@ window.ACTUS = {
    "resume": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
    "source": "FrenchWeb",
    "zone": "France"
-  },
-  {
-   "titre": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-   "lien": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "date": "2026-12-15T00:46:47.000Z",
-   "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",

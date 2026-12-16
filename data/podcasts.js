@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-15T23:59:48.029Z",
+ "miseAJour": "2026-12-16T05:29:20.631Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "#585 - Major Mouvement - Kiné, créateur de contenu - Ces idées reçues qui abîment votre corps",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/6756ae9d-b72a-4572-b995-bdab8b2a75b3.mp3?_=1797332100",
+   "date": "2026-12-16T03:00:00.000Z",
+   "duree": "3 h 00",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Major Mouvement a sept métiers.Il est kiné, formateur, conférencier en entreprise, auteur, créateur de contenu, producteur, et parfois…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "[EXTRAIT] Major Mouvement - Cumuler 7 métiers sans un seul employé",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/2bccc3ae-a851-4564-b086-9587b8f3a477.mp3?_=1797328473",
+   "date": "2026-12-16T02:55:00.000Z",
+   "duree": "12 min",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#585 - Major Mouvement - Kiné, créateur de contenu - Ces idées reçues qui abîment votre corps\" sur…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
   {
    "titre": "The Next Big Shift in How We Use AI",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Next-Big-Shift-in-How-We-Use-AI-e3uar34",
@@ -734,19 +760,6 @@ window.PODCASTS = {
    "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
   },
   {
-   "titre": "[EXTRAIT] Tom Laperche - Entrer en état de flow et ne plus en ressortir pendant 6 jours",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/15b74d52-a119-45ee-914f-9088afecd919.mp3?_=1796221319",
-   "date": "2026-12-06T02:55:00.000Z",
-   "duree": "10 min",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#583 - Tom Laperche - Skippeur - 6 jours et demi en état de flow pour pulvériser le record de la Route…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
    "titre": "How to train your robot, with Odyssey CEO Oliver Cameron",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2540408302.mp3",
@@ -849,19 +862,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "#582 - Graffi Rathamohan - PNY - Devenir l'institution des burgers",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/8b11e8ac-94a8-4718-b042-3acafaece0be.mp3?_=1795700662",
-   "date": "2026-12-02T03:00:00.000Z",
-   "duree": "2 h 40",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY On nous répète depuis des années que le burger, c'est de la malbouffe.Graffi Rathamohan n'est pas d'accord.Pour elle, un burger, ça reste de la…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
   },
   {
    "titre": "Anthropic Galactic - RDV Tech",
