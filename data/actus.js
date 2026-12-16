@@ -1,6 +1,182 @@
 window.ACTUS = {
- "miseAJour": "2026-12-16T11:33:11.221Z",
+ "miseAJour": "2026-12-16T17:25:51.868Z",
  "articles": [
+  {
+   "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+   "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+   "date": "2026-12-16T17:12:00.000Z",
+   "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "OpenAI thinks AI agents need to get simpler",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "date": "2026-12-16T16:33:19.000Z",
+   "resume": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Advancing frontier cyber defense with Gemini Titanium",
+   "lien": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "date": "2026-12-16T16:00:35.000Z",
+   "resume": "",
+   "source": "Google DeepMind",
+   "zone": "International"
+  },
+  {
+   "titre": "Advancing frontier cyber defense with Gemini Titanium",
+   "lien": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-16T16:00:00.000Z",
+   "resume": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "source": "Google (IA & Gemini)",
+   "zone": "International"
+  },
+  {
+   "titre": "Ramp’s valuation nearly doubles in six months with $3B raise",
+   "lien": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "date": "2026-12-16T15:54:58.000Z",
+   "resume": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
+   "date": "2026-12-16T15:51:49.000Z",
+   "resume": "Adobe a dévoilé le 16 décembre 2026 Commerce Business Agent, un nouvel outil intégré à sa suite CX Enterprise. Il doit permettre aux marques d'identifier les agents d'achat personnels des consommateurs, de leur proposer…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Photoshop and Lightroom will let you disable generative AI",
+   "lien": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "date": "2026-12-16T15:45:27.000Z",
+   "resume": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
+   "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
+   "date": "2026-12-16T15:37:00.000Z",
+   "resume": "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "lien": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "date": "2026-12-16T15:34:04.000Z",
+   "resume": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Meta déploie son agent IA Muse sur Windows pour prendre en charge les tâches du quotidien",
+   "lien": "https://siecledigital.fr/2026/12/16/meta-deploie-son-agent-ia-muse-sur-windows-pour-prendre-en-charge-les-taches-du-quotidien/",
+   "date": "2026-12-16T15:19:27.000Z",
+   "resume": "La nouvelle mode tourne autour des agents IA utilisés par le grand public ou les entreprises. Google a fait évoluer Gemini et OpenAI a présenté les Dots. Il n’est pas surprenant que Meta propose Muse sur Windows avec…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "OpenAI veut que Washington puisse suspendre le développement des modèles d’IA jugés trop dangereux",
+   "lien": "https://siecledigital.fr/2026/12/16/openai-veut-que-washington-puisse-suspendre-le-developpement-des-modeles-dia-juges-trop-dangereux/",
+   "date": "2026-12-16T15:16:41.000Z",
+   "resume": "Les entreprises d’IA multiplient les sorties, que ce soit au niveau des modèles ou des solutions pour gagner du temps en leur confiant des tâches laborieuses. Toutefois, au fil des progrès, les inquiétudes se…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
+   "date": "2026-12-16T15:02:56.000Z",
+   "resume": "Selon une étude d'Accenture, seules 10 % des organisations disposent de l'ensemble des mesures nécessaires pour sécuriser leurs usages de l'IA.",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Voici les 15 métiers les plus menacés par les bouleversements liés à l’IA selon le Forum économique mondial",
+   "lien": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
+   "date": "2026-12-16T15:00:11.000Z",
+   "resume": "Une récente étude du Forum économique mondial identifie les 15 métiers les plus menacés par les bouleversements liés au développement de l’IA d’ici 2032. Le développement ultra-rapide de l’IA transforme le marché du…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
+   "date": "2026-12-16T14:47:56.000Z",
+   "resume": "Google étend aux utilisateurs gratuits de Gemini sur Mac sa fonction Computer Use, capable d'effectuer des opérations directement dans les applications de bureau. Annoncée le 15 décembre, cette ouverture concerne quatre…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
+   "date": "2026-12-16T14:34:30.000Z",
+   "resume": "Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction des licenciements décidés par des algorithmes,…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Gemini franchit un nouveau cap et devient un véritable assistant personnel capable d’agir en toute autonomie",
+   "lien": "https://siecledigital.fr/2026/12/16/gemini-franchit-un-nouveau-cap-et-devient-un-veritable-assistant-personnel-capable-dagir-en-toute-autonomie/",
+   "date": "2026-12-16T14:29:15.000Z",
+   "resume": "Google vient de lancer le déploiement de son agent Gemini qui réalise des tâches en arrière-plan. C’est assez intéressant puisque vous pouvez continuer à utiliser votre ordinateur, ce qui vous promet un gain de temps…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "lien": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "date": "2026-12-16T14:00:00.000Z",
+   "resume": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
+   "date": "2026-12-16T13:34:04.000Z",
+   "resume": "Salesforce dévoile une nouvelle génération de Marketing Cloud associant les technologies de Palmata, Listen Labs, Qualified et Cimulate à des agents IA. L'éditeur de CRM entend aider les marques à maîtriser leur image…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "date": "2026-12-16T13:13:06.000Z",
+   "resume": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "date": "2026-12-16T13:00:00.000Z",
+   "resume": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Advancing the Model Hardware Standard with Arm",
+   "lien": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "date": "2026-12-16T12:00:00.000Z",
+   "resume": "",
+   "source": "Anthropic",
+   "zone": "International"
+  },
+  {
+   "titre": "AI shopping is glitchy, messy, and maybe great for business",
+   "lien": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "date": "2026-12-16T12:00:00.000Z",
+   "resume": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-renforcer-ses-infrastructures-de-calcul-en-france",
@@ -34,6 +210,14 @@ window.ACTUS = {
    "zone": "France"
   },
   {
+   "titre": "A Tokyo, un chauffeur de taxi a trouvé un moyen de lutter contre l'IA: le contact humain",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/a-tokyo-un-chauffeur-de-taxi-a-trouve-un-moyen-de-lutter-contre-l-ia-le-contact-humain_AD-202612160324.html",
+   "date": "2026-12-16T09:08:30.000Z",
+   "resume": "Face à la montée en puissance des taxis autonomes comme Waymo ou Wayve à Tokyo, un chauffeur de taxi a trouvé une parade. Il mise sur ce que l'IA ne peut apporter selon lui: l'interaction humaine.",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
    "titre": "Mistral AI annonce un financement de 229 millions d'euros avec le soutien de l'Etat français",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560495-mistral-ai-annonce-un-financement-de-229-millions-d-euros-avec-le-soutien-de-l-etat-francais/",
    "date": "2026-12-16T06:56:16.000Z",
@@ -54,6 +238,14 @@ window.ACTUS = {
    "lien": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "date": "2026-12-16T00:00:00.000Z",
    "resume": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "How Brex is testing Daybreak to speed up security reviews",
+   "lien": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "date": "2026-12-16T00:00:00.000Z",
+   "resume": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -218,36 +410,12 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-   "date": "2026-12-15T16:46:04.000Z",
-   "resume": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-   "date": "2026-12-15T16:30:00.000Z",
-   "resume": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "En 2027, le véritable défi des DSI ne sera plus de déployer des agents IA, mais de les gouverner",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560419-en-2027-le-veritable-defi-des-dsi-ne-sera-plus-de-deployer-des-agents-ia-mais-de-les-gouverner/",
    "date": "2026-12-15T16:20:02.000Z",
    "resume": "Après avoir appris à utiliser l'intelligence artificielle, l'entreprise doit désormais apprendre à déléguer des actions et des décisions à des systèmes autonomes.",
    "source": "Journal du Net",
    "zone": "France"
-  },
-  {
-   "titre": "Public’s new trading platform is built around AI",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-   "date": "2026-12-15T16:03:16.000Z",
-   "resume": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "IA en entreprise : pourquoi un processus automatisé ne doit pas nécessairement devenir un agent IA",
@@ -346,14 +514,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "lien": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-   "date": "2026-12-15T12:41:58.000Z",
-   "resume": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Une enquête révèle comment Meta s’est procuré des millions de livres pour entraîner son IA",
    "lien": "https://siecledigital.fr/2026/12/15/une-enquete-revele-comment-meta-sest-procure-des-millions-de-livres-pour-entrainer-son-ia/",
    "date": "2026-12-15T12:36:47.000Z",
@@ -368,14 +528,6 @@ window.ACTUS = {
    "resume": "Avec Skydive, la firme de Sam Altman veut révolutionner la façon dont on utilise son ordinateur, en commandant vocalement un modèle d'intelligence artificielle de pointe. Un outil qui semble performant mais ne sera pas…",
    "source": "BFM Tech",
    "zone": "France"
-  },
-  {
-   "titre": "Claude now lets you create widgets on iOS and Android",
-   "lien": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "date": "2026-12-15T12:24:20.000Z",
-   "resume": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "Face aux crises, l'IA fait évoluer la supply chain",
@@ -399,30 +551,6 @@ window.ACTUS = {
    "date": "2026-12-15T12:00:00.000Z",
    "resume": "",
    "source": "Anthropic",
-   "zone": "International"
-  },
-  {
-   "titre": "In 2026, AI entertainment was still too sloppy for its own good",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-   "date": "2026-12-15T12:00:00.000Z",
-   "resume": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "lien": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "date": "2026-12-15T12:00:00.000Z",
-   "resume": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Fujifilm issues warning as vibe-coded firmware goes viral",
-   "lien": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-   "date": "2026-12-15T11:30:59.000Z",
-   "resume": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that…",
-   "source": "The Verge",
    "zone": "International"
   },
   {
@@ -518,14 +646,6 @@ window.ACTUS = {
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/c12-progresse-vers-un-ordinateur-quantique-a-nanotubes-de-carbone",
    "date": "2026-12-15T07:45:00.000Z",
    "resume": "La start-up française C12 annonce trois avancées dans le développement de ses processeurs quantiques. Ses travaux portent sur la réduction du bruit, l'amélioration de la cohérence des qubits et leur interconnexion. Des…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
-   "date": "2026-12-15T07:30:00.000Z",
-   "resume": "OpenAI lance Skydive, une fonctionnalité de ChatGPT capable de piloter les applications d'un ordinateur à partir de commandes vocales ou écrites. Grâce à l'analyse continue de l'écran, l'éditeur annonce une exécution…",
    "source": "Le Monde Informatique",
    "zone": "France"
   },
@@ -634,14 +754,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "En 2027, l'autonomie de l'IA mettra les entreprises à l'épreuve",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/en-2027-l-autonomie-de-l-ia-mettra-les-entreprises-a-l-epreuve",
-   "date": "2026-12-14T12:30:00.000Z",
-   "resume": "Dans ses prévisions TechnoVision pour 2027, Capgemini identifie cinq tendances technologiques dominées par l'essor de l'IA agentique. La multiplication des agents autonomes devrait notamment contraindre les entreprises…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Preserving human understanding in the age of superintelligence",
    "lien": "https://openai.com/index/preserving-human-understanding",
    "date": "2026-12-14T12:00:00.000Z",
@@ -650,35 +762,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "L'Otan teste de nouvelles solutions d'IA avec Oracle et Palantir",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/l-otan-teste-de-nouvelles-solutions-d-ia-avec-oracle-et-palantir",
-   "date": "2026-12-14T11:01:17.000Z",
-   "resume": "Oracle, Palantir et l'accélérateur d'innovation de défense de l'Otan (DIANA) ont collaboré pour permettre à des entreprises spécialisées dans les technologies de défense de tester leurs solutions d'intelligence…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "\"Nous ne savons pas ce qui se passe à l'intérieur\": Dario Amodei, patron d'Anthropic, réitère ses avertissements sur les dangers de l'intelligence artificielle",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-ne-savons-pas-ce-qui-se-passe-a-l-interieur-dario-amodei-patron-d-anthropic-reitere-ses-avertissements-sur-les-dangers-de-l-intelligence-artificielle_AD-202612140413.html",
    "date": "2026-12-14T10:49:43.000Z",
    "resume": "Interrogé par la chaîne de télévision américaine CBS, Dario Amodei, dirigeant de l'entreprise Anthropic, qui développe l'IA Claude, a réaffirmé ses positions sur l'incompréhension et les dangers liés à cette technologie.",
    "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "L’armée de l’Air teste une IA embarquée à bord d’un Mirage 2000D",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/l-armee-de-l-air-teste-une-ia-embarquee-a-bord-d-un-mirage-2000d",
-   "date": "2026-12-14T10:33:20.000Z",
-   "resume": "L’armée de l’Air et de l’Espace a réalisé un premier vol expérimental d’un Mirage 2000D équipé d’un logiciel d’IA développé par Thales. L’expérimentation porte sur l’aide à la décision en vol, avec pour objectif de…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Google étend mondialement son agent Gemini aux entreprises",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-etend-mondialement-son-agent-gemini-aux-entreprises",
-   "date": "2026-12-14T10:15:27.000Z",
-   "resume": "Intégré à Workspace et connecté aux principales applications métiers, il doit automatiser des processus complexes. Le groupe introduit également des agents spécialisés, baptisés minis, et prévoit d'intégrer des modèles…",
-   "source": "Le Monde Informatique",
    "zone": "France"
   },
   {
@@ -706,26 +794,18 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "How teams across MIXI build software with Codex",
-   "lien": "https://openai.com/business/customer-stories/mixi-codex",
-   "date": "2026-12-14T00:00:00.000Z",
-   "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "lien": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "date": "2026-12-14T00:00:00.000Z",
-   "resume": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Ollive AI keeps agents in check with the Decisions API and Codex",
    "lien": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "date": "2026-12-14T00:00:00.000Z",
    "resume": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "How teams across MIXI build software with Codex",
+   "lien": "https://openai.com/business/customer-stories/mixi-codex",
+   "date": "2026-12-14T00:00:00.000Z",
+   "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -754,22 +834,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Anthropic estime que l’IA pourrait surpasser les meilleurs experts humains dans la plupart des disciplines dès 2028",
-   "lien": "https://siecledigital.fr/2026/12/11/anthropic-estime-que-lia-pourrait-surpasser-les-meilleurs-experts-humains-dans-la-plupart-des-disciplines-des-2028/",
-   "date": "2026-12-11T16:14:37.000Z",
-   "resume": "Alors que les modèles d’intelligence artificielle ne cessent de se perfectionner, des chercheurs d’Anthropic estiment que ces derniers pourraient être à même de surpasser les meilleurs experts humains dans de nombreux…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Plus de dix ans après son échec cuisant, Amazon pourrait revenir sur le marché des smartphones grâce à Alexa",
-   "lien": "https://siecledigital.fr/2026/12/11/plus-de-dix-ans-apres-son-echec-cuisant-amazon-pourrait-revenir-sur-le-marche-des-smartphones-grace-a-alexa/",
-   "date": "2026-12-11T16:10:28.000Z",
-   "resume": "Plus de dix ans après l’échec de son smartphone, Amazon réfléchit au développement de nouveaux appareils mobiles qui, cette fois, intégreraient Alexa en tant qu’assistant IA. Amazon travaille sur le développement…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
    "titre": "Easing power grid congestion",
    "lien": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "date": "2026-12-11T14:59:34.000Z",
@@ -794,27 +858,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
-   "lien": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/",
-   "date": "2026-12-11T11:54:00.000Z",
-   "resume": "La Commission européenne a désigné Amazon et Microsoft, pour AWS et Azure, contrôleurs d'accès au titre du DMA le 8 décembre 2026 ; les deux groupes ont jusqu'en juin 2027 pour respecter des obligations sur les données…",
-   "source": "ActuIA",
-   "zone": "France"
-  },
-  {
    "titre": "\"Un pistolet sur la tempe\": les Etats-Unis veulent forcer leurs alliés à appliquer les restrictions sur les puces qu'ils imposent à la Chine, au nom de leur souveraineté, les acteurs européens tentent de faire barrage",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/un-pistolet-sur-la-tempe-les-etats-unis-veulent-forcer-leurs-allies-a-appliquer-les-restrictions-sur-les-puces-qu-ils-imposent-a-la-chine-au-nom-de-leur-souverainete-les-acteurs-europeens-tentent-de-faire-barrage_AN-202612110479.html",
    "date": "2026-12-11T11:45:58.000Z",
    "resume": "Washington veut contraindre les entreprises étrangères à appliquer ses contrôles à l’exportation vers la Chine, y compris lorsqu’elles ne sont pas américaines. Une perspective qui inquiète particulièrement les Pays-Bas,…",
    "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
-   "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/",
-   "date": "2026-12-11T11:14:00.000Z",
-   "resume": "Des entités publiques, dont la SEC, les départements de la Justice et du Commerce et plusieurs États, enquêtent sur les sujets que Nvidia liste dans son rapport trimestriel du 9 décembre, d'un opérateur singapourien de…",
-   "source": "ActuIA",
    "zone": "France"
   },
   {
@@ -906,22 +954,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Avec les Minis, Google veut faire entrer les agents IA dans le quotidien des entreprises",
-   "lien": "https://siecledigital.fr/2026/12/10/avec-les-minis-google-veut-faire-entrer-les-agents-ia-dans-le-quotidien-des-entreprises/",
-   "date": "2026-12-10T15:48:22.000Z",
-   "resume": "Après le déploiement des Dots chez ChatGPT, avec notamment leur propre adresse e-mail, Google propose à son tour des agents IA que le groupe souhaite implanter dans les entreprises. Baptisés « Minis », ces derniers…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "\"On a des règles\": la haute-commissaire à l'Enfance veut suspendre la vente des jouets IA tant que \"leur innocuité pour les enfants n'est pas démontrée\", la Commission européenne et la Cnil vont être saisies",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/on-a-des-regles-la-haut-commissaire-a-l-enfance-veut-suspendre-la-vente-des-jouets-ia-tant-que-leur-innocuite-pour-les-enfants-n-est-pas-demontree-la-commission-europeenne-et-la-cnil-vont-etre-saisies_AD-202612100584.html",
-   "date": "2026-12-10T14:32:59.000Z",
-   "resume": "La haute-commissaire à l'Enfance a annoncé à l'AFP son intention de saisir la Commission européenne et la Cnil à propos des jouets qui utilisent l'intelligence artificielle, estimant que ce sujet est aussi \"de leur…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "lien": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "date": "2026-12-10T13:59:25.000Z",
@@ -933,7 +965,7 @@ window.ACTUS = {
    "titre": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
    "lien": "https://www.anthropic.com/news/risk-report-updates",
    "date": "2026-12-10T12:00:00.000Z",
-   "resume": "",
+   "resume": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
    "source": "Anthropic",
    "zone": "International"
   },
@@ -976,14 +1008,6 @@ window.ACTUS = {
    "resume": "CFO WATCH · La rédaction · 09/12/2026 Fondée par deux anciennes de QONTO et de SUMUP, la start-up parisienne veut permettre aux équipes finance de construire leurs propres outils de reporting, de budget et de trésorerie…",
    "source": "FrenchWeb",
    "zone": "France"
-  },
-  {
-   "titre": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "lien": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "date": "2026-12-08T17:00:00.000Z",
-   "resume": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-   "source": "Google (IA & Gemini)",
-   "zone": "International"
   },
   {
    "titre": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -1066,14 +1090,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Introducing Gemini 4 Neon",
-   "lien": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "date": "2026-11-18T21:35:43.000Z",
-   "resume": "",
-   "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
    "titre": "Anthropic prices initial public offering",
    "lien": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
    "date": "2026-11-18T12:00:00.000Z",
@@ -1102,14 +1118,6 @@ window.ACTUS = {
    "lien": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
    "date": "2026-10-28T12:00:00.000Z",
    "resume": "",
-   "source": "Anthropic",
-   "zone": "International"
-  },
-  {
-   "titre": "Early progress on accelerating drug development with Claude",
-   "lien": "https://www.anthropic.com/research/early-progress-drug-development",
-   "date": "2026-10-27T12:00:00.000Z",
-   "resume": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
    "source": "Anthropic",
    "zone": "International"
   }

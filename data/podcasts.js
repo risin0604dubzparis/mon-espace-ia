@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-16T11:33:11.221Z",
+ "miseAJour": "2026-12-16T17:25:51.868Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "The Case For Open Source AI — With Clem Delangue",
+   "lien": "",
+   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP2033769032.mp3",
+   "date": "2026-12-16T16:23:00.000Z",
+   "duree": "44 min",
+   "resume": "Clem Delangue is the co-founder and CEO of Hugging Face. Delangue joins Big Technology to make the case for open-source AI and debate the risks of making powerful models widely available. Tune in to hear a discussion of whether open-source AI democratizes or…",
+   "podcast": "Big Technology Podcast",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 638,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Comment TF1 et M6 préparent leur union pour faire face aux géants du streaming",
+   "lien": "https://shows.acast.com/la-story/episodes/comment-tf1-et-m6-preparent-leur-union-pour-faire-face-aux-g",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b22a0f7d39d3f9424da4601/media.mp3",
+   "date": "2026-12-16T15:50:00.000Z",
+   "duree": "25 min",
+   "resume": "Quatre ans après un premier échec, TF1 et M6 négocient à nouveau. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay reçoit Fabio Benedetti et Florent Vairet pour décrypter ce projet de fusion, dans un contexte de concurrence accrue. Vous…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "#585 - Major Mouvement - Kiné, créateur de contenu - Ces idées reçues qui abîment votre corps",
    "lien": "",
@@ -539,19 +565,6 @@ window.PODCASTS = {
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
-   "titre": "Christine Lagarde, une pionnière à la tête des institutions économiques mondiales",
-   "lien": "https://shows.acast.com/la-story/episodes/christine-lagarde-une-pionniere-a-la-tete-des-institutions-e",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1ac0a2c291d40ae09aa76d/media.mp3",
-   "date": "2026-12-10T15:50:00.000Z",
-   "duree": "30 min",
-   "resume": "PERSONNALITES DE L’ANNE (2/4) - Elle a annoncé cet automne quitter la tête de la BCE et elle prendra celle du forum économique mondial de Davos en mars prochain. Dans « La Story », le podcast d’actualité des « Echos », Margaux Boulte et ses invités dressent…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "Meet the man who designed Anthropic’s wild corporate structure",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5098820588.mp3",
@@ -849,19 +862,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 29748,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "Jensen Huang Goes To Washington — With Josh Rogin",
-   "lien": "",
-   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP7845552671.mp3",
-   "date": "2026-12-02T23:31:00.000Z",
-   "duree": "35 min",
-   "resume": "Josh Rogin is the lead global security analyst at The Washington Post and author of The Cable on Substack. Rogin joins Big Technology Podcast to discuss Jensen Huang’s congressional testimony and what Washington’s scrutiny could mean for Nvidia’s business.…",
-   "podcast": "Big Technology Podcast",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 638,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Anthropic Galactic - RDV Tech",
