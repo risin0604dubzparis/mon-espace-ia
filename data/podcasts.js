@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-15T18:09:20.405Z",
+ "miseAJour": "2026-12-15T23:59:48.029Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "The Next Big Shift in How We Use AI",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Next-Big-Shift-in-How-We-Use-AI-e3uar34",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131476004/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439513550-44100-2-94d3df506226e.mp3",
+   "date": "2026-12-15T21:16:31.000Z",
+   "duree": "28 min",
+   "resume": "OpenAI’s new Skydive has some early users declaring that we finally have Jarvis. Others are convinced that most people will never use it. NLW explores the debate and what it reveals about the rapidly evolving relationship between humans and AI agents. In the…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "10 millions de dollars pour des emails : la guerre des données a commencé !",
    "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/100-millions-pour-des-emails-la-guerre-des-donnees-a-commence",
@@ -550,19 +563,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 29748,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "The Quiet Nationalization of AI",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Quiet-Nationalization-of-AI-e3ttt7a",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131052202/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438929606-44100-2-40ef21a7a67e48.mp3",
-   "date": "2026-12-10T01:06:17.000Z",
-   "duree": "23 min",
-   "resume": "Washington is gaining a say in what America’s AI labs study and when their models reach the public. The NSA reportedly asked OpenAI and Anthropic to limit cryptography research to small teams that coordinate with the agency. The CIA has begun sharing…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "AWS CEO: Open-Source AI Debate, Competing With Nvidia, AI Boom's Sustainability",
