@@ -1,12 +1,60 @@
 window.ACTUS = {
- "miseAJour": "2026-12-16T05:29:20.631Z",
+ "miseAJour": "2026-12-16T11:33:11.221Z",
  "articles": [
+  {
+   "titre": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-renforcer-ses-infrastructures-de-calcul-en-france",
+   "date": "2026-12-16T11:30:32.000Z",
+   "resume": "Mistral AI obtient un financement bancaire de 229 M€ pour développer ses capacités de calcul aux Ulis, en Essonne. L’État apporte une garantie de 114,5 M€ via Bpifrance Assurance Export.",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+   "lien": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+   "date": "2026-12-16T11:26:17.000Z",
+   "resume": "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
+   "date": "2026-12-16T10:48:59.000Z",
+   "resume": "Cet organisme pourrait imposer des audits de sécurité et suspendre les travaux des entreprises qui ne respecteraient pas les exigences fixées. Une proposition qui soulève aussi des questions de concurrence et de…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Google fait évoluer la création musicale par IA avec son modèle Lyria 4",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-fait-evoluer-la-creation-musicale-par-ia-avec-son-modele-lyria-4",
+   "date": "2026-12-16T09:51:07.000Z",
+   "resume": "Google fait évoluer son modèle de génération musicale avec Lyria 4, une IA capable de construire une composition complète à partir d'une courte séquence audio. Au-delà de la création, le groupe mise sur des fonctions…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Mistral AI annonce un financement de 229 millions d'euros avec le soutien de l'Etat français",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560495-mistral-ai-annonce-un-financement-de-229-millions-d-euros-avec-le-soutien-de-l-etat-francais/",
+   "date": "2026-12-16T06:56:16.000Z",
+   "resume": "La dette bancaire bénéficie d'une garantie de l'Etat de 114,5 millions d'euros, première mobilisation de ce dispositif pour un projet d'intelligence artificielle.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
   {
    "titre": "Meta brings Muse to India after forcing Instinct off WhatsApp",
    "lien": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
    "date": "2026-12-16T03:42:00.000Z",
    "resume": "Muse app will be available only on iOS in India at launch",
    "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "How Deutsche Telekom turns conversation into connection",
+   "lien": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "date": "2026-12-16T00:00:00.000Z",
+   "resume": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -122,18 +170,18 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "The judgement bubble",
-   "lien": "https://openai.com/index/the-judgement-bubble",
-   "date": "2026-12-15T18:00:00.000Z",
-   "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Dynamic Weird Machine Programming",
    "lien": "https://openai.com/index/dynamic-weird-machine-programming",
    "date": "2026-12-15T18:00:00.000Z",
    "resume": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "The judgement bubble",
+   "lien": "https://openai.com/index/the-judgement-bubble",
+   "date": "2026-12-15T18:00:00.000Z",
+   "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -490,14 +538,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Google déploie son Gemini agent dans quatre pays pour contrer Dots et Muse",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560439-google-deploie-gemini-agent-dans-quatre-pays/",
-   "date": "2026-12-15T06:42:27.000Z",
-   "resume": "L'outil peut mener plusieurs tâches dans les services de Google. Le groupe enrichit aussi sa fonction de conversation en temps réel Gemini Live.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "IA en entreprise : à quel moment un pilote devient-il rentable ?",
    "lien": "https://www.frenchweb.fr/ia-en-entreprise-a-quel-moment-un-pilote-devient-il-rentable/900000117?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-15T06:27:29.000Z",
@@ -658,30 +698,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "IA en entreprise : pourquoi le socle de données précède le modèle",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele",
-   "date": "2026-12-14T08:45:00.000Z",
-   "resume": "Le 10 décembre 2026, Palantir et Thinking Machines Lab ont annoncé un partenariat permettant aux entreprises clientes de spécialiser des modèles d’intelligence artificielle à partir de leurs données opérationnelles.…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "OpenAI accuse un retard de 42 % sur ses objectifs de ventes aux entreprises",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-un-retard-de-42-sur-ses-objectifs-de-ventes-aux-entreprises",
-   "date": "2026-12-14T08:30:00.000Z",
-   "resume": "OpenAI peine à tenir ses objectifs commerciaux, particulièrement sur le marché des entreprises. Selon des données financières internes révélées par le Wall Street Journal, ses revenus professionnels progressent moins…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Bill Gates réitère son soutien à OpenAI et Anthropic pour encadrer la puissance de l’IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia",
-   "date": "2026-12-14T07:35:00.000Z",
-   "resume": "Le cofondateur de Microsoft renouvelle son soutien aux propositions des dirigeants d’OpenAI et d’Anthropic visant à encadrer le développement des modèles d’intelligence artificielle les plus avancés. Ralentissement de…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
    "lien": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
    "date": "2026-12-14T06:40:00.000Z",
@@ -690,10 +706,10 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "lien": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "titre": "How teams across MIXI build software with Codex",
+   "lien": "https://openai.com/business/customer-stories/mixi-codex",
    "date": "2026-12-14T00:00:00.000Z",
-   "resume": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -706,10 +722,10 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "How teams across MIXI build software with Codex",
-   "lien": "https://openai.com/business/customer-stories/mixi-codex",
+   "titre": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "lien": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "date": "2026-12-14T00:00:00.000Z",
-   "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "resume": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -720,14 +736,6 @@ window.ACTUS = {
    "resume": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Dans…",
    "source": "ActuIA",
    "zone": "France"
-  },
-  {
-   "titre": "Introducing GPT‑6.3 Astra",
-   "lien": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "date": "2026-12-11T19:00:00.000Z",
-   "resume": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-   "source": "OpenAI",
-   "zone": "International"
   },
   {
    "titre": "Ils peuvent conserver des informations pendant 500 ans et sont faciles à consulter: face aux cybermenaces, les microfilms font leur retour, portés par un acteur historique, Kodak",
@@ -806,14 +814,6 @@ window.ACTUS = {
    "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/",
    "date": "2026-12-11T11:14:00.000Z",
    "resume": "Des entités publiques, dont la SEC, les départements de la Justice et du Commerce et plusieurs États, enquêtent sur les sujets que Nvidia liste dans son rapport trimestriel du 9 décembre, d'un opérateur singapourien de…",
-   "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "La vague de cyberattaques attribuées à l'IA use la défense par son volume",
-   "lien": "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribuees-a-lia-use-la-defense-par-son-volume/",
-   "date": "2026-12-11T10:30:00.000Z",
-   "resume": "Les attaques attribuées à l'IA de fin novembre à début décembre reprennent des techniques connues (mots de passe essayés en série, comptes détournés), à un débit qui pousse Fortra, le DWP et des États américains à…",
    "source": "ActuIA",
    "zone": "France"
   },
@@ -1000,14 +1000,6 @@ window.ACTUS = {
    "resume": "",
    "source": "Google DeepMind",
    "zone": "International"
-  },
-  {
-   "titre": "ACCOR, CARREFOUR, LEBONCOIN… Quand l’agent IA de META s’invite dans le choix du client",
-   "lien": "https://www.frenchweb.fr/accor-carrefour-leboncoin-quand-l-agent-ia-de-meta-s-invite-dans-le-choix-du-client/900000100?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "date": "2026-12-08T08:55:48.000Z",
-   "resume": "RETHINK SHOPPING · Richard Menneveux · 08/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Lancé dans l’Union européenne, Muse peut rechercher des offres et préparer un achat ou une réservation depuis…",
-   "source": "FrenchWeb",
-   "zone": "France"
   },
   {
    "titre": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
