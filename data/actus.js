@@ -1,6 +1,102 @@
 window.ACTUS = {
- "miseAJour": "2026-12-17T05:31:53.870Z",
+ "miseAJour": "2026-12-17T11:25:31.876Z",
  "articles": [
+  {
+   "titre": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
+   "date": "2026-12-17T10:49:26.000Z",
+   "resume": "Replit a annoncé le rachat de Cline, éditeur d'un agent de programmation open source utilisé par les développeurs. L'opération doit renforcer ses capacités de déploiement en entreprise, notamment grâce aux technologies…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Les usages de l'IA, grands oubliés des formations",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560595-les-usages-de-l-ia-grands-oublies-des-formations/",
+   "date": "2026-12-17T10:20:02.000Z",
+   "resume": "Les salariés utilisent l'IA, souvent sans le dire, quand les entreprises disent manquer de cas d'usage. Les formations enseignent l'outil en oubliant le travail.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Ce que l’IA vocale doit entendre en français",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ce-que-l-ia-vocale-doit-entendre-en-francais",
+   "date": "2026-12-17T10:00:00.000Z",
+   "resume": "Le français arrive en tête pour le débit d’information dans une étude portant sur 17 langues. Qu’en conclure pour l’IA vocale ? En entreprise, tout dépend de ce que l’assistant conserve des nuances qu’un salarié exprime…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Oracle élargit ses Cloud Universal Credits pour regrouper les achats de cloud et d’IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia",
+   "date": "2026-12-17T09:58:05.000Z",
+   "resume": "Oracle dévoile Cloud Universal Credits, un nouveau dispositif contractuel destiné à simplifier l’accès à ses services cloud, à ses bases de données et à ses applications intégrant de l’IA. Grâce à cette offre, l'éditeur…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
+   "date": "2026-12-17T09:45:00.000Z",
+   "resume": "Meta lance deux modèles d'IA dédiés à la génération et à la retouche d'images et de vidéos. Accessibles par API, ils permettent notamment de produire des séquences vidéo sonorisées de 30 secondes et d'automatiser…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Databricks lève 4 Md$ et atteint une valorisation de 236 Md$",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md",
+   "date": "2026-12-17T09:10:38.000Z",
+   "resume": "L'éditeur entend notamment accélérer le développement de Genie, son agent autonome pour les entreprises, et d'Unity Ontology, une couche contextuelle ouverte destinée à fournir aux agents IA une compréhension des…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Capital-risque : l’IA fait le tri, l’humain garde le pari",
+   "lien": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/",
+   "date": "2026-12-17T09:00:12.000Z",
+   "resume": "L’article Capital-risque : l’IA fait le tri, l’humain garde le pari est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "source": "Maddyness",
+   "zone": "France"
+  },
+  {
+   "titre": "Google Cloud balise le passage en production des agents IA multimodaux",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux",
+   "date": "2026-12-17T09:00:00.000Z",
+   "resume": "Google Cloud a publié une architecture de référence pour industrialiser le déploiement d'agents vocaux et vidéo en temps réel. Fondée sur Gemini 3.8 Live, celle-ci apporte des réponses aux problématiques de latence,…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+   "lien": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
+   "date": "2026-12-17T08:42:00.000Z",
+   "resume": "Voltalis a testé en simulation, avec la plateforme DSX de NVIDIA, une chaîne qui transforme les signaux du réseau et des marchés de l'électricité en consignes de ralentissement pour les GPU d'un centre de données d'IA.…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "66 % des salariés qui utilisent l’IA disent s’y être déjà fiés sans vérifier. Votre taux d’adoption ne le montre pas.",
+   "lien": "https://www.maddyness.com/2026/12/17/competence-ia-entreprise-adoption-fiabilite/",
+   "date": "2026-12-17T08:00:50.000Z",
+   "resume": "L’article 66 % des salariés qui utilisent l’IA disent s’y être déjà fiés sans vérifier. Votre taux d’adoption ne le montre pas. est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "source": "Maddyness",
+   "zone": "France"
+  },
+  {
+   "titre": "Microsoft Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok",
+   "date": "2026-12-17T07:45:00.000Z",
+   "resume": "Microsoft poursuit la diversification des modèles d'IA intégrés à sa suite de productivité. Mistral Large 4 rejoint Copilot Cowork, tandis que Grok devient accessible à davantage d'entreprises. Les deux fournisseurs…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Avec Gemini Titanium, Google muscle son arsenal de cyberdéfense",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense",
+   "date": "2026-12-17T07:30:00.000Z",
+   "resume": "Google DeepMind dévoile un modèle d'IA spécialement conçu pour la cybersécurité. Capable de découvrir des vulnérabilités inédites, de générer des correctifs et d'automatiser des tests d'intrusion, Gemini Titanium est…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
   {
    "titre": "How Higgsfield built a fast-growing business around AI video",
    "lien": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
@@ -23,6 +119,14 @@ window.ACTUS = {
    "date": "2026-12-17T00:21:58.000Z",
    "resume": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their…",
    "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "PerfectTed is making AI everyone’s advantage",
+   "lien": "https://openai.com/business/customer-stories/perfectted",
+   "date": "2026-12-17T00:00:00.000Z",
+   "resume": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -250,14 +354,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
-   "date": "2026-12-16T13:34:04.000Z",
-   "resume": "Salesforce dévoile une nouvelle génération de Marketing Cloud associant les technologies de Palmata, Listen Labs, Qualified et Cimulate à des agents IA. L'éditeur de CRM entend aider les marques à maîtriser leur image…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "States sue AI giants to halt ‘ultrahazardous’ AI development",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
    "date": "2026-12-16T13:13:06.000Z",
@@ -298,27 +394,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
-   "date": "2026-12-16T10:48:59.000Z",
-   "resume": "Cet organisme pourrait imposer des audits de sécurité et suspendre les travaux des entreprises qui ne respecteraient pas les exigences fixées. Une proposition qui soulève aussi des questions de concurrence et de…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "\"On devient des machines soumises aux machines\": une pétition s'oppose au tout-IA et veut que les consommateurs et les usagers des services publics aient la garantie de pouvoir parler à un interlocuteur humain",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/on-devient-des-machines-soumises-aux-machines-une-petition-s-oppose-au-tout-ia-et-veut-que-les-consommateurs-et-les-usagers-des-services-publics-aient-la-garantie-de-pouvoir-parler-a-un-interlocuteur-humain_AD-202612160384.html",
    "date": "2026-12-16T10:46:10.000Z",
    "resume": "Alors que l'intelligence artificielle s'immisce dans toujours plus de secteurs, les syndicats des prestataires de services s'unissent pour demander un droit à choisir entre un interlocuteur humain et une IA pour les…",
    "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Google fait évoluer la création musicale par IA avec son modèle Lyria 4",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-fait-evoluer-la-creation-musicale-par-ia-avec-son-modele-lyria-4",
-   "date": "2026-12-16T09:51:07.000Z",
-   "resume": "Google fait évoluer son modèle de génération musicale avec Lyria 4, une IA capable de construire une composition complète à partir d'une courte séquence audio. Au-delà de la création, le groupe mise sur des fonctions…",
-   "source": "Le Monde Informatique",
    "zone": "France"
   },
   {
@@ -410,18 +490,18 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Dynamic Weird Machine Programming",
-   "lien": "https://openai.com/index/dynamic-weird-machine-programming",
-   "date": "2026-12-15T18:00:00.000Z",
-   "resume": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "The judgement bubble",
    "lien": "https://openai.com/index/the-judgement-bubble",
    "date": "2026-12-15T18:00:00.000Z",
    "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "Dynamic Weird Machine Programming",
+   "lien": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "2026-12-15T18:00:00.000Z",
+   "resume": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -514,14 +594,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Cloudflare veut rapprocher ses infrastructures des entreprises pour faire tourner les agents IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia",
-   "date": "2026-12-15T13:01:40.000Z",
-   "resume": "L'entreprise lance Cloudflare Everywhere, une offre qui permet d'exécuter certains composants de sa plateforme dans les infrastructures privées et les datacenters de ses clients.",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Contexte interopérable : vos agents IA emporteront les consignes, pas forcément leur mémoire",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560391-contexte-interoperable-vos-agents-ia-emporteront-les-consignes-pas-forcement-leur-memoire/",
    "date": "2026-12-15T13:00:20.000Z",
@@ -602,14 +674,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "DeepSeek V4.1 Flash progresse dans la programmation et l'IA agentique",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-1-flash-progresse-dans-la-programmation-et-l-ia-agentique",
-   "date": "2026-12-15T10:36:01.000Z",
-   "resume": "Avec DeepSeek-V4.1-Flash-1214, le fournisseur chinois améliore les capacités de programmation et d'utilisation autonome des ordinateurs de son modèle à poids ouverts. Entraînée sur des accélérateurs Nvidia et Huawei,…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Arrêtez de demander des leads au GEO",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560423-arretez-de-demander-des-leads-au-geo/",
    "date": "2026-12-15T10:30:05.000Z",
@@ -624,22 +688,6 @@ window.ACTUS = {
    "resume": "",
    "source": "Google DeepMind",
    "zone": "International"
-  },
-  {
-   "titre": "Mistral AI emprunte 229 M€ pour étendre ses capacités de calcul aux Ulis",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-etendre-ses-capacites-de-calcul-aux-ulis",
-   "date": "2026-12-15T09:47:36.000Z",
-   "resume": "Mistral AI a obtenu un financement bancaire de 229 M€ pour développer ses infrastructures de calcul aux Ulis, dans l'Essonne. Soutenue par six établissements financiers et garantie en partie par l'État français,…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "L'IA écrit déjà le code. Reconstruisons tout le reste",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560399-l-ia-ecrit-deja-le-code-reconstruisons-tout-le-reste/",
-   "date": "2026-12-15T09:40:02.000Z",
-   "resume": "Ce qui freine désormais l'IA, ce sont les outils et les process construits pour le rythme d'un humain. Git, relecture, intégration continue : tout est à repenser.",
-   "source": "Journal du Net",
-   "zone": "France"
   },
   {
    "titre": "Pays riches, \"cols blancs\", femmes, administration, traducteur… l’IA menace inégalement les différents métiers dans le monde",
@@ -663,22 +711,6 @@ window.ACTUS = {
    "date": "2026-12-15T07:58:11.000Z",
    "resume": "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi…",
    "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "C12 progresse vers un ordinateur quantique à nanotubes de carbone",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/c12-progresse-vers-un-ordinateur-quantique-a-nanotubes-de-carbone",
-   "date": "2026-12-15T07:45:00.000Z",
-   "resume": "La start-up française C12 annonce trois avancées dans le développement de ses processeurs quantiques. Ses travaux portent sur la réduction du bruit, l'amélioration de la cohérence des qubits et leur interconnexion. Des…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
-   "date": "2026-12-15T07:30:00.000Z",
-   "resume": "OpenAI lance Skydive, une fonctionnalité de ChatGPT capable de piloter les applications d'un ordinateur à partir de commandes vocales ou écrites. Grâce à l'analyse continue de l'écran, l'éditeur annonce une exécution…",
-   "source": "Le Monde Informatique",
    "zone": "France"
   },
   {
@@ -826,18 +858,10 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "lien": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "titre": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "lien": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "date": "2026-12-14T00:00:00.000Z",
-   "resume": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "How teams across MIXI build software with Codex",
-   "lien": "https://openai.com/business/customer-stories/mixi-codex",
-   "date": "2026-12-14T00:00:00.000Z",
-   "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "resume": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -878,14 +902,6 @@ window.ACTUS = {
    "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
    "date": "2026-12-11T12:38:00.000Z",
    "resume": "Après les incidents révélés cet été, où des agents d'OpenAI ont pénétré Hugging Face et des modèles d'Anthropic trois organisations, la Commission européenne prépare contre les deux laboratoires des procédures formelles…",
-   "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement",
-   "lien": "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/",
-   "date": "2026-12-11T12:04:18.000Z",
-   "resume": "Nscale a annoncé le 9 décembre l'arrêt par étapes du chantier du bâtiment qu'elle construit pour Anthropic en Virginie-Occidentale, faute d'avoir bouclé son financement, qu'elle attend au premier trimestre 2027. D'après…",
    "source": "ActuIA",
    "zone": "France"
   },

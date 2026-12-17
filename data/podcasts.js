@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-17T05:31:53.870Z",
+ "miseAJour": "2026-12-17T11:25:31.876Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "How smart leaders use social media, with Sprout Social CEO Ryan Barretto",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/55b2c5ab-7d67-4de8-bae2-ab4c7c20464e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-17T10:00:00.000Z",
+   "duree": "31 min",
+   "resume": "Sprout Social CEO Ryan Barretto joins host Jeff Berman to discuss his rise to CEO of the public company, why he welcomes new competition in the age of AI, and what it’s like having your parents listen in to every earnings call. Subscribe to the Masters of…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
+  {
+   "titre": "Whole Foods Market: John Mackey. The Hippie Who Took Organic Food Mainstream (2017)",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1643971718.mp3",
+   "date": "2026-12-17T08:10:00.000Z",
+   "duree": "46 min",
+   "resume": "In 1978, John Mackey and his girlfriend raised $45,000 to open a vegetarian grocery store in an old Austin house. Neither had much business experience, and they lost half their startup money in the first year. But that experiment became the foundation for…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
   {
    "titre": "The Two Great Fears Driving the AI Debate",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Two-Great-Fears-Driving-the-AI-Debate-e3uddio",
@@ -851,19 +877,6 @@ window.PODCASTS = {
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
   },
   {
-   "titre": "The risk of not taking risks, w/ Acumen’s Jacqueline Novogratz",
-   "lien": "",
-   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/1ce9a8cb-9612-4355-a4f1-db83f882f143.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-12-03T10:00:00.000Z",
-   "duree": "35 min",
-   "resume": "Jacqueline Novogratz is the founder and CEO of Acumen, the global organization that fights poverty through patient investment in mission-driven entrepreneurs. She talks with host Jeff Berman about how Acumen’s decades of investing have changed the lives of…",
-   "podcast": "Masters of Scale",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 3959,
-   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
-  },
-  {
    "titre": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8553671103.mp3",
@@ -927,19 +940,6 @@ window.PODCASTS = {
    "categorie": "Travail & emploi",
    "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
-  },
-  {
-   "titre": "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3",
-   "date": "2026-11-30T08:10:00.000Z",
-   "duree": "1 h 19",
-   "resume": "Adam Goldberg had never worked in food when he started baking bagels with his cousin during the summer of 2020. It was supposed to be a pandemic hobby. Then friends began asking for bags, friends of friends followed, and soon Adam was handing orders through…",
-   "podcast": "How I Built This",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 29748,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Warner's Big Year, Tidal's AI Ban and What 2027 Holds",
