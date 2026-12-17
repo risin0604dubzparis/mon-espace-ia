@@ -1,6 +1,110 @@
 window.ACTUS = {
- "miseAJour": "2026-12-17T17:24:13.746Z",
+ "miseAJour": "2026-12-17T23:20:41.976Z",
  "articles": [
+  {
+   "titre": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "lien": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "date": "2026-12-17T22:16:36.000Z",
+   "resume": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Congress found a guy they’re madder at than Jensen Huang",
+   "lien": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "date": "2026-12-17T21:56:23.000Z",
+   "resume": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Mercor acknowledges customers paused projects after security incident",
+   "lien": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "date": "2026-12-17T20:58:38.000Z",
+   "resume": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "lien": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "date": "2026-12-17T20:52:29.000Z",
+   "resume": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "lien": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "date": "2026-12-17T19:55:41.000Z",
+   "resume": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Small pipes could be a big business—if Autofac can automate it",
+   "lien": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "date": "2026-12-17T19:30:32.000Z",
+   "resume": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty…",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "date": "2026-12-17T18:53:08.000Z",
+   "resume": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Mistral takes aim at China’s open AI dominance with two new models",
+   "lien": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "date": "2026-12-17T18:29:37.000Z",
+   "resume": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "You can use Claude to dictate text in other apps and websites now",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "date": "2026-12-17T18:12:25.000Z",
+   "resume": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Lovable now lets you vibe-code native iOS and Android apps",
+   "lien": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "date": "2026-12-17T18:09:35.000Z",
+   "resume": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Meta’s Muse wants to be the voice of your app",
+   "lien": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "date": "2026-12-17T18:00:31.000Z",
+   "resume": "The same model powering Muse's voice interactions is now available to developers.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Claude will now let you trigger tasks and write emails by voice",
+   "lien": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "date": "2026-12-17T18:00:08.000Z",
+   "resume": "Claude can also now live translate a conversation with another person",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "lien": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "date": "2026-12-17T17:42:57.000Z",
+   "resume": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Au-delà de l'engouement pour les humanoïdes : cinq façons dont l'IA physique transformera les ateliers en 2027",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560465-au-dela-de-l-engouement-pour-les-humanoides-cinq-facons-dont-l-ia-physique-transformera-les-ateliers-en-2027/",
@@ -16,6 +120,22 @@ window.ACTUS = {
    "resume": "59 consultations publiques sur l'IA au BOAMP en 2026, contre 23 en 2023. Mais la commande publique achète d'abord du conseil et de la formation.",
    "source": "Journal du Net",
    "zone": "France"
+  },
+  {
+   "titre": "Global post-election report",
+   "lien": "https://openai.com/index/global-post-election-report",
+   "date": "2026-12-17T17:00:00.000Z",
+   "resume": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "Introducing EmbeddingGemma for Biomedicine",
+   "lien": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "date": "2026-12-17T17:00:00.000Z",
+   "resume": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "source": "Google (IA & Gemini)",
+   "zone": "International"
   },
   {
    "titre": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
@@ -98,14 +218,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "lien": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "date": "2026-12-17T14:30:22.000Z",
-   "resume": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
    "date": "2026-12-17T14:29:58.000Z",
@@ -154,10 +266,26 @@ window.ACTUS = {
    "zone": "France"
   },
   {
+   "titre": "Ils venaient pour un emploi de plombier, ils se retrouvent dans l'armée: comment un réseau russe a utilisé l'IA Claude pour tromper et enrôler des travailleurs précaires de pays d'Afrique",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ils-venaient-pour-un-emploi-de-plombier-ils-se-retrouvent-dans-l-armee-comment-un-reseau-russe-a-utilise-l-ia-claude-pour-tromper-et-enroler-des-travailleurs-precaires-de-pays-d-afrique_AV-202612170497.html",
+   "date": "2026-12-17T13:02:45.000Z",
+   "resume": "Une prime de 15.000 dollars et un salaire de 2.500, c'est ce que proposait un réseau de recrutement boosté à l'IA pour s'engager dans l'armée russe, à des postes de \"non-combattants\". Anthropic révèle comment ce réseau…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "\"A quelques jours de Noël, une vigilance accrue s'impose\": JouéClub alerte sur des arnaques aux faux jouets, des publicités générées par IA cherchent à tromper les parents",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/a-quelques-jours-de-noel-une-vigilance-accrue-s-impose-joue-club-alerte-sur-des-arnaques-aux-faux-jouets-des-publicites-generees-par-ia-cherchent-a-tromper-les-parents_AD-202612170491.html",
+   "date": "2026-12-17T12:51:06.000Z",
+   "resume": "Face à la recrudescence d'arnaques générées par IA, JouéClub alerte sur des publicités mettant en scène des produits fictifs, à quelques jours de Noël.",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
    "titre": "Introducing Claude Conjectures",
    "lien": "https://www.anthropic.com/conjectures",
    "date": "2026-12-17T12:00:00.000Z",
-   "resume": "",
+   "resume": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising…",
    "source": "Anthropic",
    "zone": "International"
   },
@@ -266,30 +394,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "How Higgsfield built a fast-growing business around AI video",
-   "lien": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "date": "2026-12-17T04:53:24.000Z",
-   "resume": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "lien": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "date": "2026-12-17T01:09:22.000Z",
-   "resume": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "lien": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "date": "2026-12-17T00:21:58.000Z",
-   "resume": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their…",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "PerfectTed is making AI everyone’s advantage",
    "lien": "https://openai.com/business/customer-stories/perfectted",
    "date": "2026-12-17T00:00:00.000Z",
@@ -298,51 +402,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Google launches Titanium, its first dedicated frontier cyber model",
-   "lien": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "date": "2026-12-16T22:01:11.000Z",
-   "resume": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "State AGs say they don’t need new laws to rein in frontier AI",
-   "lien": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "date": "2026-12-16T20:48:54.000Z",
-   "resume": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "The unfolding Jensen Huang scandal: a timeline",
-   "lien": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "date": "2026-12-16T20:40:00.000Z",
-   "resume": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Muse arrives on Meta AI glasses in the US",
-   "lien": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "date": "2026-12-16T20:38:07.000Z",
-   "resume": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "lien": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "date": "2026-12-16T20:03:38.000Z",
    "resume": "",
    "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-   "lien": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "date": "2026-12-16T19:13:34.000Z",
-   "resume": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -370,28 +434,12 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "lien": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "date": "2026-12-16T18:00:00.000Z",
-   "resume": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
    "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
    "date": "2026-12-16T17:12:00.000Z",
    "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une…",
    "source": "ActuIA",
    "zone": "France"
-  },
-  {
-   "titre": "Introducing EmbeddingGemma for Biomedicine",
-   "lien": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "date": "2026-12-16T17:00:00.000Z",
-   "resume": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-   "source": "Google (IA & Gemini)",
-   "zone": "International"
   },
   {
    "titre": "OpenAI thinks AI agents need to get simpler",
@@ -490,27 +538,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-   "date": "2026-12-16T13:00:00.000Z",
-   "resume": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Advancing the Model Hardware Standard with Arm",
    "lien": "https://www.anthropic.com/news/model-hardware-standard-arm",
    "date": "2026-12-16T12:00:00.000Z",
    "resume": "",
    "source": "Anthropic",
-   "zone": "International"
-  },
-  {
-   "titre": "AI shopping is glitchy, messy, and maybe great for business",
-   "lien": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "date": "2026-12-16T12:00:00.000Z",
-   "resume": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the…",
-   "source": "The Verge",
    "zone": "International"
   },
   {
@@ -570,14 +602,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Gemini’s computer use is now free on Mac",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "date": "2026-12-15T21:45:14.000Z",
-   "resume": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie",
    "lien": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
    "date": "2026-12-15T18:52:24.000Z",
@@ -602,18 +626,18 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "The judgement bubble",
-   "lien": "https://openai.com/index/the-judgement-bubble",
-   "date": "2026-12-15T18:00:00.000Z",
-   "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Dynamic Weird Machine Programming",
    "lien": "https://openai.com/index/dynamic-weird-machine-programming",
    "date": "2026-12-15T18:00:00.000Z",
    "resume": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "The judgement bubble",
+   "lien": "https://openai.com/index/the-judgement-bubble",
+   "date": "2026-12-15T18:00:00.000Z",
+   "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -858,14 +882,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "\"Nous ne savons pas ce qui se passe à l'intérieur\": Dario Amodei, patron d'Anthropic, réitère ses avertissements sur les dangers de l'intelligence artificielle",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-ne-savons-pas-ce-qui-se-passe-a-l-interieur-dario-amodei-patron-d-anthropic-reitere-ses-avertissements-sur-les-dangers-de-l-intelligence-artificielle_AD-202612140413.html",
-   "date": "2026-12-14T10:49:43.000Z",
-   "resume": "Interrogé par la chaîne de télévision américaine CBS, Dario Amodei, dirigeant de l'entreprise Anthropic, qui développe l'IA Claude, a réaffirmé ses positions sur l'incompréhension et les dangers liés à cette technologie.",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
    "lien": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
    "date": "2026-12-14T09:25:15.000Z",
@@ -890,27 +906,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "lien": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "date": "2026-12-14T00:00:00.000Z",
-   "resume": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
    "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
    "date": "2026-12-13T11:02:19.000Z",
    "resume": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Dans…",
    "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "Ils peuvent conserver des informations pendant 500 ans et sont faciles à consulter: face aux cybermenaces, les microfilms font leur retour, portés par un acteur historique, Kodak",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ils-peuvent-conserver-des-informations-pendant-500-ans-et-sont-faciles-a-consulter-face-aux-cybermenaces-les-microfilms-font-leur-retour-portes-par-un-acteur-historique-kodak_AV-202612110704.html",
-   "date": "2026-12-11T17:32:35.000Z",
-   "resume": "Arrêtée en 2023, la production de microfilms a finalement repris chez Kodak. Sa durée de conservation longue durée et son caractère analogique font de ce support une solution sûre pour stocker des données sensibles en…",
-   "source": "BFM Tech",
    "zone": "France"
   },
   {

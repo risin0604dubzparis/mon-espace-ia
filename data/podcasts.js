@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-17T17:24:13.746Z",
+ "miseAJour": "2026-12-17T23:20:41.976Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131637927/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439735660-44100-2-74ea514555bab.mp3",
+   "date": "2026-12-17T20:08:59.000Z",
+   "duree": "28 min",
+   "resume": "Anthropic’s latest data shows productivity surging in industries most exposed to AI while unemployment remains low. NLW explores the silent hiring freeze, longer job searches and the growing pressure to work alongside AI agents. In the headlines: OpenAI…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "Italian Brain Rot : L'IA est-elle en train de lobotomiser internet ?",
    "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/italian-brain-rot-l-ia-est-elle-en-train-de-lobotomiser-internet",
@@ -563,19 +576,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "An AI Pause Is Becoming a Real Possibility",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131197672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439130571-44100-2-93e796f7e52048.mp3",
-   "date": "2026-12-11T22:03:58.000Z",
-   "duree": "23 min",
-   "resume": "The debate over an AI pause is moving into the specifics of how one might actually work. NLW explores proposals from Anthropic and OpenAI, the shifting attitudes of Silicon Valley accelerationists and why conventional wisdom about China’s willingness to slow…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "L’AFTER : La French Tech humiliée, l’Europe à la traîne, la Chine domine la robotique !",
