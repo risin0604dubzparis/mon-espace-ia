@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2026-12-16T23:21:25.646Z",
+ "miseAJour": "2026-12-17T05:31:53.870Z",
  "articles": [
+  {
+   "titre": "How Higgsfield built a fast-growing business around AI video",
+   "lien": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "date": "2026-12-17T04:53:24.000Z",
+   "resume": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "lien": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "date": "2026-12-17T01:09:22.000Z",
+   "resume": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "lien": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "date": "2026-12-17T00:21:58.000Z",
+   "resume": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their…",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Google launches Titanium, its first dedicated frontier cyber model",
    "lien": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
@@ -13,7 +37,7 @@ window.ACTUS = {
    "titre": "State AGs say they don’t need new laws to rein in frontier AI",
    "lien": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
    "date": "2026-12-16T20:48:54.000Z",
-   "resume": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "resume": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -226,14 +250,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "lien": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "date": "2026-12-16T14:00:00.000Z",
-   "resume": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
    "date": "2026-12-16T13:34:04.000Z",
@@ -272,14 +288,6 @@ window.ACTUS = {
    "resume": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the…",
    "source": "The Verge",
    "zone": "International"
-  },
-  {
-   "titre": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-renforcer-ses-infrastructures-de-calcul-en-france",
-   "date": "2026-12-16T11:30:32.000Z",
-   "resume": "Mistral AI obtient un financement bancaire de 229 M€ pour développer ses capacités de calcul aux Ulis, en Essonne. L’État apporte une garantie de 114,5 M€ via Bpifrance Assurance Export.",
-   "source": "Le Monde Informatique",
-   "zone": "France"
   },
   {
    "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
@@ -338,14 +346,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "lien": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-   "date": "2026-12-16T03:42:00.000Z",
-   "resume": "The Muse app will be available only on iOS in India at launch.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "How Deutsche Telekom turns conversation into connection",
    "lien": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "date": "2026-12-16T00:00:00.000Z",
@@ -359,14 +359,6 @@ window.ACTUS = {
    "date": "2026-12-16T00:00:00.000Z",
    "resume": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
    "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "lien": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "date": "2026-12-15T23:48:41.000Z",
-   "resume": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -678,6 +670,14 @@ window.ACTUS = {
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/c12-progresse-vers-un-ordinateur-quantique-a-nanotubes-de-carbone",
    "date": "2026-12-15T07:45:00.000Z",
    "resume": "La start-up française C12 annonce trois avancées dans le développement de ses processeurs quantiques. Ses travaux portent sur la réduction du bruit, l'amélioration de la cohérence des qubits et leur interconnexion. Des…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
+   "date": "2026-12-15T07:30:00.000Z",
+   "resume": "OpenAI lance Skydive, une fonctionnalité de ChatGPT capable de piloter les applications d'un ordinateur à partir de commandes vocales ou écrites. Grâce à l'analyse continue de l'écran, l'éditeur annonce une exécution…",
    "source": "Le Monde Informatique",
    "zone": "France"
   },
