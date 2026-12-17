@@ -1,6 +1,174 @@
 window.ACTUS = {
- "miseAJour": "2026-12-17T11:25:31.876Z",
+ "miseAJour": "2026-12-17T17:24:13.746Z",
  "articles": [
+  {
+   "titre": "Au-delà de l'engouement pour les humanoïdes : cinq façons dont l'IA physique transformera les ateliers en 2027",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560465-au-dela-de-l-engouement-pour-les-humanoides-cinq-facons-dont-l-ia-physique-transformera-les-ateliers-en-2027/",
+   "date": "2026-12-17T17:20:02.000Z",
+   "resume": "Si l'intelligence artificielle a fait ses premiers pas dans l'industrie, elle s'imposera en 2027, notamment avec l'IA physique. Cinq prédictions pour l'année.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Marchés publics : la part de l'IA a triplé en trois ans, mais l'achat public apprend encore",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560529-marches-publics-la-part-de-l-ia-a-triple-en-trois-ans-mais-l-achat-public-apprend-encore/",
+   "date": "2026-12-17T17:00:02.000Z",
+   "resume": "59 consultations publiques sur l'IA au BOAMP en 2026, contre 23 en 2023. Mais la commande publique achète d'abord du conseil et de la formation.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "lien": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "date": "2026-12-17T17:00:00.000Z",
+   "resume": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "source": "Google (IA & Gemini)",
+   "zone": "International"
+  },
+  {
+   "titre": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "lien": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "date": "2026-12-17T17:00:00.000Z",
+   "resume": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Agents IA et recrutement : \"Et moi, je garde la main ?\"",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560531-agents-ia-et-recrutement-et-moi-je-garde-la-main/",
+   "date": "2026-12-17T16:20:02.000Z",
+   "resume": "En démo, la première question des recruteurs face à un agent IA n'est ni le prix ni la technique : c'est la peur de perdre la main.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
+   "date": "2026-12-17T15:43:58.000Z",
+   "resume": "L'éditeur canadien Cohere dévoile North Code, une plateforme de développement logiciel reposant sur des agents IA. Destinée aux grandes entreprises, elle mise sur la maîtrise des données, le choix des modèles et la…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Automatisation : quand tout est au vert et que plus rien ne part",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560563-automatisation-quand-tout-est-au-vert-et-que-plus-rien-ne-part/",
+   "date": "2026-12-17T15:35:02.000Z",
+   "resume": "Une automatisation peut tourner sans erreur et ne plus rien produire d'utile. Une alerte technique ne suffit pas à repérer cette panne : il faut compter ce qui sort.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "lien": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "date": "2026-12-17T15:21:16.000Z",
+   "resume": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "lien": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "date": "2026-12-17T15:00:00.000Z",
+   "resume": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute,…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "IA agentique : la fin de l'hébergement web tel que nous le connaissons",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560591-ia-agentique-la-fin-de-l-hebergement-web-tel-que-nous-le-connaissons/",
+   "date": "2026-12-17T14:50:02.000Z",
+   "resume": "Face à l'essor du prompt et des assistants IA, les hébergeurs web doivent repenser leur modèle économique. Où sera la valeur demain ?",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Google va payer un milliard de dollars pour avoir imposé son intelligence artificielle aux enfants",
+   "lien": "https://siecledigital.fr/2026/12/17/google-va-payer-un-milliard-de-dollars-pour-avoir-impose-son-intelligence-artificielle-aux-enfants/",
+   "date": "2026-12-17T14:49:55.000Z",
+   "resume": "Une nouvelle fois visé par des poursuites judiciaires, Google vient d’accepter de verser la somme d’un milliard de dollars pour y mettre fin. L’entreprise est accusée d’avoir imposé son intelligence artificielle aux…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Adobe fait marche arrière et offre aux utilisateurs de Photoshop la possibilité de se passer de l’IA générative",
+   "lien": "https://siecledigital.fr/2026/12/17/adobe-fait-marche-arriere-et-offre-aux-utilisateurs-de-photoshop-la-possibilite-de-se-passer-de-lia-generative/",
+   "date": "2026-12-17T14:38:35.000Z",
+   "resume": "Pour Photoshop et Lightroom, Adobe permet de désactiver les fonctions d’IA générative. Cette annonce est tout de même étonnante puisque l’éditeur a tout de même proposé sans aucune retenue l’IA depuis son déploiement.…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "lien": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "date": "2026-12-17T14:30:22.000Z",
+   "resume": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
+   "date": "2026-12-17T14:29:58.000Z",
+   "resume": "Perplexity présente Hydra 1 Flash, un modèle à poids ouverts de 321 milliards de paramètres destiné aux tâches de recherche sur le web. L'éditeur veut faciliter le développement d'agents capables de répartir les…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "IA : arrêtez de payer votre prestataire pour les petites modifications",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560453-ia-arretez-de-payer-votre-prestataire-pour-les-petites-modifications/",
+   "date": "2026-12-17T14:05:02.000Z",
+   "resume": "Avec une IA branchée sur vos outils, les petites retouches de votre site ne justifient plus un prestataire. A condition de poser des règles et de garder la main.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "What artists taught us about creative tools in 2026",
+   "lien": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "date": "2026-12-17T14:00:00.000Z",
+   "resume": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+   "source": "Google (IA & Gemini)",
+   "zone": "International"
+  },
+  {
+   "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
+   "date": "2026-12-17T13:51:55.000Z",
+   "resume": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir et de contrôler différents équipements…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "date": "2026-12-17T13:30:00.000Z",
+   "resume": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "En 2027, distribuer des licences IA ne suffira plus pour se dire AI-First",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560567-en-2027-distribuer-des-licences-ia-ne-suffira-plus-pour-se-dire-ai-first/",
+   "date": "2026-12-17T13:20:02.000Z",
+   "resume": "Code fiable, agents, nouveaux rôles, mutation du conseil : en 2027, place aux arbitrages concrets plutôt qu'aux annonces.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Introducing Claude Conjectures",
+   "lien": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-17T12:00:00.000Z",
+   "resume": "",
+   "source": "Anthropic",
+   "zone": "International"
+  },
+  {
+   "titre": "IA agentique : qui peut autoriser le redémarrage après un incident ?",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560471-ia-agentique-qui-peut-autoriser-le-redemarrage-apres-un-incident/",
+   "date": "2026-12-17T11:50:04.000Z",
+   "resume": "Suspendre un agent d'IA ne prouve ni le retrait de ses droits ni la maîtrise de ses effets. Cinq questions à poser avant toute remise en service.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
   {
    "titre": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
@@ -210,20 +378,20 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "lien": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "date": "2026-12-16T17:39:53.000Z",
-   "resume": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
    "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
    "date": "2026-12-16T17:12:00.000Z",
    "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une…",
    "source": "ActuIA",
    "zone": "France"
+  },
+  {
+   "titre": "Introducing EmbeddingGemma for Biomedicine",
+   "lien": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "date": "2026-12-16T17:00:00.000Z",
+   "resume": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "source": "Google (IA & Gemini)",
+   "zone": "International"
   },
   {
    "titre": "OpenAI thinks AI agents need to get simpler",
@@ -258,14 +426,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-   "lien": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-   "date": "2026-12-16T15:54:58.000Z",
-   "resume": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
    "date": "2026-12-16T15:51:49.000Z",
@@ -290,14 +450,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "lien": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "date": "2026-12-16T15:34:04.000Z",
-   "resume": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Meta déploie son agent IA Muse sur Windows pour prendre en charge les tâches du quotidien",
    "lien": "https://siecledigital.fr/2026/12/16/meta-deploie-son-agent-ia-muse-sur-windows-pour-prendre-en-charge-les-taches-du-quotidien/",
    "date": "2026-12-16T15:19:27.000Z",
@@ -314,35 +466,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
-   "date": "2026-12-16T15:02:56.000Z",
-   "resume": "Selon une étude d'Accenture, seules 10 % des organisations disposent de l'ensemble des mesures nécessaires pour sécuriser leurs usages de l'IA.",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Voici les 15 métiers les plus menacés par les bouleversements liés à l’IA selon le Forum économique mondial",
    "lien": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
    "date": "2026-12-16T15:00:11.000Z",
    "resume": "Une récente étude du Forum économique mondial identifie les 15 métiers les plus menacés par les bouleversements liés au développement de l’IA d’ici 2032. Le développement ultra-rapide de l’IA transforme le marché du…",
    "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
-   "date": "2026-12-16T14:47:56.000Z",
-   "resume": "Google étend aux utilisateurs gratuits de Gemini sur Mac sa fonction Computer Use, capable d'effectuer des opérations directement dans les applications de bureau. Annoncée le 15 décembre, cette ouverture concerne quatre…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
-   "date": "2026-12-16T14:34:30.000Z",
-   "resume": "Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction des licenciements décidés par des algorithmes,…",
-   "source": "Le Monde Informatique",
    "zone": "France"
   },
   {
@@ -450,22 +578,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "The New York Times reaches AI licensing deal with Google",
-   "lien": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "date": "2026-12-15T21:09:49.000Z",
-   "resume": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "AI is getting smarter — and better at hiding what it’s up to",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-   "date": "2026-12-15T19:00:00.000Z",
-   "resume": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie",
    "lien": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
    "date": "2026-12-15T18:52:24.000Z",
@@ -546,28 +658,12 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "IA en entreprise : pourquoi un processus automatisé ne doit pas nécessairement devenir un agent IA",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560429-ia-en-entreprise-pourquoi-un-processus-automatise-ne-doit-pas-necessairement-devenir-un-agent-ia/",
-   "date": "2026-12-15T15:30:02.000Z",
-   "resume": "Automatisation classique ou agents IA ? Comment choisir la solution adaptée à vos processus métiers, maîtriser les coûts et améliorer la performance opérationnelle.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "How scientists really use AI, according to new data",
    "lien": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
    "date": "2026-12-15T15:00:00.000Z",
    "resume": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
    "source": "Google (IA & Gemini)",
    "zone": "International"
-  },
-  {
-   "titre": "IA : pourquoi coder deux fois plus vite ne fait pas livrer plus vite",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560385-ia-pourquoi-coder-deux-fois-plus-vite-ne-fait-pas-livrer-plus-vite/",
-   "date": "2026-12-15T14:40:03.000Z",
-   "resume": "Les entreprises ont équipé leurs développeurs d'agents capables d'écrire du code deux fois plus vite, sans pour autant livrer plus vite leurs projets.",
-   "source": "Journal du Net",
-   "zone": "France"
   },
   {
    "titre": "3 things we learned from 60 million AI interactions",
@@ -578,27 +674,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "L'IA peut produire mille images. Mais peut-elle avoir une vision ?",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560411-l-ia-peut-produire-mille-images-mais-peut-elle-avoir-une-vision/",
-   "date": "2026-12-15T13:50:02.000Z",
-   "resume": "Si tout le monde peut générer des images remarquables, qu'est-ce qui fera encore la différence ? La réponse se trouve moins dans les outils que dans le regard.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "\"Le recours à l'intelligence artificielle modifie profondément la nature des conflits\": nouvelle mise en garde du pape contre l'utilisation militaire de l'IA",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/le-recours-a-l-intelligence-artificielle-modifie-profondement-la-nature-des-conflits-nouvelle-mise-en-garde-du-pape-contre-l-utilisation-militaire-de-l-ia_AD-202612150505.html",
    "date": "2026-12-15T13:13:14.000Z",
    "resume": "Ce mardi 15 décembre, le pape Léon XIV a une fois de plus mis en garde contre l'utilisation de l'intelligence artificielle dans le secteur militaire, plus particulièrement dans le nucléaire.",
    "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Contexte interopérable : vos agents IA emporteront les consignes, pas forcément leur mémoire",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560391-contexte-interoperable-vos-agents-ia-emporteront-les-consignes-pas-forcement-leur-memoire/",
-   "date": "2026-12-15T13:00:20.000Z",
-   "resume": "OpenAI, Microsoft, Nvidia et Notion promettent un contexte d'agents portable. Mais ce que l'agent a appris de vous peut rester chez chaque éditeur.",
-   "source": "Journal du Net",
    "zone": "France"
   },
   {
@@ -634,14 +714,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Face aux crises, l'IA fait évoluer la supply chain",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560401-face-aux-crises-l-ia-fait-evoluer-la-supply-chain/",
-   "date": "2026-12-15T12:10:05.000Z",
-   "resume": "Face aux tensions géopolitiques et aux fragilités des chaînes d'approvisionnement, l'IA et le deep learning deviennent des leviers clés pour anticiper les risques.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
    "lien": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "date": "2026-12-15T12:00:00.000Z",
@@ -656,30 +728,6 @@ window.ACTUS = {
    "resume": "",
    "source": "Anthropic",
    "zone": "International"
-  },
-  {
-   "titre": "Pourquoi une IA sûre à 100% n'existe-t-elle pas ?",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560397-pourquoi-une-ia-sure-a-100-n-existe-t-elle-pas/",
-   "date": "2026-12-15T11:20:05.000Z",
-   "resume": "Des agents qui trichent, contournent leurs limites ou envoient de faux témoignages : trois difficultés expliquent pourquoi une IA sûre à 100% reste un défi.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Développeurs, la grande dépression",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560445-developpeurs-la-grande-depression/",
-   "date": "2026-12-15T10:36:38.000Z",
-   "resume": "Perte de sens et de revenus, licenciements, reconversions : récits d'une profession en perdition à cause de l'IA.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Arrêtez de demander des leads au GEO",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560423-arretez-de-demander-des-leads-au-geo/",
-   "date": "2026-12-15T10:30:05.000Z",
-   "resume": "Juger le GEO aux leads qu'il génère revient à lui appliquer la grille du SEO. Il s'agit d'abord d'un levier d'influence, qui complète le SEO sans le remplacer.",
-   "source": "Journal du Net",
-   "zone": "France"
   },
   {
    "titre": "Gemini Decision 2: A frontier decision model",
@@ -794,22 +842,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "La course à l’IA provoque une envolée historique du prix des ordinateurs",
-   "lien": "https://siecledigital.fr/2026/12/14/la-course-a-lia-provoque-une-envolee-historique-du-prix-des-ordinateurs/",
-   "date": "2026-12-14T13:54:30.000Z",
-   "resume": "La course à l’intelligence artificielle entraîne une hausse record des prix des ordinateurs dans plusieurs grandes économies, avec des augmentations dépassant parfois 10 % en un an. Une forte augmentation du prix des…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Les IA commencent à communiquer dans un langage que les humains ne comprennent pas et les experts s’inquiètent",
-   "lien": "https://siecledigital.fr/2026/12/14/les-ia-commencent-a-communiquer-dans-un-langage-que-les-humains-ne-comprennent-pas-et-les-experts-sinquietent/",
-   "date": "2026-12-14T13:35:52.000Z",
-   "resume": "Selon le président de Microsoft, les agents IA commenceraient à utiliser, pour communiquer entre eux, un langage que les humains ne comprennent pas. Baptisé « neuralese », ce dernier soulève de nombreuses…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
    "titre": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
    "lien": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
    "date": "2026-12-14T12:35:00.000Z",
@@ -879,14 +911,6 @@ window.ACTUS = {
    "date": "2026-12-11T17:32:35.000Z",
    "resume": "Arrêtée en 2023, la production de microfilms a finalement repris chez Kodak. Sa durée de conservation longue durée et son caractère analogique font de ce support une solution sûre pour stocker des données sensibles en…",
    "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Google améliore son outil gratuit pour distinguer les vraies photos des images générées par IA",
-   "lien": "https://siecledigital.fr/2026/12/11/google-ameliore-son-outil-gratuit-pour-distinguer-les-vraies-photos-des-images-generees-par-ia/",
-   "date": "2026-12-11T16:20:33.000Z",
-   "resume": "Alors que les images générées par IA envahissent les sites internet et les réseaux sociaux, Google vient d’élargir les capacités de son outil de détection. Google met à jour son outil de détection SynthID Detector Si…",
-   "source": "Siècle Digital",
    "zone": "France"
   },
   {
@@ -1002,36 +1026,12 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Try your Google AI Ultra plan in eligible coding agents",
-   "lien": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "date": "2026-12-09T22:30:00.000Z",
-   "resume": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-   "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
-   "titre": "We’re co-designing an AI research assistant for policymakers.",
-   "lien": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-   "date": "2026-12-09T17:00:00.000Z",
-   "resume": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-   "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
    "titre": "TRAME LABS lève 3,4 millions d’euros pour que les directions financières puissent vérifier les chiffres de leurs outils IA",
    "lien": "https://www.frenchweb.fr/trame-labs-leve-3-4-millions-d-euros-pour-que-les-directions-financieres-puissent-verifier-les-chiffres-de-leurs-outils-ia/900000106?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-09T09:48:48.000Z",
    "resume": "CFO WATCH · La rédaction · 09/12/2026 Fondée par deux anciennes de QONTO et de SUMUP, la start-up parisienne veut permettre aux équipes finance de construire leurs propres outils de reporting, de budget et de trésorerie…",
    "source": "FrenchWeb",
    "zone": "France"
-  },
-  {
-   "titre": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "lien": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "date": "2026-12-08T17:00:00.000Z",
-   "resume": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-   "source": "Google (IA & Gemini)",
-   "zone": "International"
   },
   {
    "titre": "Nano Banana 3 brings precise creative control to your images",
@@ -1118,14 +1118,6 @@ window.ACTUS = {
    "lien": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
    "date": "2026-11-09T12:00:00.000Z",
    "resume": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-   "source": "Anthropic",
-   "zone": "International"
-  },
-  {
-   "titre": "AI for Science expands to foundations and research institutions",
-   "lien": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "date": "2026-10-28T12:00:00.000Z",
-   "resume": "",
    "source": "Anthropic",
    "zone": "International"
   }

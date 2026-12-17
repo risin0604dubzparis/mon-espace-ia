@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-17T11:25:31.876Z",
+ "miseAJour": "2026-12-17T17:24:13.746Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -175,6 +175,32 @@ window.PODCASTS = {
  ],
  "episodes": [
   {
+   "titre": "Italian Brain Rot : L'IA est-elle en train de lobotomiser internet ?",
+   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/italian-brain-rot-l-ia-est-elle-en-train-de-lobotomiser-internet",
+   "audio": "https://audio.ausha.co/x5Ngdi2721LE.mp3?t=1797507154",
+   "date": "2026-12-17T17:00:00.000Z",
+   "duree": "37 min",
+   "resume": "Créés en quelques minutes grâce à l’IA, les Italian Brainrot sont devenus un phénomène mondial auprès de la génération Alpha. Derrière ces personnages absurdes se cache une révolution créative qui bouscule l’industrie du divertissement. Dans cet épisode, on…",
+   "podcast": "Silicon Carne",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 505,
+   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
+  },
+  {
+   "titre": "« Toute sa vie, elle l’a consacrée à la paix » : Navi Pillay, figure d’un droit international remis en question",
+   "lien": "https://shows.acast.com/la-story/episodes/toute-sa-vie-elle-la-consacree-a-la-paix-navi-pillay-figure",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b23f72c101177f3ebb4a9cc/media.mp3",
+   "date": "2026-12-17T15:50:00.000Z",
+   "duree": "30 min",
+   "resume": "PERSONNALITES DE L’ANNEE (3/4) – Elle est la lauréate du prix Nobel de la paix 2026. Dans « La Story », le podcast d’actualité des « Echos », Margaux Boulte et ses invités racontent le parcours et les combats de cette avocate sud-africaine, tout en revenant…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
+  {
    "titre": "How smart leaders use social media, with Sprout Social CEO Ryan Barretto",
    "lien": "",
    "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/55b2c5ab-7d67-4de8-bae2-ab4c7c20464e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
@@ -199,6 +225,19 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 29748,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9221996338.mp3",
+   "date": "2026-12-17T05:00:00.000Z",
+   "duree": "1 h 11",
+   "resume": "My guest today is Meredith Whittaker, the president of the Signal Foundation, the nonprofit organization that oversees the encrypted messaging app. Meredith is also the cofounder and chief advisor of the AI Now Institute. Until recently, her extensive work in…",
+   "podcast": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "The Two Great Fears Driving the AI Debate",
@@ -552,19 +591,6 @@ window.PODCASTS = {
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
-   "titre": "Machines derniers cris et spécialistes à la pointe de la science : immersion dans un hôpital vétérinaire",
-   "lien": "https://shows.acast.com/la-story/episodes/machines-derniers-cris-et-specialistes-a-la-pointe-de-la-sci",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1c1db716994c09b673731a/media.mp3",
-   "date": "2026-12-11T15:58:47.000Z",
-   "duree": "30 min",
-   "resume": "Jeudi 10 décembre était célébré la journée internationale des droits des animaux. Ces derniers prennent une place de plus en plus importante dans les familles, d’où le développement d’une médecine spécialisée. Pour « La Story », le podcast d’actualité des «…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "Microsoft’s AI Warning, Trump’s Ukraine Threat, and Guest Zohran Mamdani",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5615500043.mp3",
@@ -667,19 +693,6 @@ window.PODCASTS = {
    "categorie": "Tech & société",
    "avis": 933,
    "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
-  },
-  {
-   "titre": "Maths vs IA : La fin d'une ère pour les chercheurs ?",
-   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/maths-vs-ia-la-fin-d-une-ere-pour-les-chercheurs",
-   "audio": "https://audio.ausha.co/K90a3cdQVNKP.mp3?t=1796677555",
-   "date": "2026-12-08T17:00:00.000Z",
-   "duree": "40 min",
-   "resume": "Depuis 1859, l’hypothèse de Riemann résiste aux plus grands mathématiciens. Un chercheur d’Anthropic affirme l’avoir démontrée grâce à Claude. La fin des mathématiques ? Bien au contraire ! L’enjeu sera désormais moins de résoudre des problèmes que de poser…",
-   "podcast": "Silicon Carne",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 505,
-   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
    "titre": "RDV Tech, le Netflix de la tech – RDV Tech",
@@ -810,19 +823,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 297,
    "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
-   "titre": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2540408302.mp3",
-   "date": "2026-12-05T10:00:00.000Z",
-   "duree": "58 min",
-   "resume": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron, the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real…",
-   "podcast": "Decoder",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 3175,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Is OpenAI Stuck?, Jensen's Washington Disaster, AI Cybersecurity Madness",
