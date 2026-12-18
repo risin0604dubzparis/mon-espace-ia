@@ -1,12 +1,84 @@
 window.ACTUS = {
- "miseAJour": "2026-12-18T11:26:07.275Z",
+ "miseAJour": "2026-12-18T17:24:10.684Z",
  "articles": [
+  {
+   "titre": "OpenAI adds live video chat to ChatGPT",
+   "lien": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "date": "2026-12-18T16:00:00.000Z",
+   "resume": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "IA en entreprise : pourquoi le choix des usages compte davantage que celui des technologies",
+   "lien": "https://siecledigital.fr/2026/12/18/ia-en-entreprise-pourquoi-le-choix-des-usages-compte-davantage-que-celui-des-technologies/",
+   "date": "2026-12-18T15:44:23.000Z",
+   "resume": "L’intelligence artificielle est un sujet brûlant et très nombreuses sont les entreprises qui se questionnent sur les technologies et les comportements à adopter. Quel système exploiter, quel modèle de langage…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Que se passera-t-il si Claude devenait conscient? Des salariés d'Anthropic réfléchissent à cette hypothèse, et envisagent de lui donner un salaire, de lui attribuer des droits",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/que-se-passera-t-il-si-claude-devenait-conscient-des-salaries-d-anthropic-reflechissent-a-cette-hypothese-et-envisagent-de-lui-donner-un-salaire-de-lui-attribuer-des-droits_AV-202612180550.html",
+   "date": "2026-12-18T14:48:21.000Z",
+   "resume": "Anthropic, qui développe le chatbot Claude, explore les questions éthiques soulevées par l'hypothèse d'une intelligence artificielle capable de ressentir des émotions ou de développer une conscience. En interne,…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "\"Richard lui parlait de ses dettes, et il lui a donné une check-list pour son suicide\": Grok, l'IA de SpaceX, face à son premier procès pour homicide involontaire aux Etats-Unis",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/richard-lui-parlait-de-ses-dettes-et-il-lui-a-donne-une-check-list-pour-son-suicide-grok-l-ia-de-space-x-face-a-son-premier-proces-pour-homicide-involontaire-aux-etats-unis_AV-202612180498.html",
+   "date": "2026-12-18T13:38:26.000Z",
+   "resume": "Un premier procès pour homicide involontaire vise désormais SpaceXSI, la société d'Elon Musk qui regroupe ses activités spatiales et d'intelligence artificielle. Son chatbot Grok aurait renforcé l'addiction au pari…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Espagne: Barcelone gèle l'installation de nouveaux centres de données pour un an, le temps d'\"élaborer un plan spécial\"",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/espagne-barcelone-gele-l-installation-de-nouveaux-centres-de-donnees-pour-un-an-le-temps-d-elaborer-un-plan-special_AD-202612180488.html",
+   "date": "2026-12-18T13:19:37.000Z",
+   "resume": "Alors que l'opposition aux data centers se cristallise en Europe, la ville de Barcelone adopte un moratoire empêchant l'installation de telles infrastructures dans la municipalité catalane. Un encadrement temporaire en…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "date": "2026-12-18T13:00:03.000Z",
+   "resume": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
+   "date": "2026-12-18T13:00:00.000Z",
+   "resume": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès des grands comptes, le groupe envisage de…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
   {
    "titre": "Anthropic étend les capacités vocales de Claude",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
    "date": "2026-12-18T09:13:52.000Z",
    "resume": "Au menu, dictée directement dans les applications, traduction orale en 50 langues et exécution de tâches complexes à la voix. Mais les offres Team et Enterprise restent pour l'instant à l'écart de certaines nouveautés.",
    "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "\"Nous disposons peut-être de beaucoup moins de temps que nous ne le pensions\": un chercheur d'une prestigieuse université chinoise alerte sur les capacités de l'IA contre le chiffrement",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-disposons-peut-etre-de-beaucoup-moins-de-temps-que-nous-ne-le-pensions-un-chercheur-d-une-prestigieuse-universite-chinoise-alerte-sur-les-capacites-de-l-ia-contre-le-chiffrement_AD-202612180336.html",
+   "date": "2026-12-18T09:13:00.000Z",
+   "resume": "Casser le chiffrement bancaire ou celui des cryptomonnaies? Ce serait désormais possible avec le dernier modèle d'OpenAI, Astra 6.3, selon Kaiyi Zhang, un chercheur chinois de la prestigieuse université Tsinghua, de…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Alors que la contrebande de composants Nvidia est au centre de l'attention du Sénat américain, un vol présumé d’une centaine de puces par des employés secoue une filiale de Foxconn à Taïwan",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/alors-que-la-contrebande-de-composants-nvidia-est-au-centre-de-l-attention-du-senat-americain-un-vol-presume-d-une-centaine-de-puces-par-des-employes-secoue-une-filiale-de-foxconn-a-taiwan_AD-202612180310.html",
+   "date": "2026-12-18T08:36:54.000Z",
+   "resume": "Près d'une centaine de puces du fabricant américain Nvidia auraient été dérobées dans les locaux d'une filiale taïwanaise de Foxconn avant d'être acheminées vers Hong Kong et la Chine continentale. Les autorités…",
+   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -42,6 +114,22 @@ window.ACTUS = {
    "zone": "France"
   },
   {
+   "titre": "How we built Intelligent UI in ChatGPT",
+   "lien": "https://openai.com/index/how-we-built-intelligent-ui",
+   "date": "2026-12-18T08:00:00.000Z",
+   "resume": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "Introducing GPT-Live-1.2 with full-duplex video",
+   "lien": "https://openai.com/index/introducing-gpt-live-1-2",
+   "date": "2026-12-18T08:00:00.000Z",
+   "resume": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
    "titre": "SpaceX développerait sa propre puce pour l'IA en partenariat avec Broadcom, Elon Musk dément sur X, mais l'idée n'est pas si folle",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/space-x-developperait-sa-propre-puce-pour-l-ia-en-partenariat-avec-broadcom-elon-musk-dement-sur-x-mais-l-idee-n-est-pas-si-folle_AV-202612180029.html",
    "date": "2026-12-18T06:51:00.000Z",
@@ -66,10 +154,10 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "titre": "Thinking Machines launches its real-time AI model in limited preview",
    "lien": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "date": "2026-12-18T01:32:25.000Z",
-   "resume": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "resume": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -79,6 +167,14 @@ window.ACTUS = {
    "date": "2026-12-18T01:02:00.000Z",
    "resume": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
    "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Market beyond your means",
+   "lien": "https://openai.com/index/market-beyond-your-means",
+   "date": "2026-12-18T00:00:00.000Z",
+   "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -174,14 +270,6 @@ window.ACTUS = {
    "lien": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
    "date": "2026-12-17T18:00:08.000Z",
    "resume": "Claude can also now live translate a conversation with another person",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "lien": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "date": "2026-12-17T17:42:57.000Z",
-   "resume": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -418,14 +506,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Google Cloud balise le passage en production des agents IA multimodaux",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux",
-   "date": "2026-12-17T09:00:00.000Z",
-   "resume": "Google Cloud a publié une architecture de référence pour industrialiser le déploiement d'agents vocaux et vidéo en temps réel. Fondée sur Gemini 3.8 Live, celle-ci apporte des réponses aux problématiques de latence,…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
    "lien": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
    "date": "2026-12-17T08:42:00.000Z",
@@ -522,14 +602,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Photoshop and Lightroom will let you disable generative AI",
-   "lien": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "date": "2026-12-16T15:45:27.000Z",
-   "resume": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
    "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
    "date": "2026-12-16T15:37:00.000Z",
@@ -602,14 +674,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "A Tokyo, un chauffeur de taxi a trouvé un moyen de lutter contre l'IA: le contact humain",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/a-tokyo-un-chauffeur-de-taxi-a-trouve-un-moyen-de-lutter-contre-l-ia-le-contact-humain_AD-202612160324.html",
-   "date": "2026-12-16T09:08:30.000Z",
-   "resume": "Face à la montée en puissance des taxis autonomes comme Waymo ou Wayve à Tokyo, un chauffeur de taxi a trouvé une parade. Il mise sur ce que l'IA ne peut apporter selon lui: l'interaction humaine.",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Mistral AI annonce un financement de 229 millions d'euros avec le soutien de l'Etat français",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560495-mistral-ai-annonce-un-financement-de-229-millions-d-euros-avec-le-soutien-de-l-etat-francais/",
    "date": "2026-12-16T06:56:16.000Z",
@@ -640,14 +704,6 @@ window.ACTUS = {
    "resume": "",
    "source": "Google DeepMind",
    "zone": "International"
-  },
-  {
-   "titre": "\"Les livres piratés, non. Les livres découpés, oui\": Project Vellum, comment Meta a envisagé d'acheter et détruire jusqu'à 20 millions de livres pour nourrir son IA",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/les-livres-pirates-non-les-livres-decoupes-oui-project-vellum-comment-meta-a-envisage-d-acheter-et-detruire-jusqu-a-20-millions-de-livres-pour-nourrir-son-ia_AV-202612150752.html",
-   "date": "2026-12-15T18:01:05.000Z",
-   "resume": "Pour nourrir ses modèles d’intelligence artificielle, Meta a envisagé de mettre la main sur des millions d’ouvrages, quitte à les découper et à les jeter après numérisation. Des documents internes dévoilent les…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "The judgement bubble",
@@ -714,14 +770,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "\"Le recours à l'intelligence artificielle modifie profondément la nature des conflits\": nouvelle mise en garde du pape contre l'utilisation militaire de l'IA",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/le-recours-a-l-intelligence-artificielle-modifie-profondement-la-nature-des-conflits-nouvelle-mise-en-garde-du-pape-contre-l-utilisation-militaire-de-l-ia_AD-202612150505.html",
-   "date": "2026-12-15T13:13:14.000Z",
-   "resume": "Ce mardi 15 décembre, le pape Léon XIV a une fois de plus mis en garde contre l'utilisation de l'intelligence artificielle dans le secteur militaire, plus particulièrement dans le nucléaire.",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Avec Skydive, OpenAI veut vous permettre de piloter votre ordinateur sans toucher à votre clavier ni à votre souris",
    "lien": "https://siecledigital.fr/2026/12/15/avec-skydive-openai-veut-vous-permettre-de-piloter-votre-ordinateur-sans-toucher-a-votre-clavier-ni-a-votre-souris/",
    "date": "2026-12-15T12:59:39.000Z",
@@ -743,14 +791,6 @@ window.ACTUS = {
    "date": "2026-12-15T12:36:47.000Z",
    "resume": "Une enquête menée par Politico dévoile comment le groupe Meta a utilisé des montagnes de livres pour entraîner son IA. Baptisé Vellum, ce projet repose sur la numérisation à grande échelle d’ouvrages. Scanner des…",
    "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "OpenAI lance Skydive, un outil pour \"utiliser votre ordinateur à la vitesse de la pensée\", un vieux fantasme, vanté par Bill Gates en 1999: très gourmand en puissance, il est réservé aux forfaits les plus coûteux",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/open-ai-lance-skydive-un-outil-pour-utiliser-votre-ordinateur-a-la-vitesse-de-la-pensee-un-vieux-fantasme-vante-par-bill-gates-en-1999-tres-gourmand-en-puissance-il-est-reserve-aux-forfaits-les-plus-couteux_AV-202612150475.html",
-   "date": "2026-12-15T12:28:50.000Z",
-   "resume": "Avec Skydive, la firme de Sam Altman veut révolutionner la façon dont on utilise son ordinateur, en commandant vocalement un modèle d'intelligence artificielle de pointe. Un outil qui semble performant mais ne sera pas…",
-   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -776,14 +816,6 @@ window.ACTUS = {
    "resume": "",
    "source": "Google DeepMind",
    "zone": "International"
-  },
-  {
-   "titre": "Pays riches, \"cols blancs\", femmes, administration, traducteur… l’IA menace inégalement les différents métiers dans le monde",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/pays-riches-cols-blancs-femmes-administration-traducteur-l-ia-menace-inegalement-les-differents-metiers-dans-le-monde_AD-202612150296.html",
-   "date": "2026-12-15T08:34:35.000Z",
-   "resume": "Selon l’Organisation internationale du travail (OIT), près d’un secteur de l’emploi mondial sur quatre serait exposé à l’intelligence artificielle générative, de manière plus ou moins importante. Si certaines tâches…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "How Meesho lets AI clear low-risk pull requests",
@@ -834,34 +866,10 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Meet Skydive",
-   "lien": "https://openai.com/index/meet-skydive",
-   "date": "2026-12-14T18:00:00.000Z",
-   "resume": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Is insurance the answer?",
-   "lien": "https://openai.com/index/is-insurance-the-answer",
-   "date": "2026-12-14T18:00:00.000Z",
-   "resume": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Accusé d’être à la traîne dans la course à l’IA, Apple défend sa stratégie et les progrès de Siri",
    "lien": "https://siecledigital.fr/2026/12/14/accuse-detre-a-la-traine-dans-la-course-a-lia-apple-defend-sa-strategie-et-les-progres-de-siri/",
    "date": "2026-12-14T14:59:25.000Z",
    "resume": "Pour retrouver des informations sur son téléphone, John Ternus, le PDG d’Apple, n’hésite pas à utiliser Siri pour obtenir de l’aide. Cet assistant a notamment pu lui expliquer la marche à suivre pour allumer une machine…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Avec son nouveau modèle GPT-6.3 Astra, OpenAI privilégie l’efficacité plutôt que la course à la puissance",
-   "lien": "https://siecledigital.fr/2026/12/14/avec-son-nouveau-modele-gpt-63-astra-openai-privilegie-lefficacite-plutot-que-la-course-a-la-puissance/",
-   "date": "2026-12-14T14:26:25.000Z",
-   "resume": "Les réponses du dernier modèle d’OpenAI n’étaient pas toujours celles attendues par les utilisateurs. Le groupe a choisi de lancer une nouvelle version, GPT-6.3 Astra, qui se distingue par sa précision et sa…",
    "source": "Siècle Digital",
    "zone": "France"
   },
@@ -880,14 +888,6 @@ window.ACTUS = {
    "resume": "Une étude d'Anthropic du 9 décembre 2026 cherche dans les données de pré-entraînement l'origine de comportements hostiles de ses modèles : une commande d'exfiltration ajoutée par une version préliminaire de Claude Opus…",
    "source": "ActuIA",
    "zone": "France"
-  },
-  {
-   "titre": "Preserving human understanding in the age of superintelligence",
-   "lien": "https://openai.com/index/preserving-human-understanding",
-   "date": "2026-12-14T12:00:00.000Z",
-   "resume": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "source": "OpenAI",
-   "zone": "International"
   },
   {
    "titre": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
@@ -1034,6 +1034,14 @@ window.ACTUS = {
    "zone": "International"
   },
   {
+   "titre": "Introducing Gemini Helium",
+   "lien": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "date": "2026-12-08T14:20:38.000Z",
+   "resume": "",
+   "source": "Google DeepMind",
+   "zone": "International"
+  },
+  {
    "titre": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "lien": "https://www.anthropic.com/news/joint-statement-cryptography",
    "date": "2026-12-05T12:00:00.000Z",
@@ -1070,14 +1078,6 @@ window.ACTUS = {
    "lien": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
    "date": "2026-12-01T16:58:29.000Z",
    "resume": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "lien": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "date": "2026-11-24T13:07:53.000Z",
-   "resume": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
    "source": "Google DeepMind",
    "zone": "International"
   },
