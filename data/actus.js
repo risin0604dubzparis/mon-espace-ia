@@ -1,6 +1,70 @@
 window.ACTUS = {
- "miseAJour": "2026-12-18T17:24:10.684Z",
+ "miseAJour": "2026-12-18T23:17:45.110Z",
  "articles": [
+  {
+   "titre": "ChatGPT’s Skydive voice control is now on Windows",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "date": "2026-12-18T23:04:08.000Z",
+   "resume": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "lien": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "date": "2026-12-18T22:37:33.000Z",
+   "resume": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "lien": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "date": "2026-12-18T22:19:44.000Z",
+   "resume": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "lien": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "date": "2026-12-18T20:48:26.000Z",
+   "resume": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
+   "date": "2026-12-18T17:38:02.000Z",
+   "resume": "Avec Gemini Helium, Google enrichit son offre de modèles d’intelligence artificielle destinés à l’automatisation des processus métiers et au développement logiciel. Le fournisseur mise sur une consommation réduite de…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "\"Il n'y a plus de bonne raison d'utiliser les modèles chinois\": avec deux nouveaux modèles d’intelligence artificielle, Mistral veut rebattre les cartes de l’IA",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/il-n-y-a-plus-de-bonne-raison-d-utiliser-les-modeles-chinois-avec-deux-nouveaux-modeles-d-intelligence-artificielle-mistral-veut-rebattre-les-cartes-de-l-ia_AV-202612180687.html",
+   "date": "2026-12-18T17:21:42.000Z",
+   "resume": "La start-up française a dévoilé, jeudi 17 décembre, Mistral 5 Nano et Mistral 5 Flash, deux modèles à poids ouverts développés avec Nvidia. En misant sur des performances comparables à celles de DeepSeek, mais avec des…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Mistral boucle l’année en dégainant deux nouveaux modèles d’IA développés avec Nvidia",
+   "lien": "https://www.maddyness.com/2026/12/18/mistral-boucle-lannee-en-degainant-deux-nouveaux-modeles-dia-developpes-avec-nvidia/",
+   "date": "2026-12-18T17:00:12.000Z",
+   "resume": "L’article Mistral boucle l’année en dégainant deux nouveaux modèles d’IA développés avec Nvidia est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "source": "Maddyness",
+   "zone": "France"
+  },
+  {
+   "titre": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "lien": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "date": "2026-12-18T16:00:00.000Z",
+   "resume": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "source": "Google (IA & Gemini)",
+   "zone": "International"
+  },
   {
    "titre": "OpenAI adds live video chat to ChatGPT",
    "lien": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -56,6 +120,14 @@ window.ACTUS = {
    "resume": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès des grands comptes, le groupe envisage de…",
    "source": "Le Monde Informatique",
    "zone": "France"
+  },
+  {
+   "titre": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "lien": "https://openai.com/index/human-oversight-of-ai-research",
+   "date": "2026-12-18T11:30:00.000Z",
+   "resume": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "source": "OpenAI",
+   "zone": "International"
   },
   {
    "titre": "Anthropic étend les capacités vocales de Claude",
@@ -170,6 +242,14 @@ window.ACTUS = {
    "zone": "International"
   },
   {
+   "titre": "From better models to faster inference with Etched",
+   "lien": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18T00:00:00.000Z",
+   "resume": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
    "titre": "Market beyond your means",
    "lien": "https://openai.com/index/market-beyond-your-means",
    "date": "2026-12-18T00:00:00.000Z",
@@ -181,7 +261,7 @@ window.ACTUS = {
    "titre": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "lien": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
    "date": "2026-12-17T22:16:36.000Z",
-   "resume": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "resume": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -205,7 +285,7 @@ window.ACTUS = {
    "titre": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
    "lien": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
    "date": "2026-12-17T20:52:29.000Z",
-   "resume": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "resume": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -213,15 +293,15 @@ window.ACTUS = {
    "titre": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
    "lien": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
    "date": "2026-12-17T19:55:41.000Z",
-   "resume": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "resume": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
    "source": "TechCrunch",
    "zone": "International"
   },
   {
-   "titre": "Small pipes could be a big business—if Autofac can automate it",
+   "titre": "Small pipes could be a big business — if Autofac can automate it",
    "lien": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
    "date": "2026-12-17T19:30:32.000Z",
-   "resume": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty…",
+   "resume": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty…",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -234,7 +314,7 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Mistral takes aim at China’s open AI dominance with two new models",
+   "titre": "Mistral takes aim at China’s open AI dominance with 2 new models",
    "lien": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "date": "2026-12-17T18:29:37.000Z",
    "resume": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
@@ -254,22 +334,6 @@ window.ACTUS = {
    "lien": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
    "date": "2026-12-17T18:09:35.000Z",
    "resume": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Meta’s Muse wants to be the voice of your app",
-   "lien": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "date": "2026-12-17T18:00:31.000Z",
-   "resume": "The same model powering Muse's voice interactions is now available to developers.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Claude will now let you trigger tasks and write emails by voice",
-   "lien": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "date": "2026-12-17T18:00:08.000Z",
-   "resume": "Claude can also now live translate a conversation with another person",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -490,14 +554,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Databricks lève 4 Md$ et atteint une valorisation de 236 Md$",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md",
-   "date": "2026-12-17T09:10:38.000Z",
-   "resume": "L'éditeur entend notamment accélérer le développement de Genie, son agent autonome pour les entreprises, et d'Unity Ontology, une couche contextuelle ouverte destinée à fournir aux agents IA une compréhension des…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Capital-risque : l’IA fait le tri, l’humain garde le pari",
    "lien": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/",
    "date": "2026-12-17T09:00:12.000Z",
@@ -546,14 +602,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Google scraps plan to force schools to allow AI summaries to use search",
-   "lien": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "date": "2026-12-16T18:20:59.000Z",
-   "resume": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Le moindre de nos gestes est-il devenu une faille de sécurité? En ligne, les démonstrations se multiplient, elles montrent comment, à partir d'une simple vidéo, GPT-6.3 Astra peut trouver votre mot de passe ou savoir ce que vous écrivez",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/le-moindre-de-nos-gestes-est-il-devenu-une-faille-de-securite-en-ligne-les-videos-se-multiplient-elles-montrent-comment-a-partir-d-une-simple-video-gpt-6-3-astra-peut-trouver-votre-mot-de-passe-ou-savoir-ce-que-vous-ecrivez_AN-202612160720.html",
    "date": "2026-12-16T18:00:24.000Z",
@@ -568,14 +616,6 @@ window.ACTUS = {
    "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une…",
    "source": "ActuIA",
    "zone": "France"
-  },
-  {
-   "titre": "OpenAI thinks AI agents need to get simpler",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "date": "2026-12-16T16:33:19.000Z",
-   "resume": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "Advancing frontier cyber defense with Gemini Titanium",
@@ -666,14 +706,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "\"Il y a un véritable décalage entre ce que les Américains veulent et ce qui se passe\": aux États-Unis, 130 centrales à gaz prévues pour alimenter des usines d'IA pollueraient, chaque année, plus que l'Allemagne",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/il-y-a-un-veritable-decalage-entre-ce-que-les-americains-veulent-et-ce-qui-se-passe-aux-etats-unis-130-centrales-a-gaz-prevues-pour-alimenter-des-usines-d-ia-pollueraient-chaque-annee-plus-que-l-allemagne_AD-202612160348.html",
-   "date": "2026-12-16T09:50:43.000Z",
-   "resume": "Avec les projets de data centers qui se multiplient, ceux de centrales à gaz destinés à les alimenter pullulent aussi. Aux Etats-Unis, 130 centrales en projet pourraient à elles seules polluer autant que l'Allemagne,…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Mistral AI annonce un financement de 229 millions d'euros avec le soutien de l'Etat français",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560495-mistral-ai-annonce-un-financement-de-229-millions-d-euros-avec-le-soutien-de-l-etat-francais/",
    "date": "2026-12-16T06:56:16.000Z",
@@ -706,18 +738,18 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "The judgement bubble",
-   "lien": "https://openai.com/index/the-judgement-bubble",
-   "date": "2026-12-15T18:00:00.000Z",
-   "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Dynamic Weird Machine Programming",
    "lien": "https://openai.com/index/dynamic-weird-machine-programming",
    "date": "2026-12-15T18:00:00.000Z",
    "resume": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "The judgement bubble",
+   "lien": "https://openai.com/index/the-judgement-bubble",
+   "date": "2026-12-15T18:00:00.000Z",
+   "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -842,28 +874,12 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "AI use is accelerating. So is the gap between companies.",
-   "lien": "https://openai.com/index/enterprise-ai-in-2027",
-   "date": "2026-12-15T06:00:00.000Z",
-   "resume": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
    "lien": "https://www.frenchweb.fr/breaking-news/avec-skydive-openai-permet-de-piloter-son-mac-a-la-voix-depuis-chatgpt/674a23d1-29a0-42ba-9727-771e0d9b32c0?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
    "date": "2026-12-15T04:59:05.000Z",
    "resume": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
    "source": "FrenchWeb",
    "zone": "France"
-  },
-  {
-   "titre": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "lien": "https://openai.com/index/norad-tracks-santa-2026",
-   "date": "2026-12-14T20:00:00.000Z",
-   "resume": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "source": "OpenAI",
-   "zone": "International"
   },
   {
    "titre": "Accusé d’être à la traîne dans la course à l’IA, Apple défend sa stratégie et les progrès de Siri",
@@ -982,14 +998,6 @@ window.ACTUS = {
    "lien": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
    "date": "2026-12-10T17:00:00.000Z",
    "resume": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-   "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
-   "titre": "Our work with the Farm Bureau to support U.S. farmers",
-   "lien": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "date": "2026-12-10T16:00:00.000Z",
-   "resume": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
    "source": "Google (IA & Gemini)",
    "zone": "International"
   },
