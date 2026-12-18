@@ -1,6 +1,38 @@
 window.ACTUS = {
- "miseAJour": "2026-12-17T23:20:41.976Z",
+ "miseAJour": "2026-12-18T05:29:10.519Z",
  "articles": [
+  {
+   "titre": "NVIDIA obtient l’annulation du renvoi du rachat de RUN:AI à Bruxelles",
+   "lien": "https://www.frenchweb.fr/breaking-news/nvidia-obtient-l-annulation-du-renvoi-du-rachat-de-run-ai-a-bruxelles/120f5858-8822-4f3d-b2c6-85a4fca39cd3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "date": "2026-12-18T05:03:49.000Z",
+   "resume": "NVIDIA obtient l’annulation du renvoi du rachat de RUN:AI à Bruxelles",
+   "source": "FrenchWeb",
+   "zone": "France"
+  },
+  {
+   "titre": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "date": "2026-12-18T02:01:55.000Z",
+   "resume": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "lien": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "date": "2026-12-18T01:32:25.000Z",
+   "resume": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "lien": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "date": "2026-12-18T01:02:00.000Z",
+   "resume": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "lien": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -146,14 +178,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "lien": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "date": "2026-12-17T17:00:00.000Z",
-   "resume": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Agents IA et recrutement : \"Et moi, je garde la main ?\"",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560531-agents-ia-et-recrutement-et-moi-je-garde-la-main/",
    "date": "2026-12-17T16:20:02.000Z",
@@ -176,14 +200,6 @@ window.ACTUS = {
    "resume": "Une automatisation peut tourner sans erreur et ne plus rien produire d'utile. Une alerte technique ne suffit pas à repérer cette panne : il faut compter ce qui sort.",
    "source": "Journal du Net",
    "zone": "France"
-  },
-  {
-   "titre": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "lien": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "date": "2026-12-17T15:21:16.000Z",
-   "resume": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
@@ -530,14 +546,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "date": "2026-12-16T13:13:06.000Z",
-   "resume": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Advancing the Model Hardware Standard with Arm",
    "lien": "https://www.anthropic.com/news/model-hardware-standard-arm",
    "date": "2026-12-16T12:00:00.000Z",
@@ -626,18 +634,18 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Dynamic Weird Machine Programming",
-   "lien": "https://openai.com/index/dynamic-weird-machine-programming",
-   "date": "2026-12-15T18:00:00.000Z",
-   "resume": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "The judgement bubble",
    "lien": "https://openai.com/index/the-judgement-bubble",
    "date": "2026-12-15T18:00:00.000Z",
    "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "Dynamic Weird Machine Programming",
+   "lien": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "2026-12-15T18:00:00.000Z",
+   "resume": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -1022,14 +1030,6 @@ window.ACTUS = {
    "lien": "https://www.frenchweb.fr/ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027/900000110?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-10T06:14:59.000Z",
    "resume": "AI FIRST · Richard Menneveux · 10/12/2026 L’intelligence artificielle entre dans une nouvelle phase de son développement en Europe. Après les expérimentations et les premiers déploiements à grande échelle, les…",
-   "source": "FrenchWeb",
-   "zone": "France"
-  },
-  {
-   "titre": "TRAME LABS lève 3,4 millions d’euros pour que les directions financières puissent vérifier les chiffres de leurs outils IA",
-   "lien": "https://www.frenchweb.fr/trame-labs-leve-3-4-millions-d-euros-pour-que-les-directions-financieres-puissent-verifier-les-chiffres-de-leurs-outils-ia/900000106?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "date": "2026-12-09T09:48:48.000Z",
-   "resume": "CFO WATCH · La rédaction · 09/12/2026 Fondée par deux anciennes de QONTO et de SUMUP, la start-up parisienne veut permettre aux équipes finance de construire leurs propres outils de reporting, de budget et de trésorerie…",
    "source": "FrenchWeb",
    "zone": "France"
   },
