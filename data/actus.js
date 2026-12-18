@@ -1,6 +1,54 @@
 window.ACTUS = {
- "miseAJour": "2026-12-18T05:29:10.519Z",
+ "miseAJour": "2026-12-18T11:26:07.275Z",
  "articles": [
+  {
+   "titre": "Anthropic étend les capacités vocales de Claude",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
+   "date": "2026-12-18T09:13:52.000Z",
+   "resume": "Au menu, dictée directement dans les applications, traduction orale en 50 langues et exécution de tâches complexes à la voix. Mais les offres Team et Enterprise restent pour l'instant à l'écart de certaines nouveautés.",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Mistral AI dévoile deux modèles d'intelligence artificielle à poids ouverts avec Nvidia",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560651-mistral-ai-devoile-deux-modeles-d-intelligence-artificielle-a-poids-ouverts-avec-nvidia/",
+   "date": "2026-12-18T08:33:00.000Z",
+   "resume": "Mistral Nano 5, l'un des deux modèles à poids ouverts, peut fonctionner sur un seul processeur graphique. La société française participe à la coalition Nemotron lancée par Nvidia.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
+   "date": "2026-12-18T08:30:00.000Z",
+   "resume": "Lors d'une conférence de presse à laquelle a assisté Le Monde Informatique, Salesforce a détaillé ses travaux sur l'automatisation de la R&D en intelligence artificielle, la sécurisation des conversations entre agents…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+   "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+   "date": "2026-12-18T08:26:00.000Z",
+   "resume": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
+   "date": "2026-12-18T08:12:09.000Z",
+   "resume": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids ouverts. Le premier fonctionne sur un seul GPU, le…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "SpaceX développerait sa propre puce pour l'IA en partenariat avec Broadcom, Elon Musk dément sur X, mais l'idée n'est pas si folle",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/space-x-developperait-sa-propre-puce-pour-l-ia-en-partenariat-avec-broadcom-elon-musk-dement-sur-x-mais-l-idee-n-est-pas-si-folle_AV-202612180029.html",
+   "date": "2026-12-18T06:51:00.000Z",
+   "resume": "Bientôt une puce maison développée avec Broadcom pour SpaceX? C'est ce que rapporte Reuters ce mercredi 16 décembre. Dans un post très avare en détails, publié sur sa plateforme X, Elon Musk a démenti cette information.",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
   {
    "titre": "NVIDIA obtient l’annulation du renvoi du rachat de RUN:AI à Bruxelles",
    "lien": "https://www.frenchweb.fr/breaking-news/nvidia-obtient-l-annulation-du-renvoi-du-rachat-de-run-ai-a-bruxelles/120f5858-8822-4f3d-b2c6-85a4fca39cd3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
@@ -394,22 +442,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Microsoft Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok",
-   "date": "2026-12-17T07:45:00.000Z",
-   "resume": "Microsoft poursuit la diversification des modèles d'IA intégrés à sa suite de productivité. Mistral Large 4 rejoint Copilot Cowork, tandis que Grok devient accessible à davantage d'entreprises. Les deux fournisseurs…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Avec Gemini Titanium, Google muscle son arsenal de cyberdéfense",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense",
-   "date": "2026-12-17T07:30:00.000Z",
-   "resume": "Google DeepMind dévoile un modèle d'IA spécialement conçu pour la cybersécurité. Capable de découvrir des vulnérabilités inédites, de générer des correctifs et d'automatiser des tests d'intrusion, Gemini Titanium est…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "PerfectTed is making AI everyone’s advantage",
    "lien": "https://openai.com/business/customer-stories/perfectted",
    "date": "2026-12-17T00:00:00.000Z",
@@ -488,14 +520,6 @@ window.ACTUS = {
    "resume": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
    "source": "Google (IA & Gemini)",
    "zone": "International"
-  },
-  {
-   "titre": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
-   "date": "2026-12-16T15:51:49.000Z",
-   "resume": "Adobe a dévoilé le 16 décembre 2026 Commerce Business Agent, un nouvel outil intégré à sa suite CX Enterprise. Il doit permettre aux marques d'identifier les agents d'achat personnels des consommateurs, de leur proposer…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
   },
   {
    "titre": "Photoshop and Lightroom will let you disable generative AI",
@@ -610,14 +634,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie",
-   "lien": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
-   "date": "2026-12-15T18:52:24.000Z",
-   "resume": "L’article Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-   "source": "Maddyness",
-   "zone": "France"
-  },
-  {
    "titre": "Lyria 4: Evolving music generation into co-production",
    "lien": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "date": "2026-12-15T18:01:30.000Z",
@@ -678,14 +694,6 @@ window.ACTUS = {
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560387-a-l-ere-de-l-ia-la-visibilite-des-marques-ne-se-joue-plus-dans-les-moteurs-de-recherche-elle-s-impose-dans-les-moteurs-de-reponse/",
    "date": "2026-12-15T17:10:08.000Z",
    "resume": "Face à l'essor des moteurs de réponse IA, les marques doivent publier des contenus précis, récents et multicanaux pour exister dans les réponses générées.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "En 2027, le véritable défi des DSI ne sera plus de déployer des agents IA, mais de les gouverner",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560419-en-2027-le-veritable-defi-des-dsi-ne-sera-plus-de-deployer-des-agents-ia-mais-de-les-gouverner/",
-   "date": "2026-12-15T16:20:02.000Z",
-   "resume": "Après avoir appris à utiliser l'intelligence artificielle, l'entreprise doit désormais apprendre à déléguer des actions et des décisions à des systèmes autonomes.",
    "source": "Journal du Net",
    "zone": "France"
   },
@@ -791,14 +799,6 @@ window.ACTUS = {
    "date": "2026-12-15T07:58:11.000Z",
    "resume": "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi…",
    "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "Pour faire taire les voisins de ses centres de données qui se plaignent du bruit depuis plus d'un an, SpaceX prévoit de construire un mur de près de 20 mètres de haut",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/pour-faire-taire-les-voisins-de-ses-centres-de-donnees-qui-se-plaignent-du-bruit-depuis-plus-d-un-an-space-x-prevoit-de-construire-un-mur-de-pres-de-20-metres-de-haut_AV-202612150131.html",
-   "date": "2026-12-15T06:55:54.000Z",
-   "resume": "Dans le Mississippi, les riverains du gigantesque centre de données Colossus se plaignent depuis plus d’un an des nuisances sonores provoquées par les turbines à gaz qui alimentent le site. Pour calmer la contestation,…",
-   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -928,14 +928,6 @@ window.ACTUS = {
    "resume": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
    "source": "Google DeepMind",
    "zone": "International"
-  },
-  {
-   "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
-   "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
-   "date": "2026-12-11T12:38:00.000Z",
-   "resume": "Après les incidents révélés cet été, où des agents d'OpenAI ont pénétré Hugging Face et des modèles d'Anthropic trois organisations, la Commission européenne prépare contre les deux laboratoires des procédures formelles…",
-   "source": "ActuIA",
-   "zone": "France"
   },
   {
    "titre": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",

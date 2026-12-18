@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-18T05:29:10.519Z",
+ "miseAJour": "2026-12-18T11:26:07.275Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Lutnick’s Senate Grilling, Trump’s Epstein Veto, and OpenAI’s Skydive Launch",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9831737062.mp3",
+   "date": "2026-12-18T11:00:00.000Z",
+   "duree": "1 h 08",
+   "resume": "Kara and Scott break down Howard Lutnick’s Senate grilling over Nvidia, the latest revelations about Jensen Huang, and Trump’s last-minute veto of the new Epstein bill. Then, states sue AI companies, Congressional Dems unveil their AI plan, and OpenAI’s…",
+   "podcast": "Pivot",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 9145,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "2026: The Most Surprising Year Ever in Tech",
+   "lien": "https://www.nytimes.com/column/hard-fork",
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/c108c98f-5d83-40d8-981d-678646761942/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=c108c98f-5d83-40d8-981d-678646761942&feed=6HKOhNgS",
+   "date": "2026-12-18T11:00:00.000Z",
+   "duree": "1 h 04",
+   "resume": "“This time last year, the Riemann theorem was merely a hypothesis.”",
+   "podcast": "Hard Fork",
+   "zone": "International",
+   "categorie": "Tech & société",
+   "avis": 5598,
+   "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
+  },
   {
    "titre": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77",
@@ -901,19 +927,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 171,
    "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
-  },
-  {
-   "titre": "Elon’s Bad Week, Jensen in the Hot Seat, and Anthropic Hits the Breaks",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4822955478.mp3",
-   "date": "2026-12-01T11:00:00.000Z",
-   "duree": "1 h 07",
-   "resume": "It’s been a busy week for Elon. Kara and Scott dig in to new reports that Iran used Starlink to take out drones. They also discuss Elon’s recent comments on USAID, and the FCC’s push to put one million data centers in space. Then, they talk about what to…",
-   "podcast": "Pivot",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 9145,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "📱 L'agent IA qui lit toute votre vie avant de vous répondre – Vincent Nallatamby (Quest)",
