@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-19T05:22:09.531Z",
+ "miseAJour": "2026-12-19T11:19:18.280Z",
  "articles": [
   {
    "titre": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -1030,14 +1030,6 @@ window.ACTUS = {
    "lien": "https://www.frenchweb.fr/breaking-news/factorial-signe-un-accord-pour-racheter-kenjo-et-acquiert-agyn-pour-lancer-son-laboratoire-d-ia/91f1200b-75b8-49b5-972e-a1ba2512340c?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
    "date": "2026-12-10T08:37:42.000Z",
    "resume": "FACTORIAL signe un accord pour racheter KENJO et acquiert AGYN pour lancer son laboratoire d’IA",
-   "source": "FrenchWeb",
-   "zone": "France"
-  },
-  {
-   "titre": "AI ACT : les 30 notions que tout dirigeant doit maîtriser en 2027",
-   "lien": "https://www.frenchweb.fr/ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027/900000110?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "date": "2026-12-10T06:14:59.000Z",
-   "resume": "AI FIRST · Richard Menneveux · 10/12/2026 L’intelligence artificielle entre dans une nouvelle phase de son développement en Europe. Après les expérimentations et les premiers déploiements à grande échelle, les…",
    "source": "FrenchWeb",
    "zone": "France"
   },

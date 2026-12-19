@@ -1,6 +1,15 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-19T05:22:09.531Z",
+ "miseAJour": "2026-12-19T11:19:18.280Z",
  "podcasts": [
+  {
+   "nom": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "description": "Guy Raz interviews the world’s best-known entrepreneurs to learn how they built their iconic brands. In each episode, founders reveal deep, intimate moments of doubt and failure, and share insights…",
+   "lien": "https://podcasts.voxmedia.com/show/how-i-built-this-with-guy-raz?sid=644861"
+  },
   {
    "nom": "Pivot",
    "zone": "International",
@@ -166,6 +175,58 @@ window.PODCASTS = {
  ],
  "episodes": [
   {
+   "titre": "AI cracked math's hardest problems. Here's why this matters",
+   "lien": "https://www.exponentialview.co",
+   "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/b3416e46-a4cc-4358-98e2-49b2d121c524/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=b3416e46-a4cc-4358-98e2-49b2d121c524&feed=e_GRxR9a",
+   "date": "2026-12-19T10:18:53.000Z",
+   "duree": "18 min",
+   "resume": "AI helped us crack Navier-Stokes, a long-standing problem in mathematical physics about how fluids behave. Only a few years ago, the mantra from the academy was that new ideas were getting harder to find. What happened in 2026 is that we may have found a new…",
+   "podcast": "Exponential View",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 608,
+   "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
+  },
+  {
+   "titre": "Suno’s CEO Mikey Shulman and DJ Jazzy Jeff on the future of music",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/06eece87-34c2-41f2-ba9d-80881393a846.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-19T10:00:00.000Z",
+   "duree": "23 min",
+   "resume": "Suno CEO and co-founder Mikey Shulman and the iconic artist DJ Jazzy Jeff joined journalist Nayeema Raza on stage as part of Masters of Scale Summit in October. They discuss how AI is changing the creative process and economics of making music.Subscribe to…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
+  {
+   "titre": "AI got better in 2026. So why does everyone hate it?",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7490355167.mp3",
+   "date": "2026-12-19T10:00:00.000Z",
+   "duree": "49 min",
+   "resume": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly…",
+   "podcast": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "[BONUS] - Les mots éco. Présidentielle 2027 : L'écart entre le salaire brut et le net s'est-il creusé ?",
+   "lien": "https://shows.acast.com/la-story/episodes/bonus-les-mots-eco-presidentielle-2027-lecart-entre-le-salai",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b254b78be354ac23565b2c6/media.mp3",
+   "date": "2026-12-19T08:50:00.000Z",
+   "duree": "11 min",
+   "resume": "Le pouvoir d’achat est à nouveau au cœur des mobilisations de ce samedi. Dans le bonus de « La Story », le podcast d’actualité des « Echos », Clara Grouzis et Sandra Pirrmann décrypte une fiche de paie pour expliquer l’écart entre le brut et le net et…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
+  {
    "titre": "[SNIPPET] Jack Clark - Cofounder Anthropic - Can we really slow AI down ?",
    "lien": "",
    "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/ace9b3bf-6c52-46ad-bb6c-6aa4f2d279c3.mp3?_=1797587670",
@@ -320,6 +381,19 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 3959,
    "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
+  {
+   "titre": "Whole Foods Market: John Mackey. The Hippie Who Took Organic Food Mainstream (2017)",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1643971718.mp3",
+   "date": "2026-12-17T08:10:00.000Z",
+   "duree": "46 min",
+   "resume": "In 1978, John Mackey and his girlfriend raised $45,000 to open a vegetarian grocery store in an old Austin house. Neither had much business experience, and they lost half their startup money in the first year. But that experiment became the foundation for…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
@@ -530,19 +604,6 @@ window.PODCASTS = {
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
-   "titre": "Ce que l'IA fait déjà aux métiers",
-   "lien": "https://shows.acast.com/la-story/episodes/ce-que-lia-fait-deja-a-certains-metiers",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1ff9c4a4ef7152c937803f/media.mp3",
-   "date": "2026-12-14T15:50:00.000Z",
-   "duree": "27 min",
-   "resume": "Collaborateurs et entreprises s’emparent, chacun à leur niveau et à leur échelle de l’intelligence artificielle (IA). Dans « La Story », le podcast d’actualité des « Échos», Pierrick Fay et Matthieu Quiret décryptent l’impact qu’a déjà cette technologie sur…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "Stack Overflow’s boss insists it isn’t dying",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7441440683.mp3",
@@ -554,6 +615,19 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 3175,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Zynga: Mark Pincus. How FarmVille took over Facebook",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9745332538.mp3",
+   "date": "2026-12-14T08:10:00.000Z",
+   "duree": "1 h 23",
+   "resume": "After being pushed out of two companies he founded, Mark Pincus was determined to stay in control of his next venture. Then, in 2007, when Facebook opened its platform to outside developers, he saw an opportunity to build a business around social gaming.…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "#584 - Alexandre Bompard - Carrefour - Diriger 300 000 personnes sans perdre le goût du risque",
@@ -673,6 +747,19 @@ window.PODCASTS = {
    "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
   },
   {
+   "titre": "Lady Gaga & Atom Factory: Troy Carter. How a Down-and-Out Manager Built a Global Superstar (2017)",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5177502671.mp3",
+   "date": "2026-12-10T05:00:00.000Z",
+   "duree": "49 min",
+   "resume": "Troy Carter grew up dreaming of becoming a rapper, but discovered he was better at managing musicians. He helped take Lady Gaga from an unknown performer to a global star, helping shape both her music and her brand. Through his company Atom Factory, he then…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
    "titre": "AWS CEO: Open-Source AI Debate, Competing With Nvidia, AI Boom's Sustainability",
    "lien": "",
    "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP8417441131.mp3",
@@ -725,19 +812,6 @@ window.PODCASTS = {
    "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
-   "titre": "GTA VI, A24, and Hollywood's holiday reckoning, with The Ankler's Janice Min",
-   "lien": "",
-   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/564a7d42-3e95-4fe5-9fb1-97927a04335d.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-12-08T10:00:00.000Z",
-   "duree": "28 min",
-   "resume": "The most cinematic release of the year may not be a movie. The Ankler CEO, Janice Min, joins Bob Safian to explain why GTA VI's economics dwarf anything the movie business can produce, why Rockstar won't license it to a single studio, and what that says about…",
-   "podcast": "Masters of Scale",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 3959,
-   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
-  },
-  {
    "titre": "🏖️ À la plage pendant que ses agents IA travaillent : Julien Talbot et Hermes Agent",
    "lien": "https://www.youtube.com/watch?v=eGqR7tfiJ5o",
    "audio": "https://sphinx.acast.com/p/open/s/64d7fb0db4d0da0010a2f09d/e/6b17111775ec06d437cf67bd/media.mp3",
@@ -777,17 +851,17 @@ window.PODCASTS = {
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
-   "titre": "Are tech CEOs dictators?",
+   "titre": "Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business",
    "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9089673059.mp3",
-   "date": "2026-12-07T10:00:00.000Z",
-   "duree": "46 min",
-   "resume": "Hey everybody, it’s Nilay. Decoder is off this week, but we'll be back with new episodes this Thursday, and we’ve got a great run of shows through the end of the year. In the meantime, we wanted to share a conversation from our friends at Vox’s The Gray Area.…",
-   "podcast": "Decoder",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3",
+   "date": "2026-12-07T08:10:00.000Z",
+   "duree": "1 h 21",
+   "resume": "Ric Cabot grew up surrounded by socks. His father opened a hosiery mill in Northfield, Vermont, when Ric was 13, and by the 1990s the family business was making socks for brands like Gap, Banana Republic, and J.Crew. Then, one by one, those customers began…",
+   "podcast": "How I Built This",
    "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 3175,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "LEGO",
@@ -827,6 +901,19 @@ window.PODCASTS = {
    "categorie": "IA & business",
    "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
+  },
+  {
+   "titre": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8553671103.mp3",
+   "date": "2026-12-03T05:00:00.000Z",
+   "duree": "1 h 00",
+   "resume": "Kathleen King began selling homemade cookies at her family’s Long Island farm stand when she was 11. She went on to open her own bakery and supply gourmet shops in Manhattan. After nearly twenty years, she brought in two partners, hoping to grow the business…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Anthropic Galactic - RDV Tech",
@@ -1199,19 +1286,6 @@ window.PODCASTS = {
    "date": "2026-06-04T16:40:35.000Z",
    "duree": "19 min",
    "resume": "More than three years after ChatGPT's release, only 27% of executives say AI has met their ROI expectations. The history of factory electrification explains why — most companies are at the light-bulb stage, adding Copilot licenses rather than…",
-   "podcast": "Exponential View",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 608,
-   "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
-  },
-  {
-   "titre": "Karpathy’s autoresearch could make scientists of us all",
-   "lien": "https://www.exponentialview.co",
-   "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/bc3fc82e-2867-499b-9879-090009eb11e4/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=bc3fc82e-2867-499b-9879-090009eb11e4&feed=e_GRxR9a",
-   "date": "2026-04-01T15:13:30.000Z",
-   "duree": "21 min",
-   "resume": "Published in early March 2026, Andrej Karpathy's autoresearch AI tool makes autonomous scientific experimentation cheap and easy — but it was designed to solve machine learning problems. I wanted to see if I could apply its loop architecture to my own work:…",
    "podcast": "Exponential View",
    "zone": "International",
    "categorie": "IA & business",
