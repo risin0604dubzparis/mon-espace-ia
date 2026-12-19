@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-19T17:16:48.641Z",
+ "miseAJour": "2026-12-19T23:15:33.707Z",
  "articles": [
+  {
+   "titre": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "lien": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "date": "2026-12-19T20:43:28.000Z",
+   "resume": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "lien": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "date": "2026-12-19T20:05:57.000Z",
+   "resume": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "The year AI got better, and the backlash got worse",
    "lien": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -354,27 +370,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Small pipes could be a big business — if Autofac can automate it",
-   "lien": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "date": "2026-12-17T19:30:32.000Z",
-   "resume": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty…",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
    "date": "2026-12-17T18:53:08.000Z",
    "resume": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
    "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Mistral takes aim at China’s open AI dominance with 2 new models",
-   "lien": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "date": "2026-12-17T18:29:37.000Z",
-   "resume": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
