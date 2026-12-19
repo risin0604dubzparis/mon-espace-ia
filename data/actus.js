@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2026-12-19T11:19:18.280Z",
+ "miseAJour": "2026-12-19T17:16:48.641Z",
  "articles": [
+  {
+   "titre": "The year AI got better, and the backlash got worse",
+   "lien": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "date": "2026-12-19T15:00:00.000Z",
+   "resume": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Of course AI can’t make GTA VI",
+   "lien": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "date": "2026-12-19T14:00:00.000Z",
+   "resume": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Our favorite Installer things of 2026",
+   "lien": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "date": "2026-12-19T13:00:00.000Z",
+   "resume": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
    "lien": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -426,14 +450,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "lien": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "date": "2026-12-17T15:00:00.000Z",
-   "resume": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute,…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "IA agentique : la fin de l'hébergement web tel que nous le connaissons",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560591-ia-agentique-la-fin-de-l-hebergement-web-tel-que-nous-le-connaissons/",
    "date": "2026-12-17T14:50:02.000Z",
@@ -488,14 +504,6 @@ window.ACTUS = {
    "resume": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir et de contrôler différents équipements…",
    "source": "Le Monde Informatique",
    "zone": "France"
-  },
-  {
-   "titre": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "date": "2026-12-17T13:30:00.000Z",
-   "resume": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "En 2027, distribuer des licences IA ne suffira plus pour se dire AI-First",
@@ -615,14 +623,6 @@ window.ACTUS = {
    "date": "2026-12-16T20:03:38.000Z",
    "resume": "",
    "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "You can talk to Muse on Meta’s AI smart glasses now",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "date": "2026-12-16T18:30:00.000Z",
-   "resume": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting…",
-   "source": "The Verge",
    "zone": "International"
   },
   {
