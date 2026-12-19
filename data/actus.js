@@ -1,6 +1,14 @@
 window.ACTUS = {
- "miseAJour": "2026-12-18T23:17:45.110Z",
+ "miseAJour": "2026-12-19T05:22:09.531Z",
  "articles": [
+  {
+   "titre": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "lien": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "date": "2026-12-18T23:43:27.000Z",
+   "resume": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "ChatGPT’s Skydive voice control is now on Windows",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
@@ -120,6 +128,14 @@ window.ACTUS = {
    "resume": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès des grands comptes, le groupe envisage de…",
    "source": "Le Monde Informatique",
    "zone": "France"
+  },
+  {
+   "titre": "Expanding our safeguards on AI research",
+   "lien": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "date": "2026-12-18T12:00:00.000Z",
+   "resume": "",
+   "source": "Anthropic",
+   "zone": "International"
   },
   {
    "titre": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -242,10 +258,18 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "From better models to faster inference with Etched",
-   "lien": "https://openai.com/index/faster-inference-with-etched",
+   "titre": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "lien": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "date": "2026-12-18T00:00:00.000Z",
-   "resume": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "resume": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "lien": "https://openai.com/business/customer-stories/qodo",
+   "date": "2026-12-18T00:00:00.000Z",
+   "resume": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -254,6 +278,14 @@ window.ACTUS = {
    "lien": "https://openai.com/index/market-beyond-your-means",
    "date": "2026-12-18T00:00:00.000Z",
    "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "From better models to faster inference with Etched",
+   "lien": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18T00:00:00.000Z",
+   "resume": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -327,14 +359,6 @@ window.ACTUS = {
    "date": "2026-12-17T18:12:25.000Z",
    "resume": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After…",
    "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Lovable now lets you vibe-code native iOS and Android apps",
-   "lien": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "date": "2026-12-17T18:09:35.000Z",
-   "resume": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -746,14 +770,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "The judgement bubble",
-   "lien": "https://openai.com/index/the-judgement-bubble",
-   "date": "2026-12-15T18:00:00.000Z",
-   "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "A more helpful creative agent in Google Flow",
    "lien": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
    "date": "2026-12-15T18:00:00.000Z",
@@ -847,14 +863,6 @@ window.ACTUS = {
    "date": "2026-12-15T09:55:26.000Z",
    "resume": "",
    "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "How Meesho lets AI clear low-risk pull requests",
-   "lien": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "date": "2026-12-15T08:00:00.000Z",
-   "resume": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -1110,14 +1118,6 @@ window.ACTUS = {
    "lien": "https://www.anthropic.com/news/roadshow-launch",
    "date": "2026-11-10T12:00:00.000Z",
    "resume": "",
-   "source": "Anthropic",
-   "zone": "International"
-  },
-  {
-   "titre": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-   "lien": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-   "date": "2026-11-09T12:00:00.000Z",
-   "resume": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
    "source": "Anthropic",
    "zone": "International"
   }
