@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2026-12-20T11:18:10.770Z",
+ "miseAJour": "2026-12-20T17:39:55.892Z",
  "articles": [
+  {
+   "titre": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "lien": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "date": "2026-12-20T17:26:34.000Z",
+   "resume": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "lien": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "date": "2026-12-20T16:10:00.000Z",
+   "resume": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "date": "2026-12-20T11:59:15.000Z",
+   "resume": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
    "lien": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -354,34 +378,10 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "lien": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "date": "2026-12-17T20:52:29.000Z",
-   "resume": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "lien": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "date": "2026-12-17T19:55:41.000Z",
-   "resume": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
    "date": "2026-12-17T18:53:08.000Z",
    "resume": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "You can use Claude to dictate text in other apps and websites now",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "date": "2026-12-17T18:12:25.000Z",
-   "resume": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After…",
    "source": "The Verge",
    "zone": "International"
   },

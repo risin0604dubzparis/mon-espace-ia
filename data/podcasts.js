@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-20T11:18:10.770Z",
+ "miseAJour": "2026-12-20T17:39:55.892Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -175,12 +175,38 @@ window.PODCASTS = {
  ],
  "episodes": [
   {
+   "titre": "12 Ways Real People Are Using AI",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131817412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F439982741-44100-2-35a2e04cf6175.mp3",
+   "date": "2026-12-20T13:08:33.000Z",
+   "duree": "24 min",
+   "resume": "A 73-year-old contractor uses Claude as his chief of staff. A school superintendent replaced commercial software with an app he built. A neurosurgeon built a system for managing his practice. NLW shares 12 AI case studies submitted by the AIDB community,…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
+  {
+   "titre": "HORS-SÉRIE KOREGE - Construire et transmettre son patrimoine : par où commencer ?",
+   "lien": "https://shows.acast.com/la-story/episodes/hors-serie-korege-construire-et-transmettre-son-patrimoine",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b22bd364164413c503608a0/media.mp3",
+   "date": "2026-12-20T13:00:00.000Z",
+   "duree": "19 min",
+   "resume": "Livret, assurance vie, épargne salariale, trackers : par où commencer pour se constituer un patrimoine, et comment le transmettre ensuite ? Pour Tristan de La Fonchais, directeur général de KOREGE et de Matmut Vie, toute stratégie tient en 3 verbes :…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
+  {
    "titre": "#586 - VO - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?",
    "lien": "",
    "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/6c44fb47-50a3-4174-b6fd-3235c6e5fa10.mp3?_=1797588369",
    "date": "2026-12-20T03:00:00.000Z",
    "duree": "2 h 06",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Retrouvez l'épisode en version française ici : https://www.gdiy.fr/podcast/jack-clark-anthropic-fr Whether we like it or not, AI frightens us,…",
+   "resume": "Retrouvez l'épisode en version française ici : https://www.gdiy.fr/podcast/jack-clark-anthropic-fr/ Whether we like it or not, AI frightens us, in one way or another.That is the nature of great upheavals. From the steam engine to the internet, every time the…",
    "podcast": "Génération Do It Yourself",
    "zone": "France",
    "categorie": "Entrepreneuriat",
@@ -193,7 +219,7 @@ window.PODCASTS = {
    "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/5d596729-2aeb-4eec-a49c-b0b0f8a4549e.mp3?_=1797591298",
    "date": "2026-12-20T02:55:00.000Z",
    "duree": "6 min",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY To listen to the full episode, search \"#586 - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?\" on your podcast platform. Hébergé…",
+   "resume": "To listen to the full episode, search \"#586 - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?\" on your podcast platform. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
    "podcast": "Génération Do It Yourself",
    "zone": "France",
    "categorie": "Entrepreneuriat",
@@ -206,7 +232,7 @@ window.PODCASTS = {
    "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/fd9e1c18-70ee-474b-8a26-fba20729c496.mp3?_=1797591139",
    "date": "2026-12-20T02:50:00.000Z",
    "duree": "2 h 06",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Qu’on le veuille ou non, l’IA nous fait tous peur d’une manière ou d’une autre.C’est le propre des grands bouleversements. De la machine à…",
+   "resume": "Retrouvez l'épisode en version originale ici : https://www.gdiy.fr/podcast/jack-clark-anthropic-en/ Qu’on le veuille ou non, l’IA nous fait tous peur d’une manière ou d’une autre.C’est le propre des grands bouleversements. De la machine à vapeur à Internet,…",
    "podcast": "Génération Do It Yourself",
    "zone": "France",
    "categorie": "Entrepreneuriat",
@@ -219,7 +245,7 @@ window.PODCASTS = {
    "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/67dc0e0d-84a3-4f26-acce-52a736ce8364.mp3?_=1797591412",
    "date": "2026-12-20T02:45:00.000Z",
    "duree": "6 min",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#586 - Jack Clark - Cofondateur Anthropic - Faut-il vraiment avoir peur de l'IA ?\" sur votre…",
+   "resume": "Pour écouter l'épisode en entier, tapez \"#586 - Jack Clark - Cofondateur Anthropic - Faut-il vraiment avoir peur de l'IA ?\" sur votre plateforme d'écoute. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
    "podcast": "Génération Do It Yourself",
    "zone": "France",
    "categorie": "Entrepreneuriat",
@@ -284,7 +310,7 @@ window.PODCASTS = {
    "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/ace9b3bf-6c52-46ad-bb6c-6aa4f2d279c3.mp3?_=1797587670",
    "date": "2026-12-19T03:00:00.000Z",
    "duree": "13 min",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY The full episode comes out tomorrow. To listen to it in full, type \"#586 - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?\" on…",
+   "resume": "The full episode comes out tomorrow. To listen to it in full, type \"#586 - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?\" on your listening platform. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus…",
    "podcast": "Génération Do It Yourself",
    "zone": "France",
    "categorie": "Entrepreneuriat",
@@ -526,19 +552,6 @@ window.PODCASTS = {
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
-   "titre": "« Le phénomène de cette campagne » : comment David Lisnard s'est imposé dans la course à l'Elysée",
-   "lien": "https://shows.acast.com/la-story/episodes/le-phenomene-de-cette-campagne-comment-david-lisnard-sest-i",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b215f03c923f293a169e746/media.mp3",
-   "date": "2026-12-15T15:50:00.000Z",
-   "duree": "33 min",
-   "resume": "Le maire de Cannes bouscule l'élection présidentielle. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay reçoit Ulysse Legavre-Jérôme, journaliste politique, et Cécile Cornudet, éditorialiste politique pour décrypter l'irruption de David…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "Dites au revoir à vos DNS (merci la FIFA) – RDV Tech",
    "lien": "https://frenchspin.fr/2026/12/dites-au-revoir-a-vos-dns-merci-la-fifa-rdv-tech/",
    "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b21136ca8d7c843381c142d/media.mp3",
@@ -589,19 +602,6 @@ window.PODCASTS = {
    "categorie": "Travail & emploi",
    "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
-  },
-  {
-   "titre": "How GPT-6.3 Astra Changes What You Can Build With AI",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131390921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439394054-44100-2-02a5f230fea0f8.mp3",
-   "date": "2026-12-14T19:37:11.000Z",
-   "duree": "29 min",
-   "resume": "OpenAI’s GPT-6.3 Astra is making some of the most ambitious uses of AI dramatically more affordable. NLW explores the controversy around viral game development demos, the economics of frontier intelligence and why native audio and video understanding could…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "GPT-6.3 Astra : OpenAI reprend le pouvoir !",
