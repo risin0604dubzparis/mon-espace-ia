@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-19T23:15:33.707Z",
+ "miseAJour": "2026-12-20T05:24:11.232Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -175,6 +175,58 @@ window.PODCASTS = {
  ],
  "episodes": [
   {
+   "titre": "#586 - VO - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/6c44fb47-50a3-4174-b6fd-3235c6e5fa10.mp3?_=1797588369",
+   "date": "2026-12-20T03:00:00.000Z",
+   "duree": "2 h 06",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Retrouvez l'épisode en version française ici : https://www.gdiy.fr/podcast/jack-clark-anthropic-fr Whether we like it or not, AI frightens us,…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "[SNIPPET] Jack Clark - Why the co-founders left OpenAI to create Anthropic",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/5d596729-2aeb-4eec-a49c-b0b0f8a4549e.mp3?_=1797591298",
+   "date": "2026-12-20T02:55:00.000Z",
+   "duree": "6 min",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY To listen to the full episode, search \"#586 - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?\" on your podcast platform. Hébergé…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "#586 - VF - Jack Clark - Cofondateur Anthropic - Faut-il vraiment avoir peur de l'IA ?",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/fd9e1c18-70ee-474b-8a26-fba20729c496.mp3?_=1797591139",
+   "date": "2026-12-20T02:50:00.000Z",
+   "duree": "2 h 06",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Qu’on le veuille ou non, l’IA nous fait tous peur d’une manière ou d’une autre.C’est le propre des grands bouleversements. De la machine à…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "[EXTRAIT] Jack Clark - Pourquoi les cofondateurs ont quitté OpenAI pour créer Anthropic",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/67dc0e0d-84a3-4f26-acce-52a736ce8364.mp3?_=1797591412",
+   "date": "2026-12-20T02:45:00.000Z",
+   "duree": "6 min",
+   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#586 - Jack Clark - Cofondateur Anthropic - Faut-il vraiment avoir peur de l'IA ?\" sur votre…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
    "titre": "AI cracked math's hardest problems. Here's why this matters",
    "lien": "https://www.exponentialview.co",
    "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/b3416e46-a4cc-4358-98e2-49b2d121c524/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=b3416e46-a4cc-4358-98e2-49b2d121c524&feed=e_GRxR9a",
@@ -233,19 +285,6 @@ window.PODCASTS = {
    "date": "2026-12-19T03:00:00.000Z",
    "duree": "13 min",
    "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY The full episode comes out tomorrow. To listen to it in full, type \"#586 - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?\" on…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
-   "titre": "[EXTRAIT] Jack Clark - Cofondateur Anthropic - Peut-on vraiment freiner l'IA ?",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/cb82b977-c09b-416b-8906-da0d144f50a5.mp3?_=1797588265",
-   "date": "2026-12-19T02:55:00.000Z",
-   "duree": "13 min",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY L'épisode complet sort demain. Pour l'écouter en entier, tapez \"#586 - Jack Clark - Cofondateur d'Anthropic - Faut-il vraiment avoir peur de…",
    "podcast": "Génération Do It Yourself",
    "zone": "France",
    "categorie": "Entrepreneuriat",
@@ -461,32 +500,6 @@ window.PODCASTS = {
    "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
   },
   {
-   "titre": "#585 - Major Mouvement - Kiné, créateur de contenu - Ces idées reçues qui abîment votre corps",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/6756ae9d-b72a-4572-b995-bdab8b2a75b3.mp3?_=1797332100",
-   "date": "2026-12-16T03:00:00.000Z",
-   "duree": "3 h 00",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Major Mouvement a sept métiers.Il est kiné, formateur, conférencier en entreprise, auteur, créateur de contenu, producteur, et parfois…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
-   "titre": "[EXTRAIT] Major Mouvement - Cumuler 7 métiers sans un seul employé",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/2bccc3ae-a851-4564-b086-9587b8f3a477.mp3?_=1797328473",
-   "date": "2026-12-16T02:55:00.000Z",
-   "duree": "12 min",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#585 - Major Mouvement - Kiné, créateur de contenu - Ces idées reçues qui abîment votre corps\" sur…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
    "titre": "The Next Big Shift in How We Use AI",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Next-Big-Shift-in-How-We-Use-AI-e3uar34",
    "audio": "https://anchor.fm/s/f7cac464/podcast/play/131476004/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439513550-44100-2-94d3df506226e.mp3",
@@ -628,19 +641,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 29748,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "#584 - Alexandre Bompard - Carrefour - Diriger 300 000 personnes sans perdre le goût du risque",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/d837f0cb-7578-4df2-b0e0-606e414c5577.mp3?_=1796923865",
-   "date": "2026-12-13T03:00:00.000Z",
-   "duree": "2 h 58",
-   "resume": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Cet épisode s'inscrit dans une série de rencontres avec des patrons de sociétés du CAC 40. Sur GDIY, nous recevons habituellement uniquement…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
   },
   {
    "titre": "Business History: How Warren Buffett Found Value No One Else Saw",
