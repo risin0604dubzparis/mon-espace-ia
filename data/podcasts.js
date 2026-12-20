@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-20T17:39:55.892Z",
+ "miseAJour": "2026-12-20T23:27:12.531Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -487,7 +487,7 @@ window.PODCASTS = {
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
-   "titre": "179. La science face aux nouveaux obscurantisme - BARRAU & KLEIN",
+   "titre": "179. La science face aux nouveaux obscurantismes - BARRAU & KLEIN",
    "lien": "https://shows.acast.com/sismique/episodes/6b22d2484164413c504161b9",
    "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6b22d2484164413c504161b9/media.mp3",
    "date": "2026-12-16T18:02:47.000Z",

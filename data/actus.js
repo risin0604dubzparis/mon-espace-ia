@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2026-12-20T17:39:55.892Z",
+ "miseAJour": "2026-12-20T23:27:12.531Z",
  "articles": [
+  {
+   "titre": "‘Dune’ director says ‘there’s no AI in the film’",
+   "lien": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "date": "2026-12-20T21:48:42.000Z",
+   "resume": "\"If it replaces human creativity, then there's a problem.\"",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "US Senate passes new chip export controls",
+   "lien": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "date": "2026-12-20T21:05:06.000Z",
+   "resume": "The House could take up the bill on Monday.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
+   "date": "2026-12-20T18:12:57.000Z",
+   "resume": "Anthropic ralentit la progression des capacités de Claude en matière de conception et d'optimisation des grands modèles de langage. À partir du prochain Claude Opus, le fournisseur bloquera également certaines requêtes…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
   {
    "titre": "Timothée Chalamet closes SNL with a plea for AI guardrails",
    "lien": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -16,6 +40,14 @@ window.ACTUS = {
    "resume": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
    "source": "TechCrunch",
    "zone": "International"
+  },
+  {
+   "titre": "Vikings bodybuildés, thérapeute hongroise devenue star de la musique... Comment l'IA séduit de plus en plus les auditeurs et cherche sa place dans le processus de création",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/vikings-bodybuildes-therapeute-hongroise-devenue-star-de-la-musique-comment-l-ia-seduit-de-plus-en-plus-les-auditeurs-et-cherche-sa-place-dans-le-processus-de-creation_AV-202612200123.html",
+   "date": "2026-12-20T12:05:58.000Z",
+   "resume": "Si la musique générée par intelligence artificielle reste encore minoritaire sur les plateformes, elle gagne du terrain auprès des auditeurs comme des professionnels. De Suno à Spotify, en passant par les grandes…",
+   "source": "BFM Tech",
+   "zone": "France"
   },
   {
    "titre": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -354,27 +386,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "lien": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "date": "2026-12-17T22:16:36.000Z",
-   "resume": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Congress found a guy they’re madder at than Jensen Huang",
    "lien": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
    "date": "2026-12-17T21:56:23.000Z",
    "resume": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling…",
    "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Mercor acknowledges customers paused projects after security incident",
-   "lien": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "date": "2026-12-17T20:58:38.000Z",
-   "resume": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -578,14 +594,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
-   "date": "2026-12-17T09:45:00.000Z",
-   "resume": "Meta lance deux modèles d'IA dédiés à la génération et à la retouche d'images et de vidéos. Accessibles par API, ils permettent notamment de produire des séquences vidéo sonorisées de 30 secondes et d'automatiser…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Capital-risque : l’IA fait le tri, l’humain garde le pari",
    "lien": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/",
    "date": "2026-12-17T09:00:12.000Z",
@@ -719,14 +727,6 @@ window.ACTUS = {
    "date": "2026-12-16T11:26:17.000Z",
    "resume": "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial…",
    "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "\"On devient des machines soumises aux machines\": une pétition s'oppose au tout-IA et veut que les consommateurs et les usagers des services publics aient la garantie de pouvoir parler à un interlocuteur humain",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/on-devient-des-machines-soumises-aux-machines-une-petition-s-oppose-au-tout-ia-et-veut-que-les-consommateurs-et-les-usagers-des-services-publics-aient-la-garantie-de-pouvoir-parler-a-un-interlocuteur-humain_AD-202612160384.html",
-   "date": "2026-12-16T10:46:10.000Z",
-   "resume": "Alors que l'intelligence artificielle s'immisce dans toujours plus de secteurs, les syndicats des prestataires de services s'unissent pour demander un droit à choisir entre un interlocuteur humain et une IA pour les…",
-   "source": "BFM Tech",
    "zone": "France"
   },
   {
