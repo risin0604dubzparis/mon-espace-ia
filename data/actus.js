@@ -1,6 +1,190 @@
 window.ACTUS = {
- "miseAJour": "2026-12-21T11:36:22.635Z",
+ "miseAJour": "2026-12-21T17:28:22.674Z",
  "articles": [
+  {
+   "titre": "Intelligence artificielle et souveraineté énergétique : pourquoi l'avenir du réseau électrique se joue aussi dans nos foyers",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560633-intelligence-artificielle-et-souverainete-energetique-pourquoi-l-avenir-du-reseau-electrique-se-joue-aussi-dans-nos-foyers/",
+   "date": "2026-12-21T17:20:04.000Z",
+   "resume": "Face à la hausse des besoins en électricité, l'IA et les batteries domestiques pourraient aider à optimiser les réseaux et à renforcer la souveraineté énergétique.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Même si l'IA Act est reporté, laisser un algorithme trier les CV est dangereux",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560657-meme-si-l-ia-act-est-reporte-laisser-un-algorithme-trier-les-cv-est-dangereux/",
+   "date": "2026-12-21T17:00:15.000Z",
+   "resume": "Le report de l'IA Act à décembre 2027 ne change rien : confier le tri des CV à une IA sans maîtriser ses critères engage déjà la responsabilité des recruteurs.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "lien": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "date": "2026-12-21T17:00:00.000Z",
+   "resume": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "lien": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "date": "2026-12-21T16:42:11.000Z",
+   "resume": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Le vibe coding ne tue pas le cahier des charges : il le rend obligatoire",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560643-le-vibe-coding-ne-tue-pas-le-cahier-des-charges-il-le-rend-obligatoire/",
+   "date": "2026-12-21T16:20:04.000Z",
+   "resume": "Faire écrire une application par une IA prend désormais une soirée. Ce qui manque n'est plus le code, mais la description exacte de ce qu'on attend.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "IA en entreprise : tout se joue sur la qualité des données",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560659-ia-en-entreprise-tout-se-joue-sur-la-qualite-des-donnees/",
+   "date": "2026-12-21T16:00:17.000Z",
+   "resume": "Le vrai frein à l'IA n'est pas le modèle mais la maturité des données. L'avenir appartient aux entreprises qui sauront unifier, gouverner et sécuriser leur socle.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Agents autonomes, percée chinoise, chute des prix… La folle année de l'IA en quatre graphiques interactifs",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560621-ce-que-3-millions-de-milliards-de-tokens-revelent-de-l-ia-en-2026/",
+   "date": "2026-12-21T15:43:59.000Z",
+   "resume": "Les agents consomment désormais 81% des tokens d'OpenRouter, la plateforme rachetée par Stripe, et le prix moyen du million de tokens a chuté de 84%. Décryptage des quatre tendances qui devraient se prolonger en 2027.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "900 pages de démonstration et un million de dollars à la clé: OpenAI affirme avoir résolu un nouveau problème mathématique du millénaire",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/900-pages-de-demonstration-et-un-million-de-dollars-a-la-cle-open-ai-affirme-avoir-resolu-un-nouveau-probleme-mathematique-du-millenaire_AV-202612210497.html",
+   "date": "2026-12-21T15:39:00.000Z",
+   "resume": "OpenAI assure avoir démontré la conjecture de Birch et Swinnerton-Dyer, l'un des sept problèmes du millénaire, réputés parmi les plus difficiles des mathématiques. Une preuve de 900 pages, accompagnée d'une vérification…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
+   "date": "2026-12-21T15:37:27.000Z",
+   "resume": "OpenAI lance Voyager, un programme donnant à certaines entreprises et organisations de recherche accès à ses modèles d'IA les plus avancés avant leur éventuelle commercialisation. Les premières expérimentations de…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Former à l'IA ceux qui partent de zéro : un ordre simple plutôt qu'un catalogue d'outils",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560607-former-a-l-ia-ceux-qui-partent-de-zero-un-ordre-simple-plutot-qu-un-catalogue-d-outils/",
+   "date": "2026-12-21T15:20:03.000Z",
+   "resume": "Face à la liste des outils d'IA, un débutant ne sait pas par où commencer. Un parcours en marches vérifiées lui donne des bases qui résistent au changement d'outils.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "lien": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "date": "2026-12-21T15:00:00.000Z",
+   "resume": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "lien": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "date": "2026-12-21T14:52:36.000Z",
+   "resume": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
+   "date": "2026-12-21T14:52:05.000Z",
+   "resume": "La décision d'Anthropic de restreindre les capacités de Claude pour la recherche et l'entraînement des grands modèles de langage suscite de vives réactions dans l'industrie de l'IA. Chercheurs et dirigeants…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Avec Muse Video 2, Meta repousse les limites du réalisme des vidéos générées par IA",
+   "lien": "https://siecledigital.fr/2026/12/21/avec-muse-video-2-meta-repousse-les-limites-du-realisme-des-videos-generees-par-ia/",
+   "date": "2026-12-21T14:51:39.000Z",
+   "resume": "Mark Zuckerberg vient de dévoiler les deux derniers modèles phares de Meta, Muse Video 2 et Muse Image 2. Des nouveautés qui permettent au groupe de repousser les limites du réalisme des vidéos générées par IA. Meta…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "lien": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-21T14:34:10.000Z",
+   "resume": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Bill Gates alerte sur les emplois que l’IA pourrait faire disparaître définitivement",
+   "lien": "https://siecledigital.fr/2026/12/21/bill-gates-alerte-sur-les-emplois-que-lia-pourrait-faire-disparaitre-definitivement/",
+   "date": "2026-12-21T14:31:09.000Z",
+   "resume": "Le cofondateur de Microsoft, Bill Gates, alerte sur les emplois qui risquent de disparaître définitivement à cause de l’IA dans un futur proche. Bill Gates lance un avertissement sur l’impact de l’IA sur le marché de…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Après l'économie de l'attention, l'IA invente l'économie de l'attachement",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560629-apres-l-economie-de-l-attention-l-ia-invente-l-economie-de-l-attachement/",
+   "date": "2026-12-21T14:00:10.000Z",
+   "resume": "Les réseaux sociaux captent notre attention, les IA conversationnelles vont plus loin : elles tissent une véritable relation affective avec nous.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Introducing OpenAI Voyager",
+   "lien": "https://openai.com/index/voyager",
+   "date": "2026-12-21T14:00:00.000Z",
+   "resume": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "Instinct is the first AI agent given access to Amazon listings",
+   "lien": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "date": "2026-12-21T14:00:00.000Z",
+   "resume": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Affaire Nvidia: alors que le Sénat américain durcit sa lutte contre le détournement de puces vers la Chine, l'administration Trump aurait été prévenue du danger en juin et n'aurait rien fait",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/affaire-nvidia-alors-que-le-senat-americain-durcit-sa-lutte-contre-le-detournement-de-puces-vers-la-chine-l-administration-trump-aurait-ete-prevenue-du-danger-en-juin-et-n-aurait-rien-fait_AD-202612210408.html",
+   "date": "2026-12-21T12:57:49.000Z",
+   "resume": "Selon CBS News, des responsables du département d'État à Taïwan ont prévenu l'administration Trump de la contrebande de puces sensibles vers la Chine et du manque d'actions prises par le département du Commerce pour…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Logiciel métier sur mesure : l'IA a fait chuter le coût, pas l'exigence",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560747-logiciel-metier-sur-mesure-l-ia-a-fait-chuter-le-cout-pas-l-exigence/",
+   "date": "2026-12-21T12:40:02.000Z",
+   "resume": "Le logiciel taillé pour son métier était un luxe de grand budget. Avec l'IA générative, le code coûte moins cher : l'occasion de repenser bien plus que l'outil.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "When we look at AI all we see is ourselves",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "date": "2026-12-21T12:00:00.000Z",
+   "resume": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that,…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "\"Extrêmement inquiets\", \"nerveux pour leur futur\": les mannequins et leurs agences craignent d'être bientôt remplacés par l'intelligence artificielle",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/extremement-inquiets-nerveux-pour-leur-futur-les-mannequins-et-leurs-agences-craignent-d-etre-bientot-remplaces-par-l-intelligence-artificielle_AV-202612210355.html",
+   "date": "2026-12-21T11:39:19.000Z",
+   "resume": "Des vêtements aux bijoux, les marques de prêt-à-porter s mettent à silencieusement remplacer les mannequins humains par des équivalents générés grâce à l'intelligence artificielle, sans avertir les consommateurs. Une…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
   {
    "titre": "Agents IA en PME : avant d'automatiser vos processus, cartographiez vos décisions",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560757-agents-ia-en-pme-avant-d-automatiser-vos-processus-cartographiez-vos-decisions/",
@@ -56,6 +240,22 @@ window.ACTUS = {
    "resume": "L’article Mistral, Quonto, Alan… : les 10 actualités qui ont marqué la French Tech en 2026 est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "source": "Maddyness",
    "zone": "France"
+  },
+  {
+   "titre": "GPT-Ada helps physicists make progress on decades-old problems",
+   "lien": "https://openai.com/index/gpt-ada-physics",
+   "date": "2026-12-21T06:00:00.000Z",
+   "resume": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "The next generation of game development",
+   "lien": "https://openai.com/index/next-generation-game-development",
+   "date": "2026-12-21T05:44:00.000Z",
+   "resume": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "source": "OpenAI",
+   "zone": "International"
   },
   {
    "titre": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -194,22 +394,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "lien": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "date": "2026-12-18T22:19:44.000Z",
-   "resume": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "lien": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "date": "2026-12-18T20:48:26.000Z",
-   "resume": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
    "date": "2026-12-18T17:38:02.000Z",
@@ -239,14 +423,6 @@ window.ACTUS = {
    "date": "2026-12-18T16:00:00.000Z",
    "resume": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI adds live video chat to ChatGPT",
-   "lien": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "date": "2026-12-18T16:00:00.000Z",
-   "resume": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -280,14 +456,6 @@ window.ACTUS = {
    "resume": "Alors que l'opposition aux data centers se cristallise en Europe, la ville de Barcelone adopte un moratoire empêchant l'installation de telles infrastructures dans la municipalité catalane. Un encadrement temporaire en…",
    "source": "BFM Tech",
    "zone": "France"
-  },
-  {
-   "titre": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "date": "2026-12-18T13:00:03.000Z",
-   "resume": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
@@ -386,14 +554,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "SpaceX développerait sa propre puce pour l'IA en partenariat avec Broadcom, Elon Musk dément sur X, mais l'idée n'est pas si folle",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/space-x-developperait-sa-propre-puce-pour-l-ia-en-partenariat-avec-broadcom-elon-musk-dement-sur-x-mais-l-idee-n-est-pas-si-folle_AV-202612180029.html",
-   "date": "2026-12-18T06:51:00.000Z",
-   "resume": "Bientôt une puce maison développée avec Broadcom pour SpaceX? C'est ce que rapporte Reuters ce mercredi 16 décembre. Dans un post très avare en détails, publié sur sa plateforme X, Elon Musk a démenti cette information.",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "NVIDIA obtient l’annulation du renvoi du rachat de RUN:AI à Bruxelles",
    "lien": "https://www.frenchweb.fr/breaking-news/nvidia-obtient-l-annulation-du-renvoi-du-rachat-de-run-ai-a-bruxelles/120f5858-8822-4f3d-b2c6-85a4fca39cd3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
    "date": "2026-12-18T05:03:49.000Z",
@@ -402,19 +562,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-   "date": "2026-12-18T02:01:55.000Z",
-   "resume": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Thinking Machines launches its real-time AI model in limited preview",
-   "lien": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "date": "2026-12-18T01:32:25.000Z",
-   "resume": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-   "source": "TechCrunch",
+   "titre": "Market beyond your means",
+   "lien": "https://openai.com/index/market-beyond-your-means",
+   "date": "2026-12-18T00:00:00.000Z",
+   "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -434,14 +586,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Market beyond your means",
-   "lien": "https://openai.com/index/market-beyond-your-means",
-   "date": "2026-12-18T00:00:00.000Z",
-   "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "From better models to faster inference with Etched",
    "lien": "https://openai.com/index/faster-inference-with-etched",
    "date": "2026-12-18T00:00:00.000Z",
@@ -450,26 +594,10 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Congress found a guy they’re madder at than Jensen Huang",
-   "lien": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "date": "2026-12-17T21:56:23.000Z",
-   "resume": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Au-delà de l'engouement pour les humanoïdes : cinq façons dont l'IA physique transformera les ateliers en 2027",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560465-au-dela-de-l-engouement-pour-les-humanoides-cinq-facons-dont-l-ia-physique-transformera-les-ateliers-en-2027/",
    "date": "2026-12-17T17:20:02.000Z",
    "resume": "Si l'intelligence artificielle a fait ses premiers pas dans l'industrie, elle s'imposera en 2027, notamment avec l'IA physique. Cinq prédictions pour l'année.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Marchés publics : la part de l'IA a triplé en trois ans, mais l'achat public apprend encore",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560529-marches-publics-la-part-de-l-ia-a-triple-en-trois-ans-mais-l-achat-public-apprend-encore/",
-   "date": "2026-12-17T17:00:02.000Z",
-   "resume": "59 consultations publiques sur l'IA au BOAMP en 2026, contre 23 en 2023. Mais la commande publique achète d'abord du conseil et de la formation.",
    "source": "Journal du Net",
    "zone": "France"
   },
@@ -498,35 +626,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Agents IA et recrutement : \"Et moi, je garde la main ?\"",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560531-agents-ia-et-recrutement-et-moi-je-garde-la-main/",
-   "date": "2026-12-17T16:20:02.000Z",
-   "resume": "En démo, la première question des recruteurs face à un agent IA n'est ni le prix ni la technique : c'est la peur de perdre la main.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
    "date": "2026-12-17T15:43:58.000Z",
    "resume": "L'éditeur canadien Cohere dévoile North Code, une plateforme de développement logiciel reposant sur des agents IA. Destinée aux grandes entreprises, elle mise sur la maîtrise des données, le choix des modèles et la…",
    "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Automatisation : quand tout est au vert et que plus rien ne part",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560563-automatisation-quand-tout-est-au-vert-et-que-plus-rien-ne-part/",
-   "date": "2026-12-17T15:35:02.000Z",
-   "resume": "Une automatisation peut tourner sans erreur et ne plus rien produire d'utile. Une alerte technique ne suffit pas à repérer cette panne : il faut compter ce qui sort.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "IA agentique : la fin de l'hébergement web tel que nous le connaissons",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560591-ia-agentique-la-fin-de-l-hebergement-web-tel-que-nous-le-connaissons/",
-   "date": "2026-12-17T14:50:02.000Z",
-   "resume": "Face à l'essor du prompt et des assistants IA, les hébergeurs web doivent repenser leur modèle économique. Où sera la valeur demain ?",
-   "source": "Journal du Net",
    "zone": "France"
   },
   {
@@ -554,14 +658,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "IA : arrêtez de payer votre prestataire pour les petites modifications",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560453-ia-arretez-de-payer-votre-prestataire-pour-les-petites-modifications/",
-   "date": "2026-12-17T14:05:02.000Z",
-   "resume": "Avec une IA branchée sur vos outils, les petites retouches de votre site ne justifient plus un prestataire. A condition de poser des règles et de garder la main.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "What artists taught us about creative tools in 2026",
    "lien": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
    "date": "2026-12-17T14:00:00.000Z",
@@ -570,68 +666,12 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
-   "date": "2026-12-17T13:51:55.000Z",
-   "resume": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir et de contrôler différents équipements…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "En 2027, distribuer des licences IA ne suffira plus pour se dire AI-First",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560567-en-2027-distribuer-des-licences-ia-ne-suffira-plus-pour-se-dire-ai-first/",
-   "date": "2026-12-17T13:20:02.000Z",
-   "resume": "Code fiable, agents, nouveaux rôles, mutation du conseil : en 2027, place aux arbitrages concrets plutôt qu'aux annonces.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Ils venaient pour un emploi de plombier, ils se retrouvent dans l'armée: comment un réseau russe a utilisé l'IA Claude pour tromper et enrôler des travailleurs précaires de pays d'Afrique",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ils-venaient-pour-un-emploi-de-plombier-ils-se-retrouvent-dans-l-armee-comment-un-reseau-russe-a-utilise-l-ia-claude-pour-tromper-et-enroler-des-travailleurs-precaires-de-pays-d-afrique_AV-202612170497.html",
-   "date": "2026-12-17T13:02:45.000Z",
-   "resume": "Une prime de 15.000 dollars et un salaire de 2.500, c'est ce que proposait un réseau de recrutement boosté à l'IA pour s'engager dans l'armée russe, à des postes de \"non-combattants\". Anthropic révèle comment ce réseau…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "\"A quelques jours de Noël, une vigilance accrue s'impose\": JouéClub alerte sur des arnaques aux faux jouets, des publicités générées par IA cherchent à tromper les parents",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/a-quelques-jours-de-noel-une-vigilance-accrue-s-impose-joue-club-alerte-sur-des-arnaques-aux-faux-jouets-des-publicites-generees-par-ia-cherchent-a-tromper-les-parents_AD-202612170491.html",
-   "date": "2026-12-17T12:51:06.000Z",
-   "resume": "Face à la recrudescence d'arnaques générées par IA, JouéClub alerte sur des publicités mettant en scène des produits fictifs, à quelques jours de Noël.",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Introducing Claude Conjectures",
    "lien": "https://www.anthropic.com/conjectures",
    "date": "2026-12-17T12:00:00.000Z",
    "resume": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising…",
    "source": "Anthropic",
    "zone": "International"
-  },
-  {
-   "titre": "IA agentique : qui peut autoriser le redémarrage après un incident ?",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560471-ia-agentique-qui-peut-autoriser-le-redemarrage-apres-un-incident/",
-   "date": "2026-12-17T11:50:04.000Z",
-   "resume": "Suspendre un agent d'IA ne prouve ni le retrait de ses droits ni la maîtrise de ses effets. Cinq questions à poser avant toute remise en service.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
-   "date": "2026-12-17T10:49:26.000Z",
-   "resume": "Replit a annoncé le rachat de Cline, éditeur d'un agent de programmation open source utilisé par les développeurs. L'opération doit renforcer ses capacités de déploiement en entreprise, notamment grâce aux technologies…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Les usages de l'IA, grands oubliés des formations",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560595-les-usages-de-l-ia-grands-oublies-des-formations/",
-   "date": "2026-12-17T10:20:02.000Z",
-   "resume": "Les salariés utilisent l'IA, souvent sans le dire, quand les entreprises disent manquer de cas d'usage. Les formations enseignent l'outil en oubliant le travail.",
-   "source": "Journal du Net",
-   "zone": "France"
   },
   {
    "titre": "Capital-risque : l’IA fait le tri, l’humain garde le pari",
@@ -754,35 +794,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "How Deutsche Telekom turns conversation into connection",
-   "lien": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "date": "2026-12-16T00:00:00.000Z",
-   "resume": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "How Brex is testing Daybreak to speed up security reviews",
-   "lien": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "date": "2026-12-16T00:00:00.000Z",
-   "resume": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Lyria 4: Evolving music generation into co-production",
    "lien": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "date": "2026-12-15T18:01:30.000Z",
    "resume": "",
    "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "Dynamic Weird Machine Programming",
-   "lien": "https://openai.com/index/dynamic-weird-machine-programming",
-   "date": "2026-12-15T18:00:00.000Z",
-   "resume": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -834,22 +850,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Perplexity poursuit son ascension et atteint une valorisation de 35 milliards de dollars grâce à une nouvelle levée de fonds",
-   "lien": "https://siecledigital.fr/2026/12/15/perplexity-poursuit-son-ascension-et-atteint-une-valorisation-de-35-milliards-de-dollars-grace-a-une-nouvelle-levee-de-fonds/",
-   "date": "2026-12-15T12:57:07.000Z",
-   "resume": "Sur le marché de l’intelligence artificielle, les actualités concernent souvent OpenAI, Anthropic et même Mistral. Cette fois, c’est Perplexity qui s’offre une levée de fonds avec une valorisation de 35 milliards de…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Une enquête révèle comment Meta s’est procuré des millions de livres pour entraîner son IA",
-   "lien": "https://siecledigital.fr/2026/12/15/une-enquete-revele-comment-meta-sest-procure-des-millions-de-livres-pour-entrainer-son-ia/",
-   "date": "2026-12-15T12:36:47.000Z",
-   "resume": "Une enquête menée par Politico dévoile comment le groupe Meta a utilisé des montagnes de livres pour entraîner son IA. Baptisé Vellum, ce projet repose sur la numérisation à grande échelle d’ouvrages. Scanner des…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
    "titre": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
    "lien": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "date": "2026-12-15T12:00:00.000Z",
@@ -895,14 +895,6 @@ window.ACTUS = {
    "date": "2026-12-15T04:59:05.000Z",
    "resume": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
    "source": "FrenchWeb",
-   "zone": "France"
-  },
-  {
-   "titre": "Accusé d’être à la traîne dans la course à l’IA, Apple défend sa stratégie et les progrès de Siri",
-   "lien": "https://siecledigital.fr/2026/12/14/accuse-detre-a-la-traine-dans-la-course-a-lia-apple-defend-sa-strategie-et-les-progres-de-siri/",
-   "date": "2026-12-14T14:59:25.000Z",
-   "resume": "Pour retrouver des informations sur son téléphone, John Ternus, le PDG d’Apple, n’hésite pas à utiliser Siri pour obtenir de l’aide. Cet assistant a notamment pu lui expliquer la marche à suivre pour allumer une machine…",
-   "source": "Siècle Digital",
    "zone": "France"
   },
   {

@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-21T11:36:22.635Z",
+ "miseAJour": "2026-12-21T17:28:22.674Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "SpaceX vs LeCun : qui a raison sur l'IA spatiale ?",
+   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/spacex-vs-lecun-qui-a-raison-sur-l-ia-spatiale",
+   "audio": "https://audio.ausha.co/E0NzkHzJ8Zpa.mp3?t=1797847069",
+   "date": "2026-12-21T17:00:00.000Z",
+   "duree": "41 min",
+   "resume": "SpaceX ambitionne de déployer jusqu’à un million de satellites pour héberger des data centers dans l’espace. Yann LeCun juge le projet irréaliste, Elon Musk réplique et le débat s’enflamme. Derrière cette guerre d’ego se cache un véritable pari industriel :…",
+   "podcast": "Silicon Carne",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 505,
+   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
+  },
+  {
+   "titre": "Pourquoi le Bitcoin a connu une année noire",
+   "lien": "https://shows.acast.com/la-story/episodes/pourquoi-le-bitcoin-a-connu-une-annee-noire",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b293c3ab6eab462d16ff292/media.mp3",
+   "date": "2026-12-21T15:50:00.000Z",
+   "duree": "25 min",
+   "resume": "L’année a été historiquement compliquée pour le Bitcoin. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et Samir Touzani, journaliste au service marchés, décryptent les variations qu’a connue la cryptomonnaie cette année. Lire aussi : «…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "Nilay Patel on Bill Gates, Elon Musk, and AI",
    "lien": "",
@@ -539,19 +565,6 @@ window.PODCASTS = {
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
-   "titre": "Comment TF1 et M6 préparent leur union pour faire face aux géants du streaming",
-   "lien": "https://shows.acast.com/la-story/episodes/comment-tf1-et-m6-preparent-leur-union-pour-faire-face-aux-g",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b22a0f7d39d3f9424da4601/media.mp3",
-   "date": "2026-12-16T15:50:00.000Z",
-   "duree": "25 min",
-   "resume": "Quatre ans après un premier échec, TF1 et M6 négocient à nouveau. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay reçoit Fabio Benedetti et Florent Vairet pour décrypter ce projet de fusion, dans un contexte de concurrence accrue. Vous…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "The Next Big Shift in How We Use AI",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Next-Big-Shift-in-How-We-Use-AI-e3uar34",
    "audio": "https://anchor.fm/s/f7cac464/podcast/play/131476004/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439513550-44100-2-94d3df506226e.mp3",
@@ -706,19 +719,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "L’AFTER : La French Tech humiliée, l’Europe à la traîne, la Chine domine la robotique !",
-   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/l-after-la-french-tech-humiliee-l-europe-a-la-traine-la-chine-domine-la-robotique",
-   "audio": "https://audio.ausha.co/gkNpMtKD0ZRY.mp3?t=1797010171",
-   "date": "2026-12-11T18:00:00.000Z",
-   "duree": "2 h 04",
-   "resume": "« France is irrelevant. » Anduril, Palantir et Stripe bousculent la French Tech. Au-delà du French bashing, pourquoi la France peine-t-elle à faire émerger des champions mondiaux ? Dans cet After, on débat du décrochage technologique français et des batailles…",
-   "podcast": "Silicon Carne",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 505,
-   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
    "titre": "Microsoft’s AI Warning, Trump’s Ukraine Threat, and Guest Zohran Mamdani",
