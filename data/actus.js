@@ -1,6 +1,102 @@
 window.ACTUS = {
- "miseAJour": "2026-12-21T17:28:22.674Z",
+ "miseAJour": "2026-12-21T23:23:49.301Z",
  "articles": [
+  {
+   "titre": "Nvidia scandal propels Congress to crack down on chip exports",
+   "lien": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "date": "2026-12-21T23:05:26.000Z",
+   "resume": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "lien": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "date": "2026-12-21T21:55:48.000Z",
+   "resume": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "lien": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "date": "2026-12-21T21:35:40.000Z",
+   "resume": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "lien": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "date": "2026-12-21T20:14:47.000Z",
+   "resume": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "lien": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "date": "2026-12-21T19:30:00.000Z",
+   "resume": "Pricing will remain the same for both models.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Anthropic debuts new models with controversial restrictions on AI research",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "date": "2026-12-21T19:00:00.000Z",
+   "resume": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Another AI employee leaves Google over frontier pacing concerns",
+   "lien": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "date": "2026-12-21T18:13:37.000Z",
+   "resume": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming…",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "lien": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "date": "2026-12-21T18:05:35.000Z",
+   "resume": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Renforcer la résilience des chaînes d'approvisionnement grâce à la technologie : les enseignements de l'industrie de la mode",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560623-renforcer-la-resilience-des-chaines-d-approvisionnement-grace-a-la-technologie-les-enseignements-de-l-industrie-de-la-mode/",
+   "date": "2026-12-21T18:00:13.000Z",
+   "resume": "Face à la volatilité du commerce mondial, la mode montre la voie : données, IA et traçabilité font de la résilience des chaînes d'approvisionnement un atout.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "\"Un Tchernobyl de l’IA\": un chercheur de Google DeepMind appelle à ralentir la course aux modèles toujours plus puissants, il quitte le géant américain pour \"gagner du temps pour l'humanité\"",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/un-tchernobyl-de-l-ia-un-chercheur-de-google-deep-mind-appelle-a-ralentir-la-course-aux-modeles-toujours-plus-puissants-il-quitte-le-geant-americain-pour-gagner-du-temps-pour-l-humanite_AV-202612210581.html",
+   "date": "2026-12-21T17:47:06.000Z",
+   "resume": "Neel Nanda a annoncé son départ de Google DeepMind après trois années passées à superviser l'étude du fonctionnement interne des modèles d'IA. En cause, une course au développement qu’il juge dangereuse, alors que les…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Proton takes on Google Translate with a privacy-focused translation service",
+   "lien": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "date": "2026-12-21T17:42:29.000Z",
+   "resume": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "La nouvelle économie de la production locale",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560665-la-nouvelle-economie-de-la-production-locale/",
+   "date": "2026-12-21T17:40:02.000Z",
+   "resume": "IA, automatisation et robotique amènent les industriels à repenser la place de la localisation dans leurs stratégies de production.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
   {
    "titre": "Intelligence artificielle et souveraineté énergétique : pourquoi l'avenir du réseau électrique se joue aussi dans nos foyers",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560633-intelligence-artificielle-et-souverainete-energetique-pourquoi-l-avenir-du-reseau-electrique-se-joue-aussi-dans-nos-foyers/",
@@ -18,15 +114,15 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "titre": "Earendil releases Pi Roam, an open source agentic operating system",
    "lien": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
    "date": "2026-12-21T17:00:00.000Z",
-   "resume": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+   "resume": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
    "source": "TechCrunch",
    "zone": "International"
   },
   {
-   "titre": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "titre": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
    "lien": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
    "date": "2026-12-21T16:42:11.000Z",
    "resume": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
@@ -48,6 +144,14 @@ window.ACTUS = {
    "resume": "Le vrai frein à l'IA n'est pas le modèle mais la maturité des données. L'avenir appartient aux entreprises qui sauront unifier, gouverner et sécuriser leur socle.",
    "source": "Journal du Net",
    "zone": "France"
+  },
+  {
+   "titre": "70 of our most helpful tips and prompts of 2026",
+   "lien": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "date": "2026-12-21T16:00:00.000Z",
+   "resume": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "source": "Google (IA & Gemini)",
+   "zone": "International"
   },
   {
    "titre": "Agents autonomes, percée chinoise, chute des prix… La folle année de l'IA en quatre graphiques interactifs",
@@ -93,7 +197,7 @@ window.ACTUS = {
    "titre": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
    "lien": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
    "date": "2026-12-21T14:52:36.000Z",
-   "resume": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+   "resume": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -114,7 +218,7 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "titre": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
    "lien": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
    "date": "2026-12-21T14:34:10.000Z",
    "resume": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
@@ -168,6 +272,30 @@ window.ACTUS = {
    "resume": "Le logiciel taillé pour son métier était un luxe de grand budget. Avec l'IA générative, le code coûte moins cher : l'occasion de repenser bien plus que l'outil.",
    "source": "Journal du Net",
    "zone": "France"
+  },
+  {
+   "titre": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "lien": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21T12:00:00.000Z",
+   "resume": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday…",
+   "source": "Anthropic",
+   "zone": "International"
+  },
+  {
+   "titre": "Sharing our current approach to aligning Claude",
+   "lien": "https://www.anthropic.com/research/aligning-claude",
+   "date": "2026-12-21T12:00:00.000Z",
+   "resume": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+   "source": "Anthropic",
+   "zone": "International"
+  },
+  {
+   "titre": "Updating Claude’s constitution",
+   "lien": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-21T12:00:00.000Z",
+   "resume": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "source": "Anthropic",
+   "zone": "International"
   },
   {
    "titre": "When we look at AI all we see is ourselves",
@@ -274,19 +402,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "‘Dune’ director says ‘there’s no AI in the film’",
-   "lien": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "date": "2026-12-20T21:48:42.000Z",
-   "resume": "\"If it replaces human creativity, then there's a problem.\"",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "US Senate passes new chip export controls",
-   "lien": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "date": "2026-12-20T21:05:06.000Z",
-   "resume": "The House could take up the bill on Monday.",
-   "source": "TechCrunch",
+   "titre": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "lien": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21T00:00:00.000Z",
+   "resume": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -296,22 +416,6 @@ window.ACTUS = {
    "resume": "Anthropic ralentit la progression des capacités de Claude en matière de conception et d'optimisation des grands modèles de langage. À partir du prochain Claude Opus, le fournisseur bloquera également certaines requêtes…",
    "source": "Le Monde Informatique",
    "zone": "France"
-  },
-  {
-   "titre": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "lien": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "date": "2026-12-20T17:26:34.000Z",
-   "resume": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "lien": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "date": "2026-12-20T16:10:00.000Z",
-   "resume": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "Vikings bodybuildés, thérapeute hongroise devenue star de la musique... Comment l'IA séduit de plus en plus les auditeurs et cherche sa place dans le processus de création",
@@ -327,22 +431,6 @@ window.ACTUS = {
    "date": "2026-12-20T11:59:15.000Z",
    "resume": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of…",
    "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "lien": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "date": "2026-12-19T20:43:28.000Z",
-   "resume": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "lien": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "date": "2026-12-19T20:05:57.000Z",
-   "resume": "Anthropic said, \"We expect this approach to be unpopular.\"",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -366,30 +454,6 @@ window.ACTUS = {
    "lien": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
    "date": "2026-12-19T13:00:00.000Z",
    "resume": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "lien": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "date": "2026-12-18T23:43:27.000Z",
-   "resume": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "ChatGPT’s Skydive voice control is now on Windows",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "date": "2026-12-18T23:04:08.000Z",
-   "resume": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "lien": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "date": "2026-12-18T22:37:33.000Z",
-   "resume": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
    "source": "The Verge",
    "zone": "International"
   },
@@ -498,22 +562,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Alors que la contrebande de composants Nvidia est au centre de l'attention du Sénat américain, un vol présumé d’une centaine de puces par des employés secoue une filiale de Foxconn à Taïwan",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/alors-que-la-contrebande-de-composants-nvidia-est-au-centre-de-l-attention-du-senat-americain-un-vol-presume-d-une-centaine-de-puces-par-des-employes-secoue-une-filiale-de-foxconn-a-taiwan_AD-202612180310.html",
-   "date": "2026-12-18T08:36:54.000Z",
-   "resume": "Près d'une centaine de puces du fabricant américain Nvidia auraient été dérobées dans les locaux d'une filiale taïwanaise de Foxconn avant d'être acheminées vers Hong Kong et la Chine continentale. Les autorités…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Mistral AI dévoile deux modèles d'intelligence artificielle à poids ouverts avec Nvidia",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560651-mistral-ai-devoile-deux-modeles-d-intelligence-artificielle-a-poids-ouverts-avec-nvidia/",
-   "date": "2026-12-18T08:33:00.000Z",
-   "resume": "Mistral Nano 5, l'un des deux modèles à poids ouverts, peut fonctionner sur un seul processeur graphique. La société française participe à la coalition Nemotron lancée par Nvidia.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
    "date": "2026-12-18T08:30:00.000Z",
@@ -570,14 +618,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "lien": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "date": "2026-12-18T00:00:00.000Z",
-   "resume": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
    "lien": "https://openai.com/business/customer-stories/qodo",
    "date": "2026-12-18T00:00:00.000Z",
@@ -594,12 +634,12 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Au-delà de l'engouement pour les humanoïdes : cinq façons dont l'IA physique transformera les ateliers en 2027",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560465-au-dela-de-l-engouement-pour-les-humanoides-cinq-facons-dont-l-ia-physique-transformera-les-ateliers-en-2027/",
-   "date": "2026-12-17T17:20:02.000Z",
-   "resume": "Si l'intelligence artificielle a fait ses premiers pas dans l'industrie, elle s'imposera en 2027, notamment avec l'IA physique. Cinq prédictions pour l'année.",
-   "source": "Journal du Net",
-   "zone": "France"
+   "titre": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "lien": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "date": "2026-12-18T00:00:00.000Z",
+   "resume": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "source": "OpenAI",
+   "zone": "International"
   },
   {
    "titre": "Global post-election report",
@@ -696,14 +736,6 @@ window.ACTUS = {
    "resume": "L’article 66 % des salariés qui utilisent l’IA disent s’y être déjà fiés sans vérifier. Votre taux d’adoption ne le montre pas. est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "source": "Maddyness",
    "zone": "France"
-  },
-  {
-   "titre": "PerfectTed is making AI everyone’s advantage",
-   "lien": "https://openai.com/business/customer-stories/perfectted",
-   "date": "2026-12-17T00:00:00.000Z",
-   "resume": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "source": "OpenAI",
-   "zone": "International"
   },
   {
    "titre": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -1002,14 +1034,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Search Live adds new visual responses for your voice conversations.",
-   "lien": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "date": "2026-12-10T17:00:00.000Z",
-   "resume": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-   "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
    "titre": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "lien": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "date": "2026-12-10T13:59:25.000Z",
@@ -1021,7 +1045,7 @@ window.ACTUS = {
    "titre": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
    "lien": "https://www.anthropic.com/news/risk-report-updates",
    "date": "2026-12-10T12:00:00.000Z",
-   "resume": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+   "resume": "",
    "source": "Anthropic",
    "zone": "International"
   },
@@ -1058,14 +1082,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Measuring model capabilities for pacing the frontier",
-   "lien": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "date": "2026-12-04T12:00:00.000Z",
-   "resume": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
-   "source": "Anthropic",
-   "zone": "International"
-  },
-  {
    "titre": "Joint statement on transition to post-quantum cryptography",
    "lien": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
    "date": "2026-12-02T12:00:00.000Z",
@@ -1093,22 +1109,6 @@ window.ACTUS = {
    "titre": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
    "lien": "https://www.anthropic.com/news/ipo-close",
    "date": "2026-11-20T12:00:00.000Z",
-   "resume": "",
-   "source": "Anthropic",
-   "zone": "International"
-  },
-  {
-   "titre": "Anthropic prices initial public offering",
-   "lien": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "date": "2026-11-18T12:00:00.000Z",
-   "resume": "",
-   "source": "Anthropic",
-   "zone": "International"
-  },
-  {
-   "titre": "Anthropic launches roadshow for proposed initial public offering",
-   "lien": "https://www.anthropic.com/news/roadshow-launch",
-   "date": "2026-11-10T12:00:00.000Z",
    "resume": "",
    "source": "Anthropic",
    "zone": "International"

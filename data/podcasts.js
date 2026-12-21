@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-21T17:28:22.674Z",
+ "miseAJour": "2026-12-21T23:23:49.301Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131933353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440134147-44100-2-419477ce0a01e.mp3",
+   "date": "2026-12-21T19:19:24.000Z",
+   "duree": "31 min",
+   "resume": "Anthropic has sparked outrage by announcing new restrictions on Claude's ability to conduct AI research while exempting its own internal models. As calls to boycott Claude spread, NLW examines Anthropic's fears of an uncontrolled intelligence explosion,…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "SpaceX vs LeCun : qui a raison sur l'IA spatiale ?",
    "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/spacex-vs-lecun-qui-a-raison-sur-l-ia-spatiale",
@@ -563,19 +576,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "The Next Big Shift in How We Use AI",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Next-Big-Shift-in-How-We-Use-AI-e3uar34",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131476004/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439513550-44100-2-94d3df506226e.mp3",
-   "date": "2026-12-15T21:16:31.000Z",
-   "duree": "28 min",
-   "resume": "OpenAI’s new Skydive has some early users declaring that we finally have Jarvis. Others are convinced that most people will never use it. NLW explores the debate and what it reveals about the rapidly evolving relationship between humans and AI agents. In the…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "10 millions de dollars pour des emails : la guerre des données a commencé !",
