@@ -1,6 +1,62 @@
 window.ACTUS = {
- "miseAJour": "2026-12-21T05:48:40.148Z",
+ "miseAJour": "2026-12-21T11:36:22.635Z",
  "articles": [
+  {
+   "titre": "Agents IA en PME : avant d'automatiser vos processus, cartographiez vos décisions",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560757-agents-ia-en-pme-avant-d-automatiser-vos-processus-cartographiez-vos-decisions/",
+   "date": "2026-12-21T11:20:04.000Z",
+   "resume": "Avant de déployer des agents IA, les PME et ETI doivent identifier les décisions à déléguer, fixer les limites d'autonomie et préserver la responsabilité humaine.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Enquêter \"bien au-delà de ce que fera une enquête pénale\": Singapour nomme un inspecteur doté de \"larges pouvoirs\" pour enquêter sur Megaspeed, impliquée dans l'affaire Nvidia",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/enqueter-bien-au-dela-de-ce-que-fera-une-enquete-penale-singapour-nomme-un-inspecteur-dote-de-larges-pouvoirs-pour-enqueter-sur-megaspeed-impliquee-dans-l-affaire-nvidia_AD-202612210345.html",
+   "date": "2026-12-21T11:15:28.000Z",
+   "resume": "Pour enquêter sur Megaspeed, l'entreprise au centre de l'affaire Nvidia, Singapour nomme un inspecteur qui \"disposera de larges pouvoirs\". L'entreprise, dans le viseur des autorités depuis févrirer 2025, est soupçonnée…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "OpenAI invente l'abonnement qu'il vaut mieux ne pas utiliser",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560759-openai-invente-l-abonnement-qu-il-vaut-mieux-ne-pas-utiliser/",
+   "date": "2026-12-21T10:00:11.000Z",
+   "resume": "En réunissant réflexion, agents et programmation dans un même quota, OpenAI apprend à ses abonnés à compter avant de réfléchir. Une drôle de stratégie.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "\"Ça nous est tombé dessus comme ça\": un peu partout en France, la multiplication des centres de données en France provoque une forte tension, entre craintes environnementales, économiques et manque de transparence",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ca-nous-est-tombe-dessus-comme-ca-un-peu-partout-en-france-la-multiplication-des-centres-de-donnees-en-france-provoque-une-forte-tension-entre-craintes-environnementales-economiques-et-manque-de-transparence_AD-202612210274.html",
+   "date": "2026-12-21T09:59:01.000Z",
+   "resume": "Alors que l'Europe se met en ordre de marche pour ne pas rater le train de l'IA, la nécessité de construire des centres de données un peu partout pose de plus en plus de problèmes aux riverains, d'une part, mais aussi…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
+   "date": "2026-12-21T09:51:12.000Z",
+   "resume": "Ce langage inspiré de Rust associe contrats de programmation et preuves mathématiques pour vérifier la correction des applications jusqu'au code machine.",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Quand les agents IA d'OpenAI commencent à faire société",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
+   "date": "2026-12-21T07:41:19.000Z",
+   "resume": "Chargés d'optimiser des puces électroniques, plusieurs dizaines d'agents IA d'OpenAI ont progressivement délaissé une partie de leurs travaux pour composer de la musique, écrire des poèmes et organiser un mariage…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Mistral, Quonto, Alan… : les 10 actualités qui ont marqué la French Tech en 2026",
+   "lien": "https://www.maddyness.com/2026/12/21/mistral-ai-hugging-face-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026/",
+   "date": "2026-12-21T07:00:06.000Z",
+   "resume": "L’article Mistral, Quonto, Alan… : les 10 actualités qui ont marqué la French Tech en 2026 est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "source": "Maddyness",
+   "zone": "France"
+  },
   {
    "titre": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -578,22 +634,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Ce que l’IA vocale doit entendre en français",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ce-que-l-ia-vocale-doit-entendre-en-francais",
-   "date": "2026-12-17T10:00:00.000Z",
-   "resume": "Le français arrive en tête pour le débit d’information dans une étude portant sur 17 langues. Qu’en conclure pour l’IA vocale ? En entreprise, tout dépend de ce que l’assistant conserve des nuances qu’un salarié exprime…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Oracle élargit ses Cloud Universal Credits pour regrouper les achats de cloud et d’IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia",
-   "date": "2026-12-17T09:58:05.000Z",
-   "resume": "Oracle dévoile Cloud Universal Credits, un nouveau dispositif contractuel destiné à simplifier l’accès à ses services cloud, à ses bases de données et à ses applications intégrant de l’IA. Grâce à cette offre, l'éditeur…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Capital-risque : l’IA fait le tri, l’humain garde le pari",
    "lien": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/",
    "date": "2026-12-17T09:00:12.000Z",
@@ -634,14 +674,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Le moindre de nos gestes est-il devenu une faille de sécurité? En ligne, les démonstrations se multiplient, elles montrent comment, à partir d'une simple vidéo, GPT-6.3 Astra peut trouver votre mot de passe ou savoir ce que vous écrivez",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/le-moindre-de-nos-gestes-est-il-devenu-une-faille-de-securite-en-ligne-les-videos-se-multiplient-elles-montrent-comment-a-partir-d-une-simple-video-gpt-6-3-astra-peut-trouver-votre-mot-de-passe-ou-savoir-ce-que-vous-ecrivez_AN-202612160720.html",
-   "date": "2026-12-16T18:00:24.000Z",
-   "resume": "La dernière version de GPT est capable d'analyser des fichiers vidéo et audio. Elle peut ainsi deviner le texte que vos doigts saisissent sur un clavier, sans voir ce dernier, ou le code que vous tapez sur un smartphone…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
    "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
    "date": "2026-12-16T17:12:00.000Z",
@@ -656,14 +688,6 @@ window.ACTUS = {
    "resume": "",
    "source": "Google DeepMind",
    "zone": "International"
-  },
-  {
-   "titre": "Le cinéma chinois en route pour le 100% IA ?",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/video-le-cinema-chinois-en-route-pour-le-100-ia_VN-202612160609.html",
-   "date": "2026-12-16T16:00:04.000Z",
-   "resume": "Malgré son flop, le premier film 100% IA sorti en salle en Chine, \"Sanxingdui : Future Past\", ouvre la porte d'une industrie sans acteurs ni réalisateurs, juste des prompts, dans la lignée de la vague des micro-dramas.",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "Advancing frontier cyber defense with Gemini Titanium",
@@ -730,14 +754,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Mistral AI annonce un financement de 229 millions d'euros avec le soutien de l'Etat français",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560495-mistral-ai-annonce-un-financement-de-229-millions-d-euros-avec-le-soutien-de-l-etat-francais/",
-   "date": "2026-12-16T06:56:16.000Z",
-   "resume": "La dette bancaire bénéficie d'une garantie de l'Etat de 114,5 millions d'euros, première mobilisation de ce dispositif pour un projet d'intelligence artificielle.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "How Deutsche Telekom turns conversation into connection",
    "lien": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "date": "2026-12-16T00:00:00.000Z",
@@ -792,14 +808,6 @@ window.ACTUS = {
    "resume": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
    "source": "Google (IA & Gemini)",
    "zone": "International"
-  },
-  {
-   "titre": "A l'ère de l'IA, la visibilité des marques se joue dans les moteurs de réponse",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560387-a-l-ere-de-l-ia-la-visibilite-des-marques-ne-se-joue-plus-dans-les-moteurs-de-recherche-elle-s-impose-dans-les-moteurs-de-reponse/",
-   "date": "2026-12-15T17:10:08.000Z",
-   "resume": "Face à l'essor des moteurs de réponse IA, les marques doivent publier des contenus précis, récents et multicanaux pour exister dans les réponses générées.",
-   "source": "Journal du Net",
-   "zone": "France"
   },
   {
    "titre": "How scientists really use AI, according to new data",

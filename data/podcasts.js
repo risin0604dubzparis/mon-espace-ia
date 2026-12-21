@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-21T05:48:40.148Z",
+ "miseAJour": "2026-12-21T11:36:22.635Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Nilay Patel on Bill Gates, Elon Musk, and AI",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1923474743.mp3",
+   "date": "2026-12-21T10:00:00.000Z",
+   "duree": "58 min",
+   "resume": "For our last episode of 2026, producers Greg Ott and Nick Statt put Nilay in the guest seat to answer your emails and comments. We cover what it's like to get scolded by Bill Gates, whether intelligence is about to get cheap, what X is doing to the AI…",
+   "podcast": "Decoder",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 3175,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Purely Elizabeth: Elizabeth Stein. How Homemade Granola Became a $300M/Year Brand",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4598258311.mp3",
+   "date": "2026-12-21T08:10:00.000Z",
+   "duree": "1 h 24",
+   "resume": "Elizabeth Stein brought homemade blueberry muffins to a triathlon, hoping to win clients for her nutrition practice. The muffins got far more attention than her counseling. So she turned them into a baking mix and in 2009, launched Purely Elizabeth from her…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
   {
    "titre": "12 Ways Real People Are Using AI",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
@@ -487,12 +513,12 @@ window.PODCASTS = {
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
-   "titre": "179. La science face aux nouveaux obscurantismes - BARRAU & KLEIN",
+   "titre": "179. La science peut-elle nous guider ? - BARRAU & KLEIN",
    "lien": "https://shows.acast.com/sismique/episodes/6b22d2484164413c504161b9",
    "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6b22d2484164413c504161b9/media.mp3",
    "date": "2026-12-16T18:02:47.000Z",
    "duree": "1 h 19",
-   "resume": "Une table ronde en public sur la vérité, le doute et ce que la science peut, ou ne peut pas, pour nos sociétés. 👉 Découvrez l'offre FairPhone + Commown : https://shorturl.at/c5c37 Que vaut encore une vérité scientifique quand chacun se sent libre de choisir…",
+   "resume": "Une table ronde en public sur la vérité, le doute et ce que la science peut, ou ne peut pas, pour nos sociétés (titre de la table ronde : la science face aux nouveaux obscurantismes) 👉 Découvrez l'offre FairPhone + Commown : https://shorturl.at/c5c37 Que…",
    "podcast": "Sismique",
    "zone": "France",
    "categorie": "Tech & société",
@@ -721,19 +747,6 @@ window.PODCASTS = {
    "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
   },
   {
-   "titre": "Meet the man who designed Anthropic’s wild corporate structure",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5098820588.mp3",
-   "date": "2026-12-10T14:43:00.000Z",
-   "duree": "1 h 05",
-   "resume": "My guest today is Noah Feldman, a Harvard constitutional law professor who designed two of the most unusual corporate governance experiments in tech: Facebook's Oversight Board and Anthropic's Long-Term Benefit Trust. Now that Anthropic is public, and in the…",
-   "podcast": "Decoder",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 3175,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
    "titre": "How Calendly built a $3 billion business on its own terms",
    "lien": "",
    "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/eb22d299-8e10-4ad4-ae83-af672d4c98ce.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
@@ -901,19 +914,6 @@ window.PODCASTS = {
    "categorie": "IA & business",
    "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
-  },
-  {
-   "titre": "Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8553671103.mp3",
-   "date": "2026-12-03T05:00:00.000Z",
-   "duree": "1 h 00",
-   "resume": "Kathleen King began selling homemade cookies at her family’s Long Island farm stand when she was 11. She went on to open her own bakery and supply gourmet shops in Manhattan. After nearly twenty years, she brought in two partners, hoping to grow the business…",
-   "podcast": "How I Built This",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 29748,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Anthropic Galactic - RDV Tech",
