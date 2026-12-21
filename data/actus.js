@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-20T23:27:12.531Z",
+ "miseAJour": "2026-12-21T05:48:40.148Z",
  "articles": [
+  {
+   "titre": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "date": "2026-12-21T02:03:04.000Z",
+   "resume": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "lien": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "date": "2026-12-21T01:00:00.000Z",
+   "resume": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "‘Dune’ director says ‘there’s no AI in the film’",
    "lien": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -346,14 +362,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "lien": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-   "date": "2026-12-18T01:02:00.000Z",
-   "resume": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "lien": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "date": "2026-12-18T00:00:00.000Z",
@@ -390,14 +398,6 @@ window.ACTUS = {
    "lien": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
    "date": "2026-12-17T21:56:23.000Z",
    "resume": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "date": "2026-12-17T18:53:08.000Z",
-   "resume": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
    "source": "The Verge",
    "zone": "International"
   },
