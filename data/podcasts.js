@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-22T05:37:36.846Z",
+ "miseAJour": "2026-12-22T11:29:29.295Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,58 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "The Case for Federal AI Regulation, Big Tech’s Likeability Gap, and Eldercare Struggles",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1649918697.mp3",
+   "date": "2026-12-22T11:00:00.000Z",
+   "duree": "37 min",
+   "resume": "It’s Pivot’s end-of-year listener mailbag! Kara and Scott tackle a blunt question: Why are so many successful people assholes? Then, they discuss what CEOs could learn from Warren Buffett, and whether Big Tech needs its own federal regulator. Plus, how to…",
+   "podcast": "Pivot",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 9145,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "AI lessons of 2026, from Uber, IBM, and more",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/e494e517-2ba6-4e30-bf9f-f3be4d55c5a5.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-22T10:00:00.000Z",
+   "duree": "24 min",
+   "resume": "If AI companies are worth trillions, where does all the money come from? As 2026 winds down, Bob Safian looks back at the AI moments that stuck, starting with Uber COO Andrew Macdonald's candid admissions about AI costs and IBM CEO Arvind Krishna's warning…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
+  {
+   "titre": "Spécial – Le projet IA « DejaBeja » – RDV Tech",
+   "lien": "https://frenchspin.fr/2026/12/special-le-projet-ia-dejabeja-rdv-tech/",
+   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b202502421133bd587acb82/media.mp3",
+   "date": "2026-12-22T09:00:00.000Z",
+   "duree": "1 h 10",
+   "resume": "Au programme: On vous raconte comment a été conçu le site web « DejaBeja », une sorte de wiki de mes émissions imaginé par Valentin (et ses amies IA bien sûr). Infos: Animé par Patrick Beja ( Bluesky ) et Valentin Manès (@Jiliac) Produit par Patrick Beja (…",
+   "podcast": "Le RDV Tech",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 171,
+   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
+  },
+  {
+   "titre": "🤖 « OK, je suis cuit » : le cofondateur de lemlist ne code plus, avec Vianney Lecroart",
+   "lien": "https://www.youtube.com/watch?v=RjdOMxFkkBw",
+   "audio": "https://sphinx.acast.com/p/open/s/64d7fb0db4d0da0010a2f09d/e/6b29d364b4c7c9720163660e/media.mp3",
+   "date": "2026-12-22T08:00:00.000Z",
+   "duree": "58 min",
+   "resume": "🤖 « OK, je suis cuit. » Le jour où le cofondateur de lemlist a arrêté de coder. Vianney Lecroart programme depuis qu'il a 8 ans. Il a fait du jeu vidéo, il est passé par eFounders, puis il a cofondé lemlist, dont il a été le CTO. Il se voit comme un artisan…",
+   "podcast": "Comptoir IA",
+   "zone": "France",
+   "categorie": "IA & business",
+   "avis": 130,
+   "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
+  },
   {
    "titre": "#59 Moi, Jean-Noël Chaintreuil, président : je préparerais les Français à déjouer la désinformation à l’ère de l’IA",
    "lien": "https://shows.acast.com/ia-encore-du-taf/episodes/moi-jean-noel-chaintreuil-president-je-formerais-les-francai",
@@ -760,19 +812,6 @@ window.PODCASTS = {
    "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
   },
   {
-   "titre": "How Calendly built a $3 billion business on its own terms",
-   "lien": "",
-   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/eb22d299-8e10-4ad4-ae83-af672d4c98ce.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-12-10T10:00:00.000Z",
-   "duree": "34 min",
-   "resume": "Tope Awotona is the founder and CEO of Calendly, the company that transformed the way people schedule meetings. He talks with host Jeff Berman about betting his savings on an idea, building a business without a traditional Silicon Valley playbook, and finding…",
-   "podcast": "Masters of Scale",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 3959,
-   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
-  },
-  {
    "titre": "Lady Gaga & Atom Factory: Troy Carter. How a Down-and-Out Manager Built a Global Superstar (2017)",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5177502671.mp3",
@@ -901,19 +940,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 5697,
    "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg"
-  },
-  {
-   "titre": "Jensen Huang’s Congressional Grilling, Big Tech’s Encryption Warning, and Warren Buffett’s Legacy",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6926452190.mp3",
-   "date": "2026-12-04T11:00:00.000Z",
-   "duree": "1 h 16",
-   "resume": "Kara and Scott break down Jensen Huang’s testimony on Capitol Hill — what he revealed, the questions left unanswered, and what comes next. Then, they dig into Big Tech sounding the alarm on threats to encryption. Plus, a look back at the lives and legacies of…",
-   "podcast": "Pivot",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 9145,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Reading between the data: AI & economic growth",
@@ -1059,19 +1085,6 @@ window.PODCASTS = {
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
   },
   {
-   "titre": "Jensen Huang, la chute et la disgrâce – RDV Tech",
-   "lien": "https://frenchspin.fr/2026/11/jensen-huang-la-chute-et-la-disgrace-rdv-tech/",
-   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6afc2d9427224dadceb3d52d/media.mp3",
-   "date": "2026-11-17T14:00:00.000Z",
-   "duree": "59 min",
-   "resume": "Au programme: Jensen Huang démissionne Fable 5.2 ouvre la porte de l’AGI Le reste de l’actualité : pannes Microsoft et FAA, Reddit Reviews, sortie GTA VI… Infos: Animé par Patrick Beja ( Bluesky ), Marion Doumeingts ( Instagram , Bluesky , Twitter ) et Jeff…",
-   "podcast": "Le RDV Tech",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 171,
-   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
-  },
-  {
    "titre": "🚂 « On ne va pas regarder passer les trains » : l'IA dans les fonds, Séverine Grégoire (VistIQ)",
    "lien": "https://www.youtube.com/watch?v=SEbXQ56cY9g",
    "audio": "https://sphinx.acast.com/p/open/s/64d7fb0db4d0da0010a2f09d/e/6afb7c9795548cad2afde642/media.mp3",
@@ -1109,19 +1122,6 @@ window.PODCASTS = {
    "categorie": "IA & business",
    "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
-  },
-  {
-   "titre": "🧠 En 2042, l'IA pensera chaque jour autant que l'humanité : Saturnin Pugnet (World)",
-   "lien": "https://www.youtube.com/watch?v=kOMIG_a7hkg",
-   "audio": "https://sphinx.acast.com/p/open/s/64d7fb0db4d0da0010a2f09d/e/6af236d24639eb370f8c04ac/media.mp3",
-   "date": "2026-11-11T08:00:00.000Z",
-   "duree": "1 h 06",
-   "resume": "🧠 En 2042, l'IA produira chaque jour autant de pensées que toute l'humanité depuis le début des temps. C'est le calcul que m'a présenté Saturnin Pugnet. Saturnin, c'est l'un des fondateurs de World, le projet lancé en 2019 avec Sam Altman pour distinguer les…",
-   "podcast": "Comptoir IA",
-   "zone": "France",
-   "categorie": "IA & business",
-   "avis": 130,
-   "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
   },
   {
    "titre": "175. Devenir des machines ou rester vivants ? - GILLES BABINET",

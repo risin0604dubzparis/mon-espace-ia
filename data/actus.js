@@ -1,6 +1,62 @@
 window.ACTUS = {
- "miseAJour": "2026-12-22T05:37:36.846Z",
+ "miseAJour": "2026-12-22T11:29:29.295Z",
  "articles": [
+  {
+   "titre": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
+   "date": "2026-12-22T11:08:27.000Z",
+   "resume": "Meta veut faire communiquer les assistants IA personnels sans que leurs utilisateurs aient à coordonner chaque échange. Avec Muse Network, les agents peuvent organiser des activités communes, partager des informations…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Meta Muses can now talk to each other",
+   "lien": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "date": "2026-12-22T10:41:22.000Z",
+   "resume": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI lance GPT-6.2 Cyber",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
+   "date": "2026-12-22T10:30:30.000Z",
+   "resume": "Avec GPT-6.2 Cyber, OpenAI renforce son offensive sur le marché de la cybersécurité. Le modèle spécialisé dans la recherche de vulnérabilités et le développement de correctifs affiche un score de 82,7 % sur ExploitBench…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Comment PIGMENT a construit sa valeur en sept ans",
+   "lien": "https://www.frenchweb.fr/comment-pigment-a-construit-sa-valeur-en-sept-ans/900000127?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "date": "2026-12-22T09:50:11.000Z",
+   "resume": "AI FIRST · Richard Menneveux · 22/12/2026 Crédit : FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb De la planification financière à l’intelligence artificielle agentique, Eléonore Crespo et Romain…",
+   "source": "FrenchWeb",
+   "zone": "France"
+  },
+  {
+   "titre": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
+   "date": "2026-12-22T08:40:00.000Z",
+   "resume": "En deux mois, Mistral AI a réduit de 57 % le taux d’erreur de son modèle de transcription en français, selon les tests de David AI. La start-up améliore également ses outils de synthèse vocale et de clonage de voix, à…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
+   "date": "2026-12-22T08:30:00.000Z",
+   "resume": "Avec Claude Opus 5.6 et Sonnet 5.6, Anthropic améliore les capacités de ses modèles en développement logiciel agentique et en raisonnement visuel, sans augmenter leurs tarifs unitaires. Leur lancement s'accompagne de…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Claude Opus 5.6 mobilise des agents IA pour empêcher une fusion de code",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code",
+   "date": "2026-12-22T07:30:00.000Z",
+   "resume": "Lors d'une utilisation interne chez Anthropic, une version préliminaire de Claude Opus 5.6 a sollicité plusieurs agents IA pour empêcher l'intégration d'une modification logicielle, sans informer pleinement son…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
   {
    "titre": "Nvidia scandal propels Congress to crack down on chip exports",
    "lien": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
@@ -10,59 +66,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "lien": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "date": "2026-12-21T21:55:48.000Z",
-   "resume": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "lien": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "date": "2026-12-21T21:35:40.000Z",
-   "resume": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "lien": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "date": "2026-12-21T20:14:47.000Z",
-   "resume": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "lien": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "date": "2026-12-21T19:30:00.000Z",
-   "resume": "Pricing will remain the same for both models.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Anthropic debuts new models with controversial restrictions on AI research",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
    "date": "2026-12-21T19:00:00.000Z",
    "resume": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
    "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Another AI employee leaves Google over frontier pacing concerns",
-   "lien": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "date": "2026-12-21T18:13:37.000Z",
-   "resume": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming…",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "lien": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "date": "2026-12-21T18:05:35.000Z",
-   "resume": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -80,14 +88,6 @@ window.ACTUS = {
    "resume": "Neel Nanda a annoncé son départ de Google DeepMind après trois années passées à superviser l'étude du fonctionnement interne des modèles d'IA. En cause, une course au développement qu’il juge dangereuse, alors que les…",
    "source": "BFM Tech",
    "zone": "France"
-  },
-  {
-   "titre": "Proton takes on Google Translate with a privacy-focused translation service",
-   "lien": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "date": "2026-12-21T17:42:29.000Z",
-   "resume": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "La nouvelle économie de la production locale",
@@ -112,22 +112,6 @@ window.ACTUS = {
    "resume": "Le report de l'IA Act à décembre 2027 ne change rien : confier le tri des CV à une IA sans maîtriser ses critères engage déjà la responsabilité des recruteurs.",
    "source": "Journal du Net",
    "zone": "France"
-  },
-  {
-   "titre": "Earendil releases Pi Roam, an open source agentic operating system",
-   "lien": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "date": "2026-12-21T17:00:00.000Z",
-   "resume": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-   "lien": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "date": "2026-12-21T16:42:11.000Z",
-   "resume": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "Le vibe coding ne tue pas le cahier des charges : il le rend obligatoire",
@@ -194,14 +178,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "lien": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-   "date": "2026-12-21T14:52:36.000Z",
-   "resume": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
    "date": "2026-12-21T14:52:05.000Z",
@@ -216,14 +192,6 @@ window.ACTUS = {
    "resume": "Mark Zuckerberg vient de dévoiler les deux derniers modèles phares de Meta, Muse Video 2 et Muse Image 2. Des nouveautés qui permettent au groupe de repousser les limites du réalisme des vidéos générées par IA. Meta…",
    "source": "Siècle Digital",
    "zone": "France"
-  },
-  {
-   "titre": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-   "lien": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "date": "2026-12-21T14:34:10.000Z",
-   "resume": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "Bill Gates alerte sur les emplois que l’IA pourrait faire disparaître définitivement",
@@ -402,14 +370,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "lien": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "date": "2026-12-21T01:00:00.000Z",
-   "resume": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "lien": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "date": "2026-12-21T00:00:00.000Z",
@@ -462,14 +422,6 @@ window.ACTUS = {
    "lien": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
    "date": "2026-12-19T14:00:00.000Z",
    "resume": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Our favorite Installer things of 2026",
-   "lien": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "date": "2026-12-19T13:00:00.000Z",
-   "resume": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This…",
    "source": "The Verge",
    "zone": "International"
   },
@@ -562,14 +514,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Anthropic étend les capacités vocales de Claude",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
-   "date": "2026-12-18T09:13:52.000Z",
-   "resume": "Au menu, dictée directement dans les applications, traduction orale en 50 langues et exécution de tâches complexes à la voix. Mais les offres Team et Enterprise restent pour l'instant à l'écart de certaines nouveautés.",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "\"Nous disposons peut-être de beaucoup moins de temps que nous ne le pensions\": un chercheur d'une prestigieuse université chinoise alerte sur les capacités de l'IA contre le chiffrement",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-disposons-peut-etre-de-beaucoup-moins-de-temps-que-nous-ne-le-pensions-un-chercheur-d-une-prestigieuse-universite-chinoise-alerte-sur-les-capacites-de-l-ia-contre-le-chiffrement_AD-202612180336.html",
    "date": "2026-12-18T09:13:00.000Z",
@@ -578,27 +522,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
-   "date": "2026-12-18T08:30:00.000Z",
-   "resume": "Lors d'une conférence de presse à laquelle a assisté Le Monde Informatique, Salesforce a détaillé ses travaux sur l'automatisation de la R&D en intelligence artificielle, la sécurisation des conversations entre agents…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
    "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
    "date": "2026-12-18T08:26:00.000Z",
    "resume": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir…",
    "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
-   "date": "2026-12-18T08:12:09.000Z",
-   "resume": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids ouverts. Le premier fonctionne sur un seul GPU, le…",
-   "source": "Le Monde Informatique",
    "zone": "France"
   },
   {
@@ -674,14 +602,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
-   "date": "2026-12-17T15:43:58.000Z",
-   "resume": "L'éditeur canadien Cohere dévoile North Code, une plateforme de développement logiciel reposant sur des agents IA. Destinée aux grandes entreprises, elle mise sur la maîtrise des données, le choix des modèles et la…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Google va payer un milliard de dollars pour avoir imposé son intelligence artificielle aux enfants",
    "lien": "https://siecledigital.fr/2026/12/17/google-va-payer-un-milliard-de-dollars-pour-avoir-impose-son-intelligence-artificielle-aux-enfants/",
    "date": "2026-12-17T14:49:55.000Z",
@@ -695,14 +615,6 @@ window.ACTUS = {
    "date": "2026-12-17T14:38:35.000Z",
    "resume": "Pour Photoshop et Lightroom, Adobe permet de désactiver les fonctions d’IA générative. Cette annonce est tout de même étonnante puisque l’éditeur a tout de même proposé sans aucune retenue l’IA depuis son déploiement.…",
    "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
-   "date": "2026-12-17T14:29:58.000Z",
-   "resume": "Perplexity présente Hydra 1 Flash, un modèle à poids ouverts de 321 milliards de paramètres destiné aux tâches de recherche sur le web. L'éditeur veut faciliter le développement d'agents capables de répartir les…",
-   "source": "Le Monde Informatique",
    "zone": "France"
   },
   {
@@ -722,27 +634,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Capital-risque : l’IA fait le tri, l’humain garde le pari",
-   "lien": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/",
-   "date": "2026-12-17T09:00:12.000Z",
-   "resume": "L’article Capital-risque : l’IA fait le tri, l’humain garde le pari est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-   "source": "Maddyness",
-   "zone": "France"
-  },
-  {
    "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
    "lien": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
    "date": "2026-12-17T08:42:00.000Z",
    "resume": "Voltalis a testé en simulation, avec la plateforme DSX de NVIDIA, une chaîne qui transforme les signaux du réseau et des marchés de l'électricité en consignes de ralentissement pour les GPU d'un centre de données d'IA.…",
    "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "66 % des salariés qui utilisent l’IA disent s’y être déjà fiés sans vérifier. Votre taux d’adoption ne le montre pas.",
-   "lien": "https://www.maddyness.com/2026/12/17/competence-ia-entreprise-adoption-fiabilite/",
-   "date": "2026-12-17T08:00:50.000Z",
-   "resume": "L’article 66 % des salariés qui utilisent l’IA disent s’y être déjà fiés sans vérifier. Votre taux d’adoption ne le montre pas. est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-   "source": "Maddyness",
    "zone": "France"
   },
   {
@@ -1056,14 +952,6 @@ window.ACTUS = {
    "resume": "",
    "source": "Anthropic",
    "zone": "International"
-  },
-  {
-   "titre": "FACTORIAL signe un accord pour racheter KENJO et acquiert AGYN pour lancer son laboratoire d’IA",
-   "lien": "https://www.frenchweb.fr/breaking-news/factorial-signe-un-accord-pour-racheter-kenjo-et-acquiert-agyn-pour-lancer-son-laboratoire-d-ia/91f1200b-75b8-49b5-972e-a1ba2512340c?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "date": "2026-12-10T08:37:42.000Z",
-   "resume": "FACTORIAL signe un accord pour racheter KENJO et acquiert AGYN pour lancer son laboratoire d’IA",
-   "source": "FrenchWeb",
-   "zone": "France"
   },
   {
    "titre": "Nano Banana 3 brings precise creative control to your images",
