@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-21T23:23:49.301Z",
+ "miseAJour": "2026-12-22T05:37:36.846Z",
  "articles": [
   {
    "titre": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -298,6 +298,14 @@ window.ACTUS = {
    "zone": "International"
   },
   {
+   "titre": "Piloting a speed limit on AI self-improvement",
+   "lien": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": "2026-12-21T12:00:00.000Z",
+   "resume": "",
+   "source": "Anthropic",
+   "zone": "International"
+  },
+  {
    "titre": "When we look at AI all we see is ourselves",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
    "date": "2026-12-21T12:00:00.000Z",
@@ -399,6 +407,14 @@ window.ACTUS = {
    "date": "2026-12-21T01:00:00.000Z",
    "resume": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
    "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "lien": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "date": "2026-12-21T00:00:00.000Z",
+   "resume": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -610,10 +626,10 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Market beyond your means",
-   "lien": "https://openai.com/index/market-beyond-your-means",
+   "titre": "From better models to faster inference with Etched",
+   "lien": "https://openai.com/index/faster-inference-with-etched",
    "date": "2026-12-18T00:00:00.000Z",
-   "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "resume": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -626,14 +642,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "From better models to faster inference with Etched",
-   "lien": "https://openai.com/index/faster-inference-with-etched",
-   "date": "2026-12-18T00:00:00.000Z",
-   "resume": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "lien": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "date": "2026-12-18T00:00:00.000Z",
@@ -642,10 +650,10 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Global post-election report",
-   "lien": "https://openai.com/index/global-post-election-report",
-   "date": "2026-12-17T17:00:00.000Z",
-   "resume": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "titre": "Market beyond your means",
+   "lien": "https://openai.com/index/market-beyond-your-means",
+   "date": "2026-12-18T00:00:00.000Z",
+   "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -1103,14 +1111,6 @@ window.ACTUS = {
    "date": "2026-12-01T16:58:29.000Z",
    "resume": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
    "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-   "lien": "https://www.anthropic.com/news/ipo-close",
-   "date": "2026-11-20T12:00:00.000Z",
-   "resume": "",
-   "source": "Anthropic",
    "zone": "International"
   }
  ]

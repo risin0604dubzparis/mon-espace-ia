@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-21T23:23:49.301Z",
+ "miseAJour": "2026-12-22T05:37:36.846Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "#59 Moi, Jean-Noël Chaintreuil, président : je préparerais les Français à déjouer la désinformation à l’ère de l’IA",
+   "lien": "https://shows.acast.com/ia-encore-du-taf/episodes/moi-jean-noel-chaintreuil-president-je-formerais-les-francai",
+   "audio": "https://sphinx.acast.com/p/open/s/687be06d0de40e9a7ca282f0/e/6b27e3e6c12752d94acc9b0f/media.mp3",
+   "date": "2026-12-22T05:00:00.000Z",
+   "duree": "2 min",
+   "resume": "À l’heure de l’IA, et si le plus grand danger était de ne plus savoir distinguer le vrai du faux ? Dans « Moi, président ! », le bonus d’« IA encore du taf ?! », chaque invité propose une mesure pour mettre l’IA au service du monde du travail. Le consultant…",
+   "podcast": "IA encore du taf ?!",
+   "zone": "France",
+   "categorie": "Travail & emploi",
+   "avis": 13,
+   "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
+  },
   {
    "titre": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9",
@@ -1070,19 +1083,6 @@ window.PODCASTS = {
    "categorie": "IA & business",
    "avis": 130,
    "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
-  },
-  {
-   "titre": "#54 Jeunes diplômés face à la concurrence de l’IA : les conseils du directeur général de l’ESSEC",
-   "lien": "https://shows.acast.com/ia-encore-du-taf/episodes/57-quelles-competences-pour-decrocher-un-premier-emploi-a-lh",
-   "audio": "https://sphinx.acast.com/p/open/s/687be06d0de40e9a7ca282f0/e/6afb5eb1290474d5ab6d30b8/media.mp3",
-   "date": "2026-11-17T05:00:00.000Z",
-   "duree": "23 min",
-   "resume": "Comment former les étudiants quand l’IA sait déjà réaliser une partie du travail auquel on les prépare ? Pour Vincenzo Vinzi, directeur général de l’ESSEC, il faut repenser ce qu’on leur enseigne, la façon dont ils apprennent et la manière de les évaluer.…",
-   "podcast": "IA encore du taf ?!",
-   "zone": "France",
-   "categorie": "Travail & emploi",
-   "avis": 13,
-   "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
   },
   {
    "titre": "176. L’État de droit est-il en danger ? - MAGALI LAFOURCADE",
