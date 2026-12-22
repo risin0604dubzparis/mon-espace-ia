@@ -1,5 +1,5 @@
 window.NOUVEAUTES = {
- "miseAJour": "2026-12-22T17:30:48.361Z",
+ "miseAJour": "2026-12-22T23:24:13.501Z",
  "premiereVeille": "2026-12-10",
  "elements": [
   {
@@ -227,13 +227,6 @@ window.NOUVEAUTES = {
    "decouvert": "2026-12-10"
   },
   {
-   "titre": "Sharing skills",
-   "description": "Share your Claude Code skills with your team, so everyone works from the same standards.",
-   "lien": "https://academy.claude.com/tutorials/sharing-skills",
-   "type": "Tutoriel",
-   "decouvert": "2026-12-10"
-  },
-  {
    "titre": "Teach Claude your way of working using skills",
    "description": "Learn how Claude Skills let you package proven work approaches so Claude automatically applies them across conversations.",
    "lien": "https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills",
@@ -265,13 +258,6 @@ window.NOUVEAUTES = {
    "titre": "Using Claude for your small business",
    "description": "Walk through three workflows from the Small Business plugin — plan payroll, close the month, get a Monday brief — and what Claude does at each step.",
    "lien": "https://academy.claude.com/tutorials/using-claude-for-your-small-business",
-   "type": "Tutoriel",
-   "decouvert": "2026-12-10"
-  },
-  {
-   "titre": "What are skills?",
-   "description": "Spot instructions worth turning into skills, so Claude Code can handle those tasks more accurately.",
-   "lien": "https://academy.claude.com/tutorials/what-are-skills",
    "type": "Tutoriel",
    "decouvert": "2026-12-10"
   },

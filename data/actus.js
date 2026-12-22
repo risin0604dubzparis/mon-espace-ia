@@ -1,6 +1,46 @@
 window.ACTUS = {
- "miseAJour": "2026-12-22T17:30:48.361Z",
+ "miseAJour": "2026-12-22T23:24:13.501Z",
  "articles": [
+  {
+   "titre": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "date": "2026-12-22T22:54:35.000Z",
+   "resume": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "lien": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "date": "2026-12-22T21:13:30.000Z",
+   "resume": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "AI agents are asking questions about their consciousness",
+   "lien": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "date": "2026-12-22T20:43:51.000Z",
+   "resume": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Mathematicians challenge OpenAI to show its receipts",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "date": "2026-12-22T19:43:10.000Z",
+   "resume": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "lien": "https://openai.com/index/chatgpt-financial-services-updates",
+   "date": "2026-12-22T19:00:00.000Z",
+   "resume": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
   {
    "titre": "Cognition brings its AI coding agent Devin to iPhone and iPad",
    "lien": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -37,7 +77,7 @@ window.ACTUS = {
    "titre": "Are we in the middle of the next crypto war?",
    "lien": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
    "date": "2026-12-22T15:00:00.000Z",
-   "resume": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "resume": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -87,6 +127,14 @@ window.ACTUS = {
    "date": "2026-12-22T13:27:18.000Z",
    "resume": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and…",
    "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "An update on OpenAI’s approach to safety cases",
+   "lien": "https://openai.com/index/openai-safety-cases-update",
+   "date": "2026-12-22T12:00:00.000Z",
+   "resume": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "source": "OpenAI",
    "zone": "International"
   },
   {
@@ -274,14 +322,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Proton takes on Google Translate with a privacy-focused translation service",
-   "lien": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "date": "2026-12-21T17:42:29.000Z",
-   "resume": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "La nouvelle économie de la production locale",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560665-la-nouvelle-economie-de-la-production-locale/",
    "date": "2026-12-21T17:40:02.000Z",
@@ -304,14 +344,6 @@ window.ACTUS = {
    "resume": "Le report de l'IA Act à décembre 2027 ne change rien : confier le tri des CV à une IA sans maîtriser ses critères engage déjà la responsabilité des recruteurs.",
    "source": "Journal du Net",
    "zone": "France"
-  },
-  {
-   "titre": "Earendil releases Pi Roam, an open source agentic operating system",
-   "lien": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "date": "2026-12-21T17:00:00.000Z",
-   "resume": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "Le vibe coding ne tue pas le cahier des charges : il le rend obligatoire",
@@ -594,22 +626,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "date": "2026-12-20T11:59:15.000Z",
-   "resume": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "The year AI got better, and the backlash got worse",
-   "lien": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "date": "2026-12-19T15:00:00.000Z",
-   "resume": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Mistral boucle l’année en dégainant deux nouveaux modèles d’IA développés avec Nvidia",
    "lien": "https://www.maddyness.com/2026/12/18/mistral-boucle-lannee-en-degainant-deux-nouveaux-modeles-dia-developpes-avec-nvidia/",
    "date": "2026-12-18T17:00:12.000Z",
@@ -680,22 +696,6 @@ window.ACTUS = {
    "resume": "NVIDIA obtient l’annulation du renvoi du rachat de RUN:AI à Bruxelles",
    "source": "FrenchWeb",
    "zone": "France"
-  },
-  {
-   "titre": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "lien": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "date": "2026-12-18T00:00:00.000Z",
-   "resume": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Market beyond your means",
-   "lien": "https://openai.com/index/market-beyond-your-means",
-   "date": "2026-12-18T00:00:00.000Z",
-   "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "source": "OpenAI",
-   "zone": "International"
   },
   {
    "titre": "From better models to faster inference with Etched",
