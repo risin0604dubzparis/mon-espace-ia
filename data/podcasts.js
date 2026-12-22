@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-22T11:29:29.295Z",
+ "miseAJour": "2026-12-22T17:30:48.361Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Jancovici vs Data Centers : Qui freine l’IA en France ?",
+   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/ep71",
+   "audio": "https://audio.ausha.co/yJZ0zph8JPDr.mp3?t=1797954894",
+   "date": "2026-12-22T17:00:00.000Z",
+   "duree": "45 min",
+   "resume": "Aux États-Unis, les moratoires sur les data centers se multiplient et JD Vance alerte sur le risque de révolte sociale face à l’IA. En France, Marine Tondelier soutient les opposants à de nouveaux data centers, tandis que Jean-Marc Jancovici souhaite réserver…",
+   "podcast": "Silicon Carne",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 505,
+   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
+  },
+  {
+   "titre": "Ce que l'affaire Maggi de 1914 nous apprend sur les fake news",
+   "lien": "https://shows.acast.com/la-story/episodes/ce-que-laffaire-maggi-de-1914-nous-apprend-sur-les-fake-news",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b2a6c263e52a5fbbe852f31/media.mp3",
+   "date": "2026-12-22T15:50:00.000Z",
+   "duree": "39 min",
+   "resume": "La désinformation ne date pas des réseaux sociaux. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et Caroline Michel-Aguirre, journaliste et autrice, racontent l’affaire Maggi, une histoire de fake news lancée par le journal royaliste…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "The Case for Federal AI Regulation, Big Tech’s Likeability Gap, and Eldercare Struggles",
    "lien": "",
@@ -552,19 +578,6 @@ window.PODCASTS = {
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
-   "titre": "« Toute sa vie, elle l’a consacrée à la paix » : Navi Pillay, figure d’un droit international remis en question",
-   "lien": "https://shows.acast.com/la-story/episodes/toute-sa-vie-elle-la-consacree-a-la-paix-navi-pillay-figure",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b23f72c101177f3ebb4a9cc/media.mp3",
-   "date": "2026-12-17T15:50:00.000Z",
-   "duree": "30 min",
-   "resume": "PERSONNALITES DE L’ANNEE (3/4) – Elle est la lauréate du prix Nobel de la paix 2026. Dans « La Story », le podcast d’actualité des « Echos », Margaux Boulte et ses invités racontent le parcours et les combats de cette avocate sud-africaine, tout en revenant…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "How smart leaders use social media, with Sprout Social CEO Ryan Barretto",
    "lien": "",
    "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/55b2c5ab-7d67-4de8-bae2-ab4c7c20464e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
@@ -708,19 +721,6 @@ window.PODCASTS = {
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
   },
   {
-   "titre": "GPT-6.3 Astra : OpenAI reprend le pouvoir !",
-   "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/gpt-6-3-astra-openai-reprend-le-pouvoir",
-   "audio": "https://audio.ausha.co/jzrNXuxJYGKG.mp3?t=1797265585",
-   "date": "2026-12-14T17:00:00.000Z",
-   "duree": "36 min",
-   "resume": "Le 11 décembre, OpenAI dévoile GPT-6.3 Astra et reprend l’avantage sur Anthropic dans le domaine du code, avec un coût par tâche jusqu’à 11 fois inférieur sur certains benchmarks. Une offensive qui tombe au moment où Anthropic a décidé de ralentir la sortie…",
-   "podcast": "Silicon Carne",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 505,
-   "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
-  },
-  {
    "titre": "Stack Overflow’s boss insists it isn’t dying",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7441440683.mp3",
@@ -816,7 +816,7 @@ window.PODCASTS = {
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5177502671.mp3",
    "date": "2026-12-10T05:00:00.000Z",
-   "duree": "49 min",
+   "duree": "50 min",
    "resume": "Troy Carter grew up dreaming of becoming a rapper, but discovered he was better at managing musicians. He helped take Lady Gaga from an unknown performer to a global star, helping shape both her music and her brand. Through his company Atom Factory, he then…",
    "podcast": "How I Built This",
    "zone": "International",

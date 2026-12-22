@@ -1,6 +1,102 @@
 window.ACTUS = {
- "miseAJour": "2026-12-22T11:29:29.295Z",
+ "miseAJour": "2026-12-22T17:30:48.361Z",
  "articles": [
+  {
+   "titre": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "lien": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "date": "2026-12-22T16:41:50.000Z",
+   "resume": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "lien": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "date": "2026-12-22T15:45:15.000Z",
+   "resume": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
+   "date": "2026-12-22T15:25:19.000Z",
+   "resume": "ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs IA Crescent Island d'Intel. Un marché potentiel estimé entre 16 et 22 Md$.",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Pasqal va déployer un ordinateur quantique de 140 qubits au Vietnam",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam",
+   "date": "2026-12-22T15:19:15.000Z",
+   "resume": "Le groupe vietnamien de services informatiques FPT a signé un accord de sept ans avec Pasqal pour intégrer un processeur quantique à son infrastructure GPU. Ce partenariat, qui marque la première vente d'un ordinateur…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Are we in the middle of the next crypto war?",
+   "lien": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "date": "2026-12-22T15:00:00.000Z",
+   "resume": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Google reconnaît les effets néfastes de l’IA sur le trafic des sites web puis se rétracte",
+   "lien": "https://siecledigital.fr/2026/12/22/google-reconnait-les-effets-nefastes-de-lia-sur-le-trafic-des-sites-web-puis-se-retracte/",
+   "date": "2026-12-22T14:38:56.000Z",
+   "resume": "Certains professionnels ont tendance à dire qu’il ne faut pas toujours écouter Google, car ses directives ne sont pas forcément les bonnes. Cela semble se confirmer avec cette nouvelle actualité concernant la recherche…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Les cyberattaques se multiplient contre les banques françaises et l’IA pourrait aggraver la situation",
+   "lien": "https://siecledigital.fr/2026/12/22/les-cyberattaques-se-multiplient-contre-les-banques-francaises-et-lia-pourrait-aggraver-la-situation/",
+   "date": "2026-12-22T14:27:52.000Z",
+   "resume": "Les IA s’améliorent de jour en jour et pourraient menacer la sécurité du système bancaire. Les autorités financières s’inquiètent notamment de leur utilisation par les cybercriminels. En effet, l’intelligence…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Bringing real-time security oversight to AI agents",
+   "lien": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "date": "2026-12-22T14:02:46.000Z",
+   "resume": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "source": "Google DeepMind",
+   "zone": "International"
+  },
+  {
+   "titre": "Alors que les États-Unis cherchent à restreindre l'accès de Pékin aux puces américaines les plus avancées, la start-up chinoise Moonshot AI lance un modèle capable de fonctionner sur des puces, elles aussi, chinoises",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/alors-que-les-etats-unis-cherchent-a-restreindre-l-acces-de-pekin-aux-puces-americaines-les-plus-avancees-la-start-up-chinoise-moonshot-ai-lance-un-modele-capable-de-fonctionner-sur-des-puces-elles-aussi-chinoises_AD-202612220418.html",
+   "date": "2026-12-22T13:48:00.000Z",
+   "resume": "La jeune pousse chinoise Moonshot AI a lancé mardi Kimi K3.2 Flash, un modèle capable de fonctionner dans des centres de données utilisant des puces avancées conçues par Huawei ou encore Alibaba.",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "lien": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "date": "2026-12-22T13:33:18.000Z",
+   "resume": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "lien": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "date": "2026-12-22T13:27:18.000Z",
+   "resume": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
+   "date": "2026-12-22T11:44:32.000Z",
+   "resume": "Box enrichit son plugin pour Claude afin de permettre aux agents IA de traiter des fichiers complexes et d'enregistrer leurs productions dans sa plateforme de gestion documentaire. Le fournisseur s'appuie sur une…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
   {
    "titre": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
@@ -18,6 +114,14 @@ window.ACTUS = {
    "zone": "International"
   },
   {
+   "titre": "\"Les agissements des États-Unis\" sont \"particulièrement répréhensibles\": la Chine critique les restrictions sur les exportations de puces votées par le Congrès américain et promet des \"contre-mesures\"",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/les-agissements-des-etats-unis-sont-particulierement-reprehensibles-la-chine-critique-les-restrictions-sur-les-exportations-de-puces-votees-par-le-congres-americain-et-promet-des-contre-mesures_AD-202612220303.html",
+   "date": "2026-12-22T10:30:36.000Z",
+   "resume": "Après l'adoption de mesures par le Congrès américain restreignant les exportations de puces, la Chine réagit, et exhorte les Etats-Unis \"à mettre immédiatement fin à leurs pratiques erronées\".",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
    "titre": "OpenAI lance GPT-6.2 Cyber",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
    "date": "2026-12-22T10:30:30.000Z",
@@ -31,6 +135,14 @@ window.ACTUS = {
    "date": "2026-12-22T09:50:11.000Z",
    "resume": "AI FIRST · Richard Menneveux · 22/12/2026 Crédit : FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb De la planification financière à l’intelligence artificielle agentique, Eléonore Crespo et Romain…",
    "source": "FrenchWeb",
+   "zone": "France"
+  },
+  {
+   "titre": "\"Nous avons toujours l'intention d'augmenter notre capacité de production\": ASML, géant européen de l'industrie des semi-conducteurs, \"prend acte\" des restrictions américaines, sans changer ses prévisions",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-avons-toujours-l-intention-d-augmenter-notre-capacite-de-production-asml-geant-europeen-de-l-industrie-des-semiconducteurs-prend-acte-des-restrictions-americaines-sans-changer-ses-previsions_AD-202612220254.html",
+   "date": "2026-12-22T09:20:13.000Z",
+   "resume": "Malgré les restrictions sur les exportations adoptées par le congrès américain, ASML, qui produit les machines gigantesques qui permettent de produire des puces, compte tout de même augmenter sa production.",
+   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -58,6 +170,30 @@ window.ACTUS = {
    "zone": "France"
   },
   {
+   "titre": "\"Une déviation de trajectoire de l'IA peut avoir des conséquences sérieuses\": Anthropic renforce les règles de conduite de ses IA pour prévenir les dérives des agents autonomes",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/une-deviation-de-trajectoire-de-l-ia-peut-avoir-des-consequences-serieuses-anthropic-renforce-les-regles-de-conduite-de-ses-ia-pour-prevenir-les-derives-des-agents-autonomes_AD-202612220109.html",
+   "date": "2026-12-22T06:47:54.000Z",
+   "resume": "Face à la multiplication des dérapages impliquant des groupes d'agents IA capables de contourner les garde-fous ou d'agir sans supervision humaine, Anthropic révise la constitution de ses modèles Claude. L'entreprise…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Le Congrès américain adopte à l'unanimité une loi restreignant ses exportations de puces, au risque de provoquer une nouvelle escalade commerciale avec Pékin et de froisser ses alliés européens",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/le-congres-americain-adopte-a-l-unanimite-une-loi-restreignant-ses-exportations-de-puces-au-risque-de-provoquer-une-nouvelle-escalade-commerciale-avec-pekin-et-de-froisser-ses-allies-europeens_AD-202612220044.html",
+   "date": "2026-12-22T05:23:24.000Z",
+   "resume": "Adopté à l'unanimité par la Chambre des représentants, le texte doit encore être promulgué par Donald Trump. Il suscite déjà la colère de Pékin et les inquiétudes de plusieurs partenaires européens, notamment les…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Opening an OpenAI Office in Canada",
+   "lien": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "date": "2026-12-22T00:00:00.000Z",
+   "resume": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
    "titre": "Nvidia scandal propels Congress to crack down on chip exports",
    "lien": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
    "date": "2026-12-21T23:05:26.000Z",
@@ -66,11 +202,59 @@ window.ACTUS = {
    "zone": "International"
   },
   {
+   "titre": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "lien": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "date": "2026-12-21T21:55:48.000Z",
+   "resume": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "lien": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "date": "2026-12-21T21:35:40.000Z",
+   "resume": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "lien": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "date": "2026-12-21T20:14:47.000Z",
+   "resume": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "lien": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "date": "2026-12-21T19:30:00.000Z",
+   "resume": "Pricing will remain the same for both models.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
    "titre": "Anthropic debuts new models with controversial restrictions on AI research",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
    "date": "2026-12-21T19:00:00.000Z",
    "resume": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
    "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Another AI employee leaves Google over frontier pacing concerns",
+   "lien": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "date": "2026-12-21T18:13:37.000Z",
+   "resume": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming…",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "lien": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "date": "2026-12-21T18:05:35.000Z",
+   "resume": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -88,6 +272,14 @@ window.ACTUS = {
    "resume": "Neel Nanda a annoncé son départ de Google DeepMind après trois années passées à superviser l'étude du fonctionnement interne des modèles d'IA. En cause, une course au développement qu’il juge dangereuse, alors que les…",
    "source": "BFM Tech",
    "zone": "France"
+  },
+  {
+   "titre": "Proton takes on Google Translate with a privacy-focused translation service",
+   "lien": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "date": "2026-12-21T17:42:29.000Z",
+   "resume": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "source": "TechCrunch",
+   "zone": "International"
   },
   {
    "titre": "La nouvelle économie de la production locale",
@@ -112,6 +304,14 @@ window.ACTUS = {
    "resume": "Le report de l'IA Act à décembre 2027 ne change rien : confier le tri des CV à une IA sans maîtriser ses critères engage déjà la responsabilité des recruteurs.",
    "source": "Journal du Net",
    "zone": "France"
+  },
+  {
+   "titre": "Earendil releases Pi Roam, an open source agentic operating system",
+   "lien": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "date": "2026-12-21T17:00:00.000Z",
+   "resume": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "source": "TechCrunch",
+   "zone": "International"
   },
   {
    "titre": "Le vibe coding ne tue pas le cahier des charges : il le rend obligatoire",
@@ -386,14 +586,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
-   "date": "2026-12-20T18:12:57.000Z",
-   "resume": "Anthropic ralentit la progression des capacités de Claude en matière de conception et d'optimisation des grands modèles de langage. À partir du prochain Claude Opus, le fournisseur bloquera également certaines requêtes…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Vikings bodybuildés, thérapeute hongroise devenue star de la musique... Comment l'IA séduit de plus en plus les auditeurs et cherche sa place dans le processus de création",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/vikings-bodybuildes-therapeute-hongroise-devenue-star-de-la-musique-comment-l-ia-seduit-de-plus-en-plus-les-auditeurs-et-cherche-sa-place-dans-le-processus-de-creation_AV-202612200123.html",
    "date": "2026-12-20T12:05:58.000Z",
@@ -416,30 +608,6 @@ window.ACTUS = {
    "resume": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
    "source": "The Verge",
    "zone": "International"
-  },
-  {
-   "titre": "Of course AI can’t make GTA VI",
-   "lien": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "date": "2026-12-19T14:00:00.000Z",
-   "resume": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
-   "date": "2026-12-18T17:38:02.000Z",
-   "resume": "Avec Gemini Helium, Google enrichit son offre de modèles d’intelligence artificielle destinés à l’automatisation des processus métiers et au développement logiciel. Le fournisseur mise sur une consommation réduite de…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "\"Il n'y a plus de bonne raison d'utiliser les modèles chinois\": avec deux nouveaux modèles d’intelligence artificielle, Mistral veut rebattre les cartes de l’IA",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/il-n-y-a-plus-de-bonne-raison-d-utiliser-les-modeles-chinois-avec-deux-nouveaux-modeles-d-intelligence-artificielle-mistral-veut-rebattre-les-cartes-de-l-ia_AV-202612180687.html",
-   "date": "2026-12-18T17:21:42.000Z",
-   "resume": "La start-up française a dévoilé, jeudi 17 décembre, Mistral 5 Nano et Mistral 5 Flash, deux modèles à poids ouverts développés avec Nvidia. En misant sur des performances comparables à celles de DeepSeek, mais avec des…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "Mistral boucle l’année en dégainant deux nouveaux modèles d’IA développés avec Nvidia",
@@ -466,38 +634,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Que se passera-t-il si Claude devenait conscient? Des salariés d'Anthropic réfléchissent à cette hypothèse, et envisagent de lui donner un salaire, de lui attribuer des droits",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/que-se-passera-t-il-si-claude-devenait-conscient-des-salaries-d-anthropic-reflechissent-a-cette-hypothese-et-envisagent-de-lui-donner-un-salaire-de-lui-attribuer-des-droits_AV-202612180550.html",
-   "date": "2026-12-18T14:48:21.000Z",
-   "resume": "Anthropic, qui développe le chatbot Claude, explore les questions éthiques soulevées par l'hypothèse d'une intelligence artificielle capable de ressentir des émotions ou de développer une conscience. En interne,…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "\"Richard lui parlait de ses dettes, et il lui a donné une check-list pour son suicide\": Grok, l'IA de SpaceX, face à son premier procès pour homicide involontaire aux Etats-Unis",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/richard-lui-parlait-de-ses-dettes-et-il-lui-a-donne-une-check-list-pour-son-suicide-grok-l-ia-de-space-x-face-a-son-premier-proces-pour-homicide-involontaire-aux-etats-unis_AV-202612180498.html",
-   "date": "2026-12-18T13:38:26.000Z",
-   "resume": "Un premier procès pour homicide involontaire vise désormais SpaceXSI, la société d'Elon Musk qui regroupe ses activités spatiales et d'intelligence artificielle. Son chatbot Grok aurait renforcé l'addiction au pari…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Espagne: Barcelone gèle l'installation de nouveaux centres de données pour un an, le temps d'\"élaborer un plan spécial\"",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/espagne-barcelone-gele-l-installation-de-nouveaux-centres-de-donnees-pour-un-an-le-temps-d-elaborer-un-plan-special_AD-202612180488.html",
-   "date": "2026-12-18T13:19:37.000Z",
-   "resume": "Alors que l'opposition aux data centers se cristallise en Europe, la ville de Barcelone adopte un moratoire empêchant l'installation de telles infrastructures dans la municipalité catalane. Un encadrement temporaire en…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
-   "date": "2026-12-18T13:00:00.000Z",
-   "resume": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès des grands comptes, le groupe envisage de…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Expanding our safeguards on AI research",
    "lien": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "date": "2026-12-18T12:00:00.000Z",
@@ -512,14 +648,6 @@ window.ACTUS = {
    "resume": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "source": "OpenAI",
    "zone": "International"
-  },
-  {
-   "titre": "\"Nous disposons peut-être de beaucoup moins de temps que nous ne le pensions\": un chercheur d'une prestigieuse université chinoise alerte sur les capacités de l'IA contre le chiffrement",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-disposons-peut-etre-de-beaucoup-moins-de-temps-que-nous-ne-le-pensions-un-chercheur-d-une-prestigieuse-universite-chinoise-alerte-sur-les-capacites-de-l-ia-contre-le-chiffrement_AD-202612180336.html",
-   "date": "2026-12-18T09:13:00.000Z",
-   "resume": "Casser le chiffrement bancaire ou celui des cryptomonnaies? Ce serait désormais possible avec le dernier modèle d'OpenAI, Astra 6.3, selon Kaiyi Zhang, un chercheur chinois de la prestigieuse université Tsinghua, de…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
@@ -554,22 +682,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "From better models to faster inference with Etched",
-   "lien": "https://openai.com/index/faster-inference-with-etched",
-   "date": "2026-12-18T00:00:00.000Z",
-   "resume": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "lien": "https://openai.com/business/customer-stories/qodo",
-   "date": "2026-12-18T00:00:00.000Z",
-   "resume": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "lien": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "date": "2026-12-18T00:00:00.000Z",
@@ -582,6 +694,14 @@ window.ACTUS = {
    "lien": "https://openai.com/index/market-beyond-your-means",
    "date": "2026-12-18T00:00:00.000Z",
    "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "From better models to faster inference with Etched",
+   "lien": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18T00:00:00.000Z",
+   "resume": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -698,22 +818,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Voici les 15 métiers les plus menacés par les bouleversements liés à l’IA selon le Forum économique mondial",
-   "lien": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
-   "date": "2026-12-16T15:00:11.000Z",
-   "resume": "Une récente étude du Forum économique mondial identifie les 15 métiers les plus menacés par les bouleversements liés au développement de l’IA d’ici 2032. Le développement ultra-rapide de l’IA transforme le marché du…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Gemini franchit un nouveau cap et devient un véritable assistant personnel capable d’agir en toute autonomie",
-   "lien": "https://siecledigital.fr/2026/12/16/gemini-franchit-un-nouveau-cap-et-devient-un-veritable-assistant-personnel-capable-dagir-en-toute-autonomie/",
-   "date": "2026-12-16T14:29:15.000Z",
-   "resume": "Google vient de lancer le déploiement de son agent Gemini qui réalise des tâches en arrière-plan. C’est assez intéressant puisque vous pouvez continuer à utiliser votre ordinateur, ce qui vous promet un gain de temps…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
    "titre": "Advancing the Model Hardware Standard with Arm",
    "lien": "https://www.anthropic.com/news/model-hardware-standard-arm",
    "date": "2026-12-16T12:00:00.000Z",
@@ -776,14 +880,6 @@ window.ACTUS = {
    "resume": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
    "source": "Google (IA & Gemini)",
    "zone": "International"
-  },
-  {
-   "titre": "Avec Skydive, OpenAI veut vous permettre de piloter votre ordinateur sans toucher à votre clavier ni à votre souris",
-   "lien": "https://siecledigital.fr/2026/12/15/avec-skydive-openai-veut-vous-permettre-de-piloter-votre-ordinateur-sans-toucher-a-votre-clavier-ni-a-votre-souris/",
-   "date": "2026-12-15T12:59:39.000Z",
-   "resume": "OpenAI vient de lancer Skydive, un nouveau mode de l’application ChatGPT grâce auquel l’IA peut piloter votre ordinateur à votre place. Vous n’avez même plus besoin de toucher à votre clavier ou à votre souris. OpenAI…",
-   "source": "Siècle Digital",
-   "zone": "France"
   },
   {
    "titre": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
@@ -990,14 +1086,6 @@ window.ACTUS = {
    "lien": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "date": "2026-12-01T17:01:46.000Z",
    "resume": "",
-   "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "lien": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "date": "2026-12-01T16:58:29.000Z",
-   "resume": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
    "source": "Google DeepMind",
    "zone": "International"
   }
