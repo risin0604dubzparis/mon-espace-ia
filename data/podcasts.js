@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-22T23:24:13.501Z",
+ "miseAJour": "2026-12-23T05:38:16.439Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,45 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "#587 - Julien Durant - Picture Organic Clothing - Bâtir une marque culte entre potes",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/763b384a-4969-4f11-9fed-418b4e71903d.mp3?_=1797943129",
+   "date": "2026-12-23T03:00:00.000Z",
+   "duree": "2 h 44",
+   "resume": "Moins de 2 % de la population mondiale skie ou fait du snowboard. Sur un marché aussi petit, où des centaines de marques se disputent les mêmes riders, on ne vend pas juste une veste. On vend un signe d'appartenance. Julien Durant l'a compris dès la cour de…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "[EXTRAIT] Julien Durant - L'erreur qui a failli tuer Pictures juste après avoir survécu au Covid",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/90bd073c-52c1-4185-818b-570ebb1766ce.mp3?_=1797845629",
+   "date": "2026-12-23T02:55:00.000Z",
+   "duree": "12 min",
+   "resume": "Pour écouter l'épisode en entier, tapez \"#587 - Julien Durant - Picture Organic Clothing - Bâtir une marque culte entre potes Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "Claude Opus 5.6: Everything You Need to Know",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Claude-Opus-5-6-Everything-You-Need-to-Know-e3urnjp",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132029497/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440268554-44100-2-2b27836d4c2d4.mp3",
+   "date": "2026-12-23T00:29:50.000Z",
+   "duree": "26 min",
+   "resume": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6, with its new flagship claiming the top spot across a wide range of benchmarks. NLW breaks down the performance and pricing, shares his own hands-on tests, digs into wildly divergent early reactions, and…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "Jancovici vs Data Centers : Qui freine l’IA en France ?",
    "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/ep71",
@@ -396,19 +435,6 @@ window.PODCASTS = {
    "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
   },
   {
-   "titre": "[EXTRAIT] Jack Clark - Pourquoi les cofondateurs ont quitté OpenAI pour créer Anthropic",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/67dc0e0d-84a3-4f26-acce-52a736ce8364.mp3?_=1797591412",
-   "date": "2026-12-20T02:45:00.000Z",
-   "duree": "6 min",
-   "resume": "Pour écouter l'épisode en entier, tapez \"#586 - Jack Clark - Cofondateur Anthropic - Faut-il vraiment avoir peur de l'IA ?\" sur votre plateforme d'écoute. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
    "titre": "AI cracked math's hardest problems. Here's why this matters",
    "lien": "https://www.exponentialview.co",
    "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/b3416e46-a4cc-4358-98e2-49b2d121c524/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=b3416e46-a4cc-4358-98e2-49b2d121c524&feed=e_GRxR9a",
@@ -459,19 +485,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 372,
    "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
-   "titre": "[SNIPPET] Jack Clark - Cofounder Anthropic - Can we really slow AI down ?",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/ace9b3bf-6c52-46ad-bb6c-6aa4f2d279c3.mp3?_=1797587670",
-   "date": "2026-12-19T03:00:00.000Z",
-   "duree": "13 min",
-   "resume": "The full episode comes out tomorrow. To listen to it in full, type \"#586 - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?\" on your listening platform. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
   },
   {
    "titre": "OpenAI’s Stunning New Voice AI, Meta’s 2027 Ambitions, Microsoft’s Copilot Woes",
@@ -615,19 +628,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 3175,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "The Two Great Fears Driving the AI Debate",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Two-Great-Fears-Driving-the-AI-Debate-e3uddio",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131560472/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F439630602-44100-2-bad874ca9dea3.mp3",
-   "date": "2026-12-16T22:07:57.000Z",
-   "duree": "30 min",
-   "resume": "For years, the AI safety debate has revolved around p(doom) — the probability that AI wipes out humanity. Now there's p(Orwell) — the risk that safety efforts usher in an era of authoritarian control. As world leaders warn of an impending AI crisis in 2027,…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "179. La science peut-elle nous guider ? - BARRAU & KLEIN",

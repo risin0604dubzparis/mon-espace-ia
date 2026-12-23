@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-22T23:24:13.501Z",
+ "miseAJour": "2026-12-23T05:38:16.439Z",
  "articles": [
   {
    "titre": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -21,7 +21,7 @@ window.ACTUS = {
    "titre": "AI agents are asking questions about their consciousness",
    "lien": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
    "date": "2026-12-22T20:43:51.000Z",
-   "resume": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "resume": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
    "source": "TechCrunch",
    "zone": "International"
   },
