@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2026-12-23T17:33:15.640Z",
+ "miseAJour": "2026-12-23T23:26:02.258Z",
  "articles": [
+  {
+   "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "lien": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "date": "2026-12-23T22:19:38.000Z",
+   "resume": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "lien": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "date": "2026-12-23T18:51:10.000Z",
+   "resume": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "\"La science permet à l’humanité de rendre l’Univers intelligible \": face aux percées d'OpenAI et d'Anthropic en mathématiques, Mistral lance l'équipe Discovery, pour mettre ses IA de pointe entre les mains des chercheurs",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/la-science-permet-a-l-humanite-de-rendre-l-univers-intelligible-face-aux-percees-d-open-ai-et-d-anthropic-en-mathematiques-mistral-lance-l-equipe-discovery-pour-mettre-ses-ia-de-pointe-entre-les-mains-des-chercheurs_AV-202612230528.html",
+   "date": "2026-12-23T17:06:55.000Z",
+   "resume": "La start-up française Mistral a annoncé le lancement de \"Mistral Discovery\", une équipe de recherche scientifique qui, contrairement à OpenAI et Anthropic, jouera la carte de l'ouverture et communiquera les méthodes et…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
   {
    "titre": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
    "lien": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -50,12 +74,28 @@ window.ACTUS = {
    "zone": "International"
   },
   {
+   "titre": "\"Nous venons vous chercher\": en Allemagne, la police enquête sur un site de vente de drogues sur le dark web qu'un adolescent aurait créé à l'aide d'agents IA",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-venons-vous-chercher-en-allemagne-la-police-enquete-sur-un-site-de-vente-de-drogues-sur-le-dark-web-qu-un-adolescent-aurait-cree-a-l-aide-d-agents-ia_AN-202612230383.html",
+   "date": "2026-12-23T12:34:44.000Z",
+   "resume": "L'Office fédéral de la police criminelle et le Bureau central de lutte contre la cybercriminalité enquêtent actuellement sur Prime Market, une plateforme de vente de drogues qui était accessible depuis le dark web…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
    "titre": "Meta is glasslighting me on smart glasses privacy",
    "lien": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
    "date": "2026-12-23T12:30:00.000Z",
    "resume": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from…",
    "source": "The Verge",
    "zone": "International"
+  },
+  {
+   "titre": "\"Elle restaure l'internet d'avant\": l'Electronic Frontier Foundation lance une extension pour supprimer les résumés générés par l'IA des résultats de recherche de Google et de Bing",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/elle-restaure-l-internet-d-avant-l-electronic-frontier-foundation-lance-une-extension-pour-supprimer-les-resumes-generes-par-l-ia-des-resultats-de-recherche-de-google-et-de-bing_AV-202612230375.html",
+   "date": "2026-12-23T12:21:55.000Z",
+   "resume": "Enlever le mode Aperçus IA (\"AI Overviews\"), qui résume les résultats de recherche Google avec l'intelligence artificielle, c'est désormais possible grâce à l'extension \"Just the Links\" de l'Electronic Frontier…",
+   "source": "BFM Tech",
+   "zone": "France"
   },
   {
    "titre": "No human in the loop",
@@ -402,22 +442,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "lien": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "date": "2026-12-21T19:30:00.000Z",
-   "resume": "Pricing will remain the same for both models.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Another AI employee leaves Google over frontier pacing concerns",
-   "lien": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "date": "2026-12-21T18:13:37.000Z",
-   "resume": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming…",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Renforcer la résilience des chaînes d'approvisionnement grâce à la technologie : les enseignements de l'industrie de la mode",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560623-renforcer-la-resilience-des-chaines-d-approvisionnement-grace-a-la-technologie-les-enseignements-de-l-industrie-de-la-mode/",
    "date": "2026-12-21T18:00:13.000Z",
@@ -546,14 +570,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Affaire Nvidia: alors que le Sénat américain durcit sa lutte contre le détournement de puces vers la Chine, l'administration Trump aurait été prévenue du danger en juin et n'aurait rien fait",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/affaire-nvidia-alors-que-le-senat-americain-durcit-sa-lutte-contre-le-detournement-de-puces-vers-la-chine-l-administration-trump-aurait-ete-prevenue-du-danger-en-juin-et-n-aurait-rien-fait_AD-202612210408.html",
-   "date": "2026-12-21T12:57:49.000Z",
-   "resume": "Selon CBS News, des responsables du département d'État à Taïwan ont prévenu l'administration Trump de la contrebande de puces sensibles vers la Chine et du manque d'actions prises par le département du Commerce pour…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Logiciel métier sur mesure : l'IA a fait chuter le coût, pas l'exigence",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560747-logiciel-metier-sur-mesure-l-ia-a-fait-chuter-le-cout-pas-l-exigence/",
    "date": "2026-12-21T12:40:02.000Z",
@@ -594,27 +610,11 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "\"Extrêmement inquiets\", \"nerveux pour leur futur\": les mannequins et leurs agences craignent d'être bientôt remplacés par l'intelligence artificielle",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/extremement-inquiets-nerveux-pour-leur-futur-les-mannequins-et-leurs-agences-craignent-d-etre-bientot-remplaces-par-l-intelligence-artificielle_AV-202612210355.html",
-   "date": "2026-12-21T11:39:19.000Z",
-   "resume": "Des vêtements aux bijoux, les marques de prêt-à-porter s mettent à silencieusement remplacer les mannequins humains par des équivalents générés grâce à l'intelligence artificielle, sans avertir les consommateurs. Une…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Agents IA en PME : avant d'automatiser vos processus, cartographiez vos décisions",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560757-agents-ia-en-pme-avant-d-automatiser-vos-processus-cartographiez-vos-decisions/",
    "date": "2026-12-21T11:20:04.000Z",
    "resume": "Avant de déployer des agents IA, les PME et ETI doivent identifier les décisions à déléguer, fixer les limites d'autonomie et préserver la responsabilité humaine.",
    "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Enquêter \"bien au-delà de ce que fera une enquête pénale\": Singapour nomme un inspecteur doté de \"larges pouvoirs\" pour enquêter sur Megaspeed, impliquée dans l'affaire Nvidia",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/enqueter-bien-au-dela-de-ce-que-fera-une-enquete-penale-singapour-nomme-un-inspecteur-dote-de-larges-pouvoirs-pour-enqueter-sur-megaspeed-impliquee-dans-l-affaire-nvidia_AD-202612210345.html",
-   "date": "2026-12-21T11:15:28.000Z",
-   "resume": "Pour enquêter sur Megaspeed, l'entreprise au centre de l'affaire Nvidia, Singapour nomme un inspecteur qui \"disposera de larges pouvoirs\". L'entreprise, dans le viseur des autorités depuis févrirer 2025, est soupçonnée…",
-   "source": "BFM Tech",
    "zone": "France"
   },
   {

@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-23T17:33:15.640Z",
+ "miseAJour": "2026-12-23T23:26:02.258Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Face au réel - L'humanité et la connaissance",
+   "lien": "https://shows.acast.com/sismique/episodes/6b2c48f583f1f99f64d13f64",
+   "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6b2c48f583f1f99f64d13f64/media.mp3",
+   "date": "2026-12-23T22:19:32.000Z",
+   "duree": "10 min",
+   "resume": "Comment s'entendre sur ce qui se passe quand chacun arrive à table avec son propre réel ? 👉 Découvrez l'offre FairPhone + Commown : https://shorturl.at/c5c37 Dans ce court épisode, je reviens sur un thème qui me travaille depuis des années, des sophistes…",
+   "podcast": "Sismique",
+   "zone": "France",
+   "categorie": "Tech & société",
+   "avis": 933,
+   "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
+  },
+  {
+   "titre": "AI predictions for 2027 (and what 2026 taught us)",
+   "lien": "https://www.exponentialview.co",
+   "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/8196cb0d-5ece-4d0f-b835-bb86ceff2bcf/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=8196cb0d-5ece-4d0f-b835-bb86ceff2bcf&feed=e_GRxR9a",
+   "date": "2026-12-23T21:37:15.000Z",
+   "duree": "51 min",
+   "resume": "2027 will be a showdown between the companies building AI, the markets demanding results and the politicians demanding accountability.",
+   "podcast": "Exponential View",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 608,
+   "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
+  },
   {
    "titre": "Les secrets de la chocolaterie Bonnat (2/2) : « On est fiers de ce que nos aïeux ont fait »",
    "lien": "https://shows.acast.com/la-story/episodes/les-secrets-de-la-chocolaterie-bonnat-22",
@@ -1124,19 +1150,6 @@ window.PODCASTS = {
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
   },
   {
-   "titre": "175. Devenir des machines ou rester vivants ? - GILLES BABINET",
-   "lien": "https://shows.acast.com/sismique/episodes/6af1b77c4639eb370f4bde6e",
-   "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6af1b77c4639eb370f4bde6e/media.mp3",
-   "date": "2026-11-09T12:07:24.000Z",
-   "duree": "1 h 21",
-   "resume": "IA, Silicon Valley, pouvoir : que voulons-nous préserver de l’humain ? 👉 Découvrez l'offre FairPhone + Commown : https://shorturl.at/c5c37 Que révèle l’IA de notre rapport au progrès, au pouvoir et à la technique ? Avec Gilles Babinet, entrepreneur du…",
-   "podcast": "Sismique",
-   "zone": "France",
-   "categorie": "Tech & société",
-   "avis": 933,
-   "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
-  },
-  {
    "titre": "Boom, crash or takeover: Anthropic's IPO and the future of the AI economy (ft. Noah Smith)",
    "lien": "https://www.exponentialview.co",
    "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/19ff8ac6-d0d6-4f2b-b9e6-6a36bf85158b/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=19ff8ac6-d0d6-4f2b-b9e6-6a36bf85158b&feed=e_GRxR9a",
@@ -1278,19 +1291,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 5697,
    "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg"
-  },
-  {
-   "titre": "Why AI isn’t showing up on your bottom line",
-   "lien": "https://www.exponentialview.co",
-   "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/9a4cb935-eaca-4e00-ad44-b6d5ab107a19/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=9a4cb935-eaca-4e00-ad44-b6d5ab107a19&feed=e_GRxR9a",
-   "date": "2026-06-04T16:40:35.000Z",
-   "duree": "19 min",
-   "resume": "More than three years after ChatGPT's release, only 27% of executives say AI has met their ROI expectations. The history of factory electrification explains why — most companies are at the light-bulb stage, adding Copilot licenses rather than…",
-   "podcast": "Exponential View",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 608,
-   "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
   },
   {
    "titre": "AI & music streaming in 2026: it's crunch time for creators",
