@@ -1,6 +1,70 @@
 window.ACTUS = {
- "miseAJour": "2026-12-23T11:29:45.858Z",
+ "miseAJour": "2026-12-23T17:33:15.640Z",
  "articles": [
+  {
+   "titre": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "lien": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "date": "2026-12-23T16:43:29.000Z",
+   "resume": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "date": "2026-12-23T16:07:21.000Z",
+   "resume": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Claude is refusing to do a ton of math now",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "date": "2026-12-23T15:13:22.000Z",
+   "resume": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Face à ChatGPT, l’Assurance maladie prépare son propre assistant IA dédié à la santé",
+   "lien": "https://siecledigital.fr/2026/12/23/face-a-chatgpt-lassurance-maladie-prepare-son-propre-assistant-ia/",
+   "date": "2026-12-23T15:04:37.000Z",
+   "resume": "Alors que de plus en plus d’internautes utilisent des outils comme ChatGPT pour des questions de santé, l’Assurance maladie prépare son propre assistant IA gratuit, dont le lancement est envisagé au printemps 2027. Un…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Meta lance Muse Network pour permettre aux assistants IA de communiquer entre eux",
+   "lien": "https://siecledigital.fr/2026/12/23/meta-lance-muse-network-pour-permettre-aux-assistants-ia-de-communiquer-entre-eux/",
+   "date": "2026-12-23T15:01:12.000Z",
+   "resume": "Dotés de nouvelles compétences, les agents IA de Meta peuvent désormais discuter entre eux pour accomplir des tâches. Baptisée Muse Network, cette nouvelle fonctionnalité permet à vos agents d’interagir avec ceux…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Friend’s AI pendant is now $999 per month",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "date": "2026-12-23T14:03:21.000Z",
+   "resume": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Meta is glasslighting me on smart glasses privacy",
+   "lien": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "date": "2026-12-23T12:30:00.000Z",
+   "resume": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "No human in the loop",
+   "lien": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "date": "2026-12-23T12:00:00.000Z",
+   "resume": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "This $99 phone has a vibe-codable OS",
    "lien": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
@@ -15,6 +79,14 @@ window.ACTUS = {
    "date": "2026-12-23T09:34:43.000Z",
    "resume": "L'Union européenne impose aux États membres de proposer un portefeuille d'identité numérique d'ici au 24 décembre 2026. Si cette échéance approche, les particuliers français devront encore patienter jusqu'en 2027 pour…",
    "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "L’actrice IA Tilly Norwood, \"la prochaine Scarlett Johansson\" qui devait conquérir Hollywood, n'a toujours pas décroché de rôle",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/l-actrice-ia-tilly-norwood-la-prochaine-scarlett-johansson-qui-devait-conquerir-hollywood-n-a-toujours-pas-decroche-de-role_AD-202612230277.html",
+   "date": "2026-12-23T09:30:04.000Z",
+   "resume": "Présentée comme la future Scarlett Johansson, l'actrice virtuelle Tilly Norwood avait déclenché une levée de boucliers à Hollywood en septembre 2025. Quinze mois plus tard, elle n'a toujours pas tourné le moindre…",
+   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -56,6 +128,14 @@ window.ACTUS = {
    "resume": "Dans un rapport publié mardi, le cabinet METR pointe les limites croissantes de la surveillance des modèles d'intelligence artificielle du groupe américain. Malgré une baisse du nombre d'incidents, les comportements à…",
    "source": "BFM Tech",
    "zone": "France"
+  },
+  {
+   "titre": "Animating worlds",
+   "lien": "https://openai.com/index/animating-worlds",
+   "date": "2026-12-23T00:00:00.000Z",
+   "resume": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "source": "OpenAI",
+   "zone": "International"
   },
   {
    "titre": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -298,14 +378,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Nvidia scandal propels Congress to crack down on chip exports",
-   "lien": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "date": "2026-12-21T23:05:26.000Z",
-   "resume": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
    "lien": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
    "date": "2026-12-21T21:55:48.000Z",
@@ -338,26 +410,10 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Anthropic debuts new models with controversial restrictions on AI research",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "date": "2026-12-21T19:00:00.000Z",
-   "resume": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Another AI employee leaves Google over frontier pacing concerns",
    "lien": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
    "date": "2026-12-21T18:13:37.000Z",
    "resume": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming…",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "lien": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "date": "2026-12-21T18:05:35.000Z",
-   "resume": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -458,14 +514,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "lien": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "date": "2026-12-21T15:00:00.000Z",
-   "resume": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Avec Muse Video 2, Meta repousse les limites du réalisme des vidéos générées par IA",
    "lien": "https://siecledigital.fr/2026/12/21/avec-muse-video-2-meta-repousse-les-limites-du-realisme-des-videos-generees-par-ia/",
    "date": "2026-12-21T14:51:39.000Z",
@@ -495,14 +543,6 @@ window.ACTUS = {
    "date": "2026-12-21T14:00:00.000Z",
    "resume": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Instinct is the first AI agent given access to Amazon listings",
-   "lien": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "date": "2026-12-21T14:00:00.000Z",
-   "resume": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon…",
-   "source": "The Verge",
    "zone": "International"
   },
   {
@@ -554,14 +594,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "When we look at AI all we see is ourselves",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-   "date": "2026-12-21T12:00:00.000Z",
-   "resume": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that,…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "\"Extrêmement inquiets\", \"nerveux pour leur futur\": les mannequins et leurs agences craignent d'être bientôt remplacés par l'intelligence artificielle",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/extremement-inquiets-nerveux-pour-leur-futur-les-mannequins-et-leurs-agences-craignent-d-etre-bientot-remplaces-par-l-intelligence-artificielle_AV-202612210355.html",
    "date": "2026-12-21T11:39:19.000Z",
@@ -582,14 +614,6 @@ window.ACTUS = {
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/enqueter-bien-au-dela-de-ce-que-fera-une-enquete-penale-singapour-nomme-un-inspecteur-dote-de-larges-pouvoirs-pour-enqueter-sur-megaspeed-impliquee-dans-l-affaire-nvidia_AD-202612210345.html",
    "date": "2026-12-21T11:15:28.000Z",
    "resume": "Pour enquêter sur Megaspeed, l'entreprise au centre de l'affaire Nvidia, Singapour nomme un inspecteur qui \"disposera de larges pouvoirs\". L'entreprise, dans le viseur des autorités depuis févrirer 2025, est soupçonnée…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "\"Ça nous est tombé dessus comme ça\": un peu partout en France, la multiplication des centres de données en France provoque une forte tension, entre craintes environnementales, économiques et manque de transparence",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ca-nous-est-tombe-dessus-comme-ca-un-peu-partout-en-france-la-multiplication-des-centres-de-donnees-en-france-provoque-une-forte-tension-entre-craintes-environnementales-economiques-et-manque-de-transparence_AD-202612210274.html",
-   "date": "2026-12-21T09:59:01.000Z",
-   "resume": "Alors que l'Europe se met en ordre de marche pour ne pas rater le train de l'IA, la nécessité de construire des centres de données un peu partout pose de plus en plus de problèmes aux riverains, d'une part, mais aussi…",
    "source": "BFM Tech",
    "zone": "France"
   },
@@ -618,18 +642,18 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "lien": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "date": "2026-12-21T00:00:00.000Z",
-   "resume": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "lien": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "date": "2026-12-21T00:00:00.000Z",
    "resume": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "lien": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "date": "2026-12-21T00:00:00.000Z",
+   "resume": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -706,14 +730,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "From better models to faster inference with Etched",
-   "lien": "https://openai.com/index/faster-inference-with-etched",
-   "date": "2026-12-18T00:00:00.000Z",
-   "resume": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Introducing EmbeddingGemma for Biomedicine",
    "lien": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
    "date": "2026-12-17T17:00:00.000Z",
@@ -734,14 +750,6 @@ window.ACTUS = {
    "lien": "https://siecledigital.fr/2026/12/17/google-va-payer-un-milliard-de-dollars-pour-avoir-impose-son-intelligence-artificielle-aux-enfants/",
    "date": "2026-12-17T14:49:55.000Z",
    "resume": "Une nouvelle fois visé par des poursuites judiciaires, Google vient d’accepter de verser la somme d’un milliard de dollars pour y mettre fin. L’entreprise est accusée d’avoir imposé son intelligence artificielle aux…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "Adobe fait marche arrière et offre aux utilisateurs de Photoshop la possibilité de se passer de l’IA générative",
-   "lien": "https://siecledigital.fr/2026/12/17/adobe-fait-marche-arriere-et-offre-aux-utilisateurs-de-photoshop-la-possibilite-de-se-passer-de-lia-generative/",
-   "date": "2026-12-17T14:38:35.000Z",
-   "resume": "Pour Photoshop et Lightroom, Adobe permet de désactiver les fonctions d’IA générative. Cette annonce est tout de même étonnante puisque l’éditeur a tout de même proposé sans aucune retenue l’IA depuis son déploiement.…",
    "source": "Siècle Digital",
    "zone": "France"
   },
@@ -807,22 +815,6 @@ window.ACTUS = {
    "date": "2026-12-16T15:37:00.000Z",
    "resume": "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux…",
    "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "Meta déploie son agent IA Muse sur Windows pour prendre en charge les tâches du quotidien",
-   "lien": "https://siecledigital.fr/2026/12/16/meta-deploie-son-agent-ia-muse-sur-windows-pour-prendre-en-charge-les-taches-du-quotidien/",
-   "date": "2026-12-16T15:19:27.000Z",
-   "resume": "La nouvelle mode tourne autour des agents IA utilisés par le grand public ou les entreprises. Google a fait évoluer Gemini et OpenAI a présenté les Dots. Il n’est pas surprenant que Meta propose Muse sur Windows avec…",
-   "source": "Siècle Digital",
-   "zone": "France"
-  },
-  {
-   "titre": "OpenAI veut que Washington puisse suspendre le développement des modèles d’IA jugés trop dangereux",
-   "lien": "https://siecledigital.fr/2026/12/16/openai-veut-que-washington-puisse-suspendre-le-developpement-des-modeles-dia-juges-trop-dangereux/",
-   "date": "2026-12-16T15:16:41.000Z",
-   "resume": "Les entreprises d’IA multiplient les sorties, que ce soit au niveau des modèles ou des solutions pour gagner du temps en leur confiant des tâches laborieuses. Toutefois, au fil des progrès, les inquiétudes se…",
-   "source": "Siècle Digital",
    "zone": "France"
   },
   {

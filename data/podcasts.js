@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-23T11:29:45.858Z",
+ "miseAJour": "2026-12-23T17:33:15.640Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Les secrets de la chocolaterie Bonnat (2/2) : « On est fiers de ce que nos aïeux ont fait »",
+   "lien": "https://shows.acast.com/la-story/episodes/les-secrets-de-la-chocolaterie-bonnat-22",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b2a75029c2c4283e7a46e9e/media.mp3",
+   "date": "2026-12-23T15:51:00.000Z",
+   "duree": "24 min",
+   "resume": "La chocolaterie Bonnat perpétue son savoir-faire en Isère depuis plus de 140 ans. Dans cet épisode en deux parties de « La Story », le podcast d’actualité des « Echos », Pierrick Fay s’est rendu à Voiron pour rencontrer Stéphane Bonnat, président de…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
+  {
+   "titre": "Les secrets de la chocolaterie Bonnat (1/2) : \"c'est de la magie, pas de la chimie\"",
+   "lien": "https://shows.acast.com/la-story/episodes/les-secrets-de-la-chocolaterie-bonnat-12-cest-de-la-magie-pa",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b2a74c812512870ebbb53dd/media.mp3",
+   "date": "2026-12-23T15:49:00.000Z",
+   "duree": "36 min",
+   "resume": "La chocolaterie Bonnat perpétue son savoir-faire en Isère depuis 140 ans. Dans cet épisode en deux parties de « La Story », le podcast d’actualité des « Echos », Pierrick Fay s’est rendu à Voiron pour rencontrer Stéphane Bonnat, président de l’entreprise…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "Will AI Survive The Politics Of 2027? — With Anthony Scaramucci",
    "lien": "",
@@ -487,19 +513,6 @@ window.PODCASTS = {
    "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
-   "titre": "[BONUS] - Les mots éco. Présidentielle 2027 : L'écart entre le salaire brut et le net s'est-il creusé ?",
-   "lien": "https://shows.acast.com/la-story/episodes/bonus-les-mots-eco-presidentielle-2027-lecart-entre-le-salai",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b254b78be354ac23565b2c6/media.mp3",
-   "date": "2026-12-19T08:50:00.000Z",
-   "duree": "11 min",
-   "resume": "Le pouvoir d’achat est à nouveau au cœur des mobilisations de ce samedi. Dans le bonus de « La Story », le podcast d’actualité des « Echos », Clara Grouzis et Sandra Pirrmann décrypte une fiche de paie pour expliquer l’écart entre le brut et le net et…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
-  },
-  {
    "titre": "OpenAI’s Stunning New Voice AI, Meta’s 2027 Ambitions, Microsoft’s Copilot Woes",
    "lien": "",
    "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP3786999247.mp3",
@@ -537,19 +550,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 505,
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
-  },
-  {
-   "titre": "Comment la PME Blachere Illumination éclaire le monde depuis le Vaucluse",
-   "lien": "https://shows.acast.com/la-story/episodes/comment-la-pme-blachere-illumination-eclaire-le-monde-depuis",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b254a3f1c379582cc247933/media.mp3",
-   "date": "2026-12-18T15:50:00.000Z",
-   "duree": "25 min",
-   "resume": "Blachère Illumination éclaire les Champs-Elysées depuis plus de 10 ans. Elle est leader du secteur en France et en Europe. Dans « La Story », le podcast d’actualité des « Echos », Clara Grouzis et ses invités racontent l’histoire de cette PME familiale. Vous…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
   },
   {
    "titre": "Lutnick’s Senate Grilling, Trump’s Epstein Veto, and OpenAI’s Skydive Launch",
