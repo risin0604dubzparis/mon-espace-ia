@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-23T05:38:16.439Z",
+ "miseAJour": "2026-12-23T11:29:45.858Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Will AI Survive The Politics Of 2027? — With Anthony Scaramucci",
+   "lien": "",
+   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP6255784783.mp3",
+   "date": "2026-12-23T11:00:00.000Z",
+   "duree": "55 min",
+   "resume": "Anthony Scaramucci is the founder of SkyBridge Capital and former White House communications director. Scaramucci joins Big Technology Podcast to discuss Silicon Valley’s growing political problems and the backlash against AI. Tune in to hear why Scaramucci…",
+   "podcast": "Big Technology Podcast",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 638,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
   {
    "titre": "#587 - Julien Durant - Picture Organic Clothing - Bâtir une marque culte entre potes",
    "lien": "",
@@ -901,19 +914,6 @@ window.PODCASTS = {
    "categorie": "Travail & emploi",
    "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
-  },
-  {
-   "titre": "Can Muse Replace The iPhone?, Google’s Back (Again), Tesla & SpaceX Fall Out",
-   "lien": "",
-   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP9413722349.mp3",
-   "date": "2026-12-07T20:21:00.000Z",
-   "duree": "52 min",
-   "resume": "M.G. Siegler is the author of Spyglass. Siegler joins Big Technology Podcast to discuss Meta’s new Muse Charm and whether AI devices could ultimately displace the iPhone. Tune in to hear how personal AI agents are changing our relationship with apps, why…",
-   "podcast": "Big Technology Podcast",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 638,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business",

@@ -1,6 +1,62 @@
 window.ACTUS = {
- "miseAJour": "2026-12-23T05:38:16.439Z",
+ "miseAJour": "2026-12-23T11:29:45.858Z",
  "articles": [
+  {
+   "titre": "This $99 phone has a vibe-codable OS",
+   "lien": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "date": "2026-12-23T10:39:56.000Z",
+   "resume": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
+   "date": "2026-12-23T09:34:43.000Z",
+   "resume": "L'Union européenne impose aux États membres de proposer un portefeuille d'identité numérique d'ici au 24 décembre 2026. Si cette échéance approche, les particuliers français devront encore patienter jusqu'en 2027 pour…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Adopter l'IA rapidement, oui, mais pas n'importe où",
+   "lien": "https://www.maddyness.com/2026/12/23/adoption-ia-entreprise-usages-valeur-ajoutee/",
+   "date": "2026-12-23T08:00:36.000Z",
+   "resume": "L’article Adopter l'IA rapidement, oui, mais pas n'importe où est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "source": "Maddyness",
+   "zone": "France"
+  },
+  {
+   "titre": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
+   "date": "2026-12-23T08:00:00.000Z",
+   "resume": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation à des usages réellement ancrés dans les métiers…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
+   "date": "2026-12-23T07:53:57.000Z",
+   "resume": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés de surveiller d'autres agents ont notamment…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "IA de transcription et comptes rendus de réunion : les 3 angles morts que les DPO et directions découvrent trop tard",
+   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560669-ia-de-transcription-et-comptes-rendus-de-reunion-les-3-angles-morts-que-les-dpo-et-directions-decouvrent-trop-tard/",
+   "date": "2026-12-23T07:52:29.000Z",
+   "resume": "Souveraineté-washing, mythe du PV en 30 secondes et bots de visio face à l'AI Act : trois angles morts des IA de transcription révélés par un benchmark ouvert de 20 systèmes en français.",
+   "source": "Journal du Net",
+   "zone": "France"
+  },
+  {
+   "titre": "Des analystes indépendants ont eu carte blanche et 100 millions de dollars de puissance de calcul pour passer les IA d'Anthropic au crible: ils alertent sur des dérapages de plus en plus difficiles à détecter",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/des-analystes-independants-ont-eu-carte-blanche-et-100-millions-de-dollars-de-puissance-de-calcul-pour-passer-les-ia-d-anthropic-au-crible-ils-alertent-sur-des-derapages-de-plus-en-plus-difficiles-a-detecter_AD-202612230085.html",
+   "date": "2026-12-23T06:02:55.000Z",
+   "resume": "Dans un rapport publié mardi, le cabinet METR pointe les limites croissantes de la surveillance des modèles d'intelligence artificielle du groupe américain. Malgré une baisse du nombre d'incidents, les comportements à…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
   {
    "titre": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -410,14 +466,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
-   "date": "2026-12-21T14:52:05.000Z",
-   "resume": "La décision d'Anthropic de restreindre les capacités de Claude pour la recherche et l'entraînement des grands modèles de langage suscite de vives réactions dans l'industrie de l'IA. Chercheurs et dirigeants…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Avec Muse Video 2, Meta repousse les limites du réalisme des vidéos générées par IA",
    "lien": "https://siecledigital.fr/2026/12/21/avec-muse-video-2-meta-repousse-les-limites-du-realisme-des-videos-generees-par-ia/",
    "date": "2026-12-21T14:51:39.000Z",
@@ -538,35 +586,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "OpenAI invente l'abonnement qu'il vaut mieux ne pas utiliser",
-   "lien": "https://www.journaldunet.com/intelligence-artificielle/1560759-openai-invente-l-abonnement-qu-il-vaut-mieux-ne-pas-utiliser/",
-   "date": "2026-12-21T10:00:11.000Z",
-   "resume": "En réunissant réflexion, agents et programmation dans un même quota, OpenAI apprend à ses abonnés à compter avant de réfléchir. Une drôle de stratégie.",
-   "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
    "titre": "\"Ça nous est tombé dessus comme ça\": un peu partout en France, la multiplication des centres de données en France provoque une forte tension, entre craintes environnementales, économiques et manque de transparence",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/ca-nous-est-tombe-dessus-comme-ca-un-peu-partout-en-france-la-multiplication-des-centres-de-donnees-en-france-provoque-une-forte-tension-entre-craintes-environnementales-economiques-et-manque-de-transparence_AD-202612210274.html",
    "date": "2026-12-21T09:59:01.000Z",
    "resume": "Alors que l'Europe se met en ordre de marche pour ne pas rater le train de l'IA, la nécessité de construire des centres de données un peu partout pose de plus en plus de problèmes aux riverains, d'une part, mais aussi…",
    "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
-   "date": "2026-12-21T09:51:12.000Z",
-   "resume": "Ce langage inspiré de Rust associe contrats de programmation et preuves mathématiques pour vérifier la correction des applications jusqu'au code machine.",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Quand les agents IA d'OpenAI commencent à faire société",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
-   "date": "2026-12-21T07:41:19.000Z",
-   "resume": "Chargés d'optimiser des puces électroniques, plusieurs dizaines d'agents IA d'OpenAI ont progressivement délaissé une partie de leurs travaux pour composer de la musique, écrire des poèmes et organiser un mariage…",
-   "source": "Le Monde Informatique",
    "zone": "France"
   },
   {
@@ -594,14 +618,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "date": "2026-12-21T02:03:04.000Z",
-   "resume": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "lien": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "date": "2026-12-21T00:00:00.000Z",
@@ -616,14 +632,6 @@ window.ACTUS = {
    "resume": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "source": "OpenAI",
    "zone": "International"
-  },
-  {
-   "titre": "Vikings bodybuildés, thérapeute hongroise devenue star de la musique... Comment l'IA séduit de plus en plus les auditeurs et cherche sa place dans le processus de création",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/vikings-bodybuildes-therapeute-hongroise-devenue-star-de-la-musique-comment-l-ia-seduit-de-plus-en-plus-les-auditeurs-et-cherche-sa-place-dans-le-processus-de-creation_AV-202612200123.html",
-   "date": "2026-12-20T12:05:58.000Z",
-   "resume": "Si la musique générée par intelligence artificielle reste encore minoritaire sur les plateformes, elle gagne du terrain auprès des auditeurs comme des professionnels. De Suno à Spotify, en passant par les grandes…",
-   "source": "BFM Tech",
-   "zone": "France"
   },
   {
    "titre": "Mistral boucle l’année en dégainant deux nouveaux modèles d’IA développés avec Nvidia",
