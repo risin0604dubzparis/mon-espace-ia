@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-23T23:26:02.258Z",
+ "miseAJour": "2026-12-24T05:39:38.623Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Dyson: James Dyson. The Inventor Who Bet Everything on a Better Vacuum (2018)",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9151759401.mp3",
+   "date": "2026-12-24T05:00:00.000Z",
+   "duree": "45 min",
+   "resume": "In 1979, James Dyson began working on a vacuum that wouldn’t need a bag. Over the next five years, he built and tested more than 5,000 versions in a shed behind his house. But even after he had a working design, the major manufacturers showed little interest…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "The Coming Two-Tier AI Economy",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Coming-Two-Tier-AI-Economy-e3utqq8",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132098312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440365587-44100-2-d6dfa7c677b988.mp3",
+   "date": "2026-12-23T22:27:55.000Z",
+   "duree": "33 min",
+   "resume": "OpenAI’s new Voyager program gives select partners exclusive access to GPT Ada. NLW explores whether the changing economics of AI will create a permanent divide between those with access to the most powerful models and everyone else. In the headlines:…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "Face au réel - L'humanité et la connaissance",
    "lien": "https://shows.acast.com/sismique/episodes/6b2c48f583f1f99f64d13f64",
@@ -604,19 +630,6 @@ window.PODCASTS = {
    "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
   },
   {
-   "titre": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131637927/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439735660-44100-2-74ea514555bab.mp3",
-   "date": "2026-12-17T20:08:59.000Z",
-   "duree": "28 min",
-   "resume": "Anthropic’s latest data shows productivity surging in industries most exposed to AI while unemployment remains low. NLW explores the silent hiring freeze, longer job searches and the growing pressure to work alongside AI agents. In the headlines: OpenAI…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
-  },
-  {
    "titre": "Italian Brain Rot : L'IA est-elle en train de lobotomiser internet ?",
    "lien": "https://podcast.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/italian-brain-rot-l-ia-est-elle-en-train-de-lobotomiser-internet",
    "audio": "https://audio.ausha.co/x5Ngdi2721LE.mp3?t=1797507154",
@@ -940,19 +953,6 @@ window.PODCASTS = {
    "categorie": "Travail & emploi",
    "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
-  },
-  {
-   "titre": "Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3",
-   "date": "2026-12-07T08:10:00.000Z",
-   "duree": "1 h 21",
-   "resume": "Ric Cabot grew up surrounded by socks. His father opened a hosiery mill in Northfield, Vermont, when Ric was 13, and by the 1990s the family business was making socks for brands like Gap, Banana Republic, and J.Crew. Then, one by one, those customers began…",
-   "podcast": "How I Built This",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 29748,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "LEGO",

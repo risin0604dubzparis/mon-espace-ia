@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-23T23:26:02.258Z",
+ "miseAJour": "2026-12-24T05:39:38.623Z",
  "articles": [
   {
    "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -14,6 +14,14 @@ window.ACTUS = {
    "lien": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "date": "2026-12-23T18:51:10.000Z",
    "resume": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "lien": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "date": "2026-12-23T18:12:10.000Z",
+   "resume": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -174,6 +182,14 @@ window.ACTUS = {
    "lien": "https://openai.com/index/animating-worlds",
    "date": "2026-12-23T00:00:00.000Z",
    "resume": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "A Sonnet for Another Machine",
+   "lien": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "date": "2026-12-23T00:00:00.000Z",
+   "resume": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -434,14 +450,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "lien": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "date": "2026-12-21T20:14:47.000Z",
-   "resume": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Renforcer la résilience des chaînes d'approvisionnement grâce à la technologie : les enseignements de l'industrie de la mode",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560623-renforcer-la-resilience-des-chaines-d-approvisionnement-grace-a-la-technologie-les-enseignements-de-l-industrie-de-la-mode/",
    "date": "2026-12-21T18:00:13.000Z",
@@ -642,18 +650,18 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "lien": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "date": "2026-12-21T00:00:00.000Z",
-   "resume": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
    "titre": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "lien": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "date": "2026-12-21T00:00:00.000Z",
    "resume": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "source": "OpenAI",
+   "zone": "International"
+  },
+  {
+   "titre": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "lien": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21T00:00:00.000Z",
+   "resume": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "source": "OpenAI",
    "zone": "International"
   },
@@ -710,14 +718,6 @@ window.ACTUS = {
    "lien": "https://openai.com/index/how-we-built-intelligent-ui",
    "date": "2026-12-18T08:00:00.000Z",
    "resume": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Introducing GPT-Live-1.2 with full-duplex video",
-   "lien": "https://openai.com/index/introducing-gpt-live-1-2",
-   "date": "2026-12-18T08:00:00.000Z",
-   "resume": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "source": "OpenAI",
    "zone": "International"
   },
