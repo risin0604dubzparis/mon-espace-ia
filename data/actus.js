@@ -1,6 +1,86 @@
 window.ACTUS = {
- "miseAJour": "2026-12-24T11:33:47.604Z",
+ "miseAJour": "2026-12-24T17:29:17.838Z",
  "articles": [
+  {
+   "titre": "Why tech made us feel insane this year",
+   "lien": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "date": "2026-12-24T16:01:28.000Z",
+   "resume": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "L’IA s’invite dans l’ERP : comment Business Central réconcilie enfin logistique et finance ?",
+   "lien": "https://siecledigital.fr/2026/12/24/lia-sinvite-dans-lerp-comment-business-central-reconcilie-enfin-logistique-et-finance/",
+   "date": "2026-12-24T15:23:08.000Z",
+   "resume": "Les systèmes d’information des entreprises doivent répondre à des enjeux croissants de fiabilité des données, de fluidité des opérations et de pilotage financier. Pourtant, les tâches administratives restent souvent…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Popular to-do app Things now works with ChatGPT and Claude",
+   "lien": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "date": "2026-12-24T15:00:00.000Z",
+   "resume": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Face aux cyberattaques IA, Cloudflare enregistre une hausse de 3 000 % des demandes d’assistance en décembre",
+   "lien": "https://siecledigital.fr/2026/12/24/face-aux-cyberattaques-ia-cloudflare-enregistre-une-hausse-de-3-000-des-demandes-dassistance-en-decembre/",
+   "date": "2026-12-24T13:34:55.000Z",
+   "resume": "Dans sa dernière publication, Cloudflare dévoile une hausse spectaculaire de 3 000 % des demandes d’intervention liées à des incidents de sécurité depuis le début de décembre, dans un contexte de multiplication des…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Meta aurait participé à la plus grande opération de piratage de livres de l’histoire des États-Unis",
+   "lien": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
+   "date": "2026-12-24T13:32:54.000Z",
+   "resume": "Meta n’aurait pas seulement téléchargé des millions de livres pour entraîner ses modèles d’IA, mais aurait aussi participé à ce que les plaignants présentent comme la plus grande opération de partage non autorisé…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "ChatGPT sait désormais générer des bruitages, des musiques et des voix à partir d’un simple texte",
+   "lien": "https://siecledigital.fr/2026/12/24/chatgpt-sait-desormais-generer-des-bruitages-des-musiques-et-des-voix-a-partir-dun-simple-texte/",
+   "date": "2026-12-24T13:30:28.000Z",
+   "resume": "OpenAI vient de dévoiler une nouvelle fonctionnalité pour ChatGPT. Il peut désormais générer des bruitages, des musiques instrumentales et même des voix synthétiques à partir d’un simple texte. Une nouvelle…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "La fin du SaaS annoncée avec l’IA ? Ce célèbre investisseur de la tech n’y croit pas",
+   "lien": "https://siecledigital.fr/2026/12/24/la-fin-du-saas-annoncee-avec-lia-ce-celebre-investisseur-de-la-tech-ny-croit-pas/",
+   "date": "2026-12-24T13:28:19.000Z",
+   "resume": "Alors que le développement de l’intelligence artificielle fait craindre la disparition du SaaS, le célèbre investisseur de la tech Ashton Kutcher avance plusieurs arguments qui pourraient expliquer pourquoi les éditeurs…",
+   "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "date": "2026-12-24T13:08:03.000Z",
+   "resume": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
+   "date": "2026-12-24T12:30:00.000Z",
+   "resume": "Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de recherche en Allemagne et prévoit de déployer ses…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "The night sky is not your server farm",
+   "lien": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "date": "2026-12-24T12:00:00.000Z",
+   "resume": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "OpenAI resumes testing model that wrote poetry and held a wedding",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
@@ -258,14 +338,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Mathematicians challenge OpenAI to show its receipts",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-   "date": "2026-12-22T19:43:10.000Z",
-   "resume": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "lien": "https://openai.com/index/chatgpt-financial-services-updates",
    "date": "2026-12-22T19:00:00.000Z",
@@ -354,14 +426,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "lien": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "date": "2026-12-22T13:27:18.000Z",
-   "resume": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "An update on OpenAI’s approach to safety cases",
    "lien": "https://openai.com/index/openai-safety-cases-update",
    "date": "2026-12-22T12:00:00.000Z",
@@ -434,14 +498,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Claude Opus 5.6 mobilise des agents IA pour empêcher une fusion de code",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code",
-   "date": "2026-12-22T07:30:00.000Z",
-   "resume": "Lors d'une utilisation interne chez Anthropic, une version préliminaire de Claude Opus 5.6 a sollicité plusieurs agents IA pour empêcher l'intégration d'une modification logicielle, sans informer pleinement son…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "\"Une déviation de trajectoire de l'IA peut avoir des conséquences sérieuses\": Anthropic renforce les règles de conduite de ses IA pour prévenir les dérives des agents autonomes",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/une-deviation-de-trajectoire-de-l-ia-peut-avoir-des-consequences-serieuses-anthropic-renforce-les-regles-de-conduite-de-ses-ia-pour-prevenir-les-derives-des-agents-autonomes_AD-202612220109.html",
    "date": "2026-12-22T06:47:54.000Z",
@@ -463,22 +519,6 @@ window.ACTUS = {
    "date": "2026-12-22T00:00:00.000Z",
    "resume": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
    "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "lien": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "date": "2026-12-21T21:55:48.000Z",
-   "resume": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "lien": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "date": "2026-12-21T21:35:40.000Z",
-   "resume": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -752,14 +792,6 @@ window.ACTUS = {
    "resume": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
    "source": "Google (IA & Gemini)",
    "zone": "International"
-  },
-  {
-   "titre": "Google va payer un milliard de dollars pour avoir imposé son intelligence artificielle aux enfants",
-   "lien": "https://siecledigital.fr/2026/12/17/google-va-payer-un-milliard-de-dollars-pour-avoir-impose-son-intelligence-artificielle-aux-enfants/",
-   "date": "2026-12-17T14:49:55.000Z",
-   "resume": "Une nouvelle fois visé par des poursuites judiciaires, Google vient d’accepter de verser la somme d’un milliard de dollars pour y mettre fin. L’entreprise est accusée d’avoir imposé son intelligence artificielle aux…",
-   "source": "Siècle Digital",
-   "zone": "France"
   },
   {
    "titre": "What artists taught us about creative tools in 2026",
