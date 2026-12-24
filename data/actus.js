@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-24T17:29:17.838Z",
+ "miseAJour": "2026-12-24T23:27:59.518Z",
  "articles": [
+  {
+   "titre": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "lien": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "date": "2026-12-24T22:32:42.000Z",
+   "resume": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "date": "2026-12-24T18:00:00.000Z",
+   "resume": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" -…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "Why tech made us feel insane this year",
    "lien": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -15,6 +31,22 @@ window.ACTUS = {
    "date": "2026-12-24T15:23:08.000Z",
    "resume": "Les systèmes d’information des entreprises doivent répondre à des enjeux croissants de fiabilité des données, de fluidité des opérations et de pilotage financier. Pourtant, les tâches administratives restent souvent…",
    "source": "Siècle Digital",
+   "zone": "France"
+  },
+  {
+   "titre": "Des coups de fil en direct en cas de problème, des prix d'amis et plusieurs centaines de milliards d'achats: Elon Musk et Jensen Huang, une amitié stratégique et complexe entre les patrons de SpaceX et Nvidia",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/des-coups-de-fil-en-direct-en-cas-de-probleme-des-prix-d-amis-et-plusieurs-centaines-de-milliards-d-achats-elon-musk-et-jensen-huang-une-amitie-strategique-et-complexe-entre-les-patrons-de-space-x-et-nvidia_AV-202612240409.html",
+   "date": "2026-12-24T15:18:44.000Z",
+   "resume": "Depuis plus de dix ans, Elon Musk et Jensen Huang cultivent une relation qui a fait de SpaceX le premier client du fabricant de puces. Mais entre les demandes de rabais d’Elon Musk et ses ambitions de fabriquer ses…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Affaire Nvidia: au terme d'une enquête de près de deux ans, Megaspeed, la société au cœur du scandale international de détournement de puces, va être inculpée à Singapour",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/affaire-nvidia-au-terme-d-une-enquete-de-pres-de-deux-ans-megaspeed-la-societe-au-c-ur-du-scandale-international-de-detournement-de-puces-va-etre-inculpee-a-singapour_AD-202612240408.html",
+   "date": "2026-12-24T15:15:59.000Z",
+   "resume": "Soupçonnée de détournement de puces Nvidia de dernière génération vers la Chine, la société Megaspeed va être inculpée par un tribunal de Singapour. La justice enquête sur la société depuis février 2025. Les Etats-Unis…",
+   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -314,14 +346,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-   "date": "2026-12-22T22:54:35.000Z",
-   "resume": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Friend’s AI pendant now does errands — for a whopping $999 a month",
    "lien": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
    "date": "2026-12-22T21:13:30.000Z",
@@ -418,14 +442,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "lien": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "date": "2026-12-22T13:33:18.000Z",
-   "resume": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "An update on OpenAI’s approach to safety cases",
    "lien": "https://openai.com/index/openai-safety-cases-update",
    "date": "2026-12-22T12:00:00.000Z",
@@ -506,14 +522,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Le Congrès américain adopte à l'unanimité une loi restreignant ses exportations de puces, au risque de provoquer une nouvelle escalade commerciale avec Pékin et de froisser ses alliés européens",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/le-congres-americain-adopte-a-l-unanimite-une-loi-restreignant-ses-exportations-de-puces-au-risque-de-provoquer-une-nouvelle-escalade-commerciale-avec-pekin-et-de-froisser-ses-allies-europeens_AD-202612220044.html",
-   "date": "2026-12-22T05:23:24.000Z",
-   "resume": "Adopté à l'unanimité par la Chambre des représentants, le texte doit encore être promulgué par Donald Trump. Il suscite déjà la colère de Pékin et les inquiétudes de plusieurs partenaires européens, notamment les…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Opening an OpenAI Office in Canada",
    "lien": "https://openai.com/index/opening-an-openai-office-in-canada",
    "date": "2026-12-22T00:00:00.000Z",
@@ -527,14 +535,6 @@ window.ACTUS = {
    "date": "2026-12-21T18:00:13.000Z",
    "resume": "Face à la volatilité du commerce mondial, la mode montre la voie : données, IA et traçabilité font de la résilience des chaînes d'approvisionnement un atout.",
    "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "\"Un Tchernobyl de l’IA\": un chercheur de Google DeepMind appelle à ralentir la course aux modèles toujours plus puissants, il quitte le géant américain pour \"gagner du temps pour l'humanité\"",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/un-tchernobyl-de-l-ia-un-chercheur-de-google-deep-mind-appelle-a-ralentir-la-course-aux-modeles-toujours-plus-puissants-il-quitte-le-geant-americain-pour-gagner-du-temps-pour-l-humanite_AV-202612210581.html",
-   "date": "2026-12-21T17:47:06.000Z",
-   "resume": "Neel Nanda a annoncé son départ de Google DeepMind après trois années passées à superviser l'étude du fonctionnement interne des modèles d'IA. En cause, une course au développement qu’il juge dangereuse, alors que les…",
-   "source": "BFM Tech",
    "zone": "France"
   },
   {
