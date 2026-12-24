@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-24T05:39:38.623Z",
+ "miseAJour": "2026-12-24T11:33:47.604Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -175,6 +175,19 @@ window.PODCASTS = {
  ],
  "episodes": [
   {
+   "titre": "From layoffs to Canva’s AI “holy grail”: Melanie Perkins on refounding",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/5e48638b-d970-4b43-aba5-fbab824a7c60.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-24T10:00:00.000Z",
+   "duree": "24 min",
+   "resume": "What do you do when the hardest year in your company's history is also the year you find what you've been chasing for years? Canva co-founder and CEO Melanie Perkins just led a big round of layoffs, and this week announced a major new AI product that, she…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
+  {
    "titre": "Dyson: James Dyson. The Inventor Who Bet Everything on a Better Vacuum (2018)",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9151759401.mp3",
@@ -201,7 +214,7 @@ window.PODCASTS = {
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
-   "titre": "Face au réel - L'humanité et la connaissance",
+   "titre": "Face au réel - L'humanité et la connaissance ✨🎄",
    "lien": "https://shows.acast.com/sismique/episodes/6b2c48f583f1f99f64d13f64",
    "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6b2c48f583f1f99f64d13f64/media.mp3",
    "date": "2026-12-23T22:19:32.000Z",
@@ -284,7 +297,7 @@ window.PODCASTS = {
    "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/90bd073c-52c1-4185-818b-570ebb1766ce.mp3?_=1797845629",
    "date": "2026-12-23T02:55:00.000Z",
    "duree": "12 min",
-   "resume": "Pour écouter l'épisode en entier, tapez \"#587 - Julien Durant - Picture Organic Clothing - Bâtir une marque culte entre potes Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
+   "resume": "Pour écouter l'épisode en entier, tapez \"#587 - Julien Durant - Picture Organic Clothing - Bâtir une marque culte entre potes\" sur votre plateforme d'écoute. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
    "podcast": "Génération Do It Yourself",
    "zone": "France",
    "categorie": "Entrepreneuriat",
@@ -797,19 +810,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 29748,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "Business History: How Warren Buffett Found Value No One Else Saw",
-   "lien": "",
-   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/a88ae3fe-1ede-4444-b03d-64be66880c9f.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-12-12T10:00:00.000Z",
-   "duree": "44 min",
-   "resume": "Today, we’re sharing an episode from Business History, a podcast from former Planet Money hosts Jacob Goldstein and Robert Smith. Business History brings to life the greatest innovations, the boldest entrepreneurs and the craziest mavericks in the annals of…",
-   "podcast": "Masters of Scale",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 3959,
-   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
   },
   {
    "titre": "Why the SpaceX-Tesla merger fell apart",

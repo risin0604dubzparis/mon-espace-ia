@@ -1,6 +1,46 @@
 window.ACTUS = {
- "miseAJour": "2026-12-24T05:39:38.623Z",
+ "miseAJour": "2026-12-24T11:33:47.604Z",
  "articles": [
+  {
+   "titre": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "date": "2026-12-24T10:50:37.000Z",
+   "resume": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to,…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
+   "date": "2026-12-24T10:00:00.000Z",
+   "resume": "Après avoir suspendu son modèle expérimental EIM1, OpenAI s'apprête à en reprendre l'utilisation interne sous des conditions plus restrictives. L'enquête du fournisseur révèle qu'un salarié avait délibérément neutralisé…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "\"Les personnes ayant utilisé l'IA doivent préciser dans quelle mesure elles y ont eu recours\": en Corée du Sud, bientôt des droits d'auteur pour des chansons créées avec l'IA",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/les-personnes-ayant-utilise-l-ia-doivent-preciser-dans-quelle-mesure-elles-y-ont-eu-recours-en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_AD-202612240202.html",
+   "date": "2026-12-24T08:32:59.000Z",
+   "resume": "L'association sud-coréenne des droits d'auteur musicaux (KMCA) versera des droits d'auteurs pour les chansons créées avec l'IA à partir du 4 janvier. A condition qu'elles soient aussi en partie créées par des humains,…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Quel usage de l’IA renforce la confiance au sein d’une équipe ?",
+   "lien": "https://www.maddyness.com/2026/12/24/ia-entreprise-confiance-equipes-transmission-savoirs/",
+   "date": "2026-12-24T08:00:38.000Z",
+   "resume": "L’article Quel usage de l’IA renforce la confiance au sein d’une équipe ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "source": "Maddyness",
+   "zone": "France"
+  },
+  {
+   "titre": "L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques",
+   "lien": "https://www.maddyness.com/2026/12/24/lintelligence-artificielle-va-accelerer-larrivee-des-ordinateurs-quantiques/",
+   "date": "2026-12-24T07:00:28.000Z",
+   "resume": "L’article L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "source": "Maddyness",
+   "zone": "France"
+  },
   {
    "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "lien": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -346,14 +386,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Meta Muses can now talk to each other",
-   "lien": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "date": "2026-12-22T10:41:22.000Z",
-   "resume": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "\"Les agissements des États-Unis\" sont \"particulièrement répréhensibles\": la Chine critique les restrictions sur les exportations de puces votées par le Congrès américain et promet des \"contre-mesures\"",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/les-agissements-des-etats-unis-sont-particulierement-reprehensibles-la-chine-critique-les-restrictions-sur-les-exportations-de-puces-votees-par-le-congres-americain-et-promet-des-contre-mesures_AD-202612220303.html",
    "date": "2026-12-22T10:30:36.000Z",
@@ -522,22 +554,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "900 pages de démonstration et un million de dollars à la clé: OpenAI affirme avoir résolu un nouveau problème mathématique du millénaire",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/900-pages-de-demonstration-et-un-million-de-dollars-a-la-cle-open-ai-affirme-avoir-resolu-un-nouveau-probleme-mathematique-du-millenaire_AV-202612210497.html",
-   "date": "2026-12-21T15:39:00.000Z",
-   "resume": "OpenAI assure avoir démontré la conjecture de Birch et Swinnerton-Dyer, l'un des sept problèmes du millénaire, réputés parmi les plus difficiles des mathématiques. Une preuve de 900 pages, accompagnée d'une vérification…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
-   "date": "2026-12-21T15:37:27.000Z",
-   "resume": "OpenAI lance Voyager, un programme donnant à certaines entreprises et organisations de recherche accès à ses modèles d'IA les plus avancés avant leur éventuelle commercialisation. Les premières expérimentations de…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Former à l'IA ceux qui partent de zéro : un ordre simple plutôt qu'un catalogue d'outils",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560607-former-a-l-ia-ceux-qui-partent-de-zero-un-ordre-simple-plutot-qu-un-catalogue-d-outils/",
    "date": "2026-12-21T15:20:03.000Z",
@@ -664,14 +680,6 @@ window.ACTUS = {
    "resume": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "source": "OpenAI",
    "zone": "International"
-  },
-  {
-   "titre": "Mistral boucle l’année en dégainant deux nouveaux modèles d’IA développés avec Nvidia",
-   "lien": "https://www.maddyness.com/2026/12/18/mistral-boucle-lannee-en-degainant-deux-nouveaux-modeles-dia-developpes-avec-nvidia/",
-   "date": "2026-12-18T17:00:12.000Z",
-   "resume": "L’article Mistral boucle l’année en dégainant deux nouveaux modèles d’IA développés avec Nvidia est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-   "source": "Maddyness",
-   "zone": "France"
   },
   {
    "titre": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
