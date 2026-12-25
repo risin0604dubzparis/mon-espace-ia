@@ -1,6 +1,14 @@
 window.ACTUS = {
- "miseAJour": "2026-12-25T11:28:29.974Z",
+ "miseAJour": "2026-12-25T17:27:22.611Z",
  "articles": [
+  {
+   "titre": "Jensen Huang and the dark side of the founder myth",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "date": "2026-12-25T12:00:00.000Z",
+   "resume": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "In defense of OpenAI’s anti-capitalist poet AI agents",
    "lien": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -262,14 +270,6 @@ window.ACTUS = {
    "lien": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
    "date": "2026-12-23T12:00:00.000Z",
    "resume": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "This $99 phone has a vibe-codable OS",
-   "lien": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "date": "2026-12-23T10:39:56.000Z",
-   "resume": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to…",
    "source": "The Verge",
    "zone": "International"
   },

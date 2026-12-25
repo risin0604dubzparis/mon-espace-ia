@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-25T11:28:29.974Z",
+ "miseAJour": "2026-12-25T17:27:22.611Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "2026 In Review: It Really Was The Year Of Agents!",
+   "lien": "",
+   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP2366695899.mp3",
+   "date": "2026-12-25T16:00:00.000Z",
+   "duree": "32 min",
+   "resume": "Ranjan Roy from Margins is back for a special Christmas edition looking back at the biggest tech stories of 2026. We cover: 1) Why Ranjan was right and Alex was wrong about 2026 being the year of AI agents 2) Whether 2026 was the most consequential year in…",
+   "podcast": "Big Technology Podcast",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 638,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
   {
    "titre": "6 Things to Build With AI Before 2027",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/6-Things-to-Build-With-AI-Before-2027-e3uv17m",
@@ -875,19 +888,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 29748,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "AWS CEO: Open-Source AI Debate, Competing With Nvidia, AI Boom's Sustainability",
-   "lien": "",
-   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP8417441131.mp3",
-   "date": "2026-12-09T15:46:00.000Z",
-   "duree": "51 min",
-   "resume": "Matt Garman is the CEO of Amazon Web Services (AWS). Garman joins Big Technology Podcast to discuss the sustainability of the AI boom and the forces driving its next phase of growth. Tune in to hear why Garman believes AI compute demand remains dramatically…",
-   "podcast": "Big Technology Podcast",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 638,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "178. Peut-on encore freiner l'IA ? - FLAVIEN CHERVET",
