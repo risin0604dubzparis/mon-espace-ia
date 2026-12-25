@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-24T23:27:59.518Z",
+ "miseAJour": "2026-12-25T05:41:16.023Z",
  "articles": [
   {
    "titre": "In defense of OpenAI’s anti-capitalist poet AI agents",
