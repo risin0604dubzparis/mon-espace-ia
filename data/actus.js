@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-25T05:41:16.023Z",
+ "miseAJour": "2026-12-25T11:28:29.974Z",
  "articles": [
   {
    "titre": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -1038,14 +1038,6 @@ window.ACTUS = {
    "lien": "https://www.frenchweb.fr/seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-ses-propres-outils/900000113?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-11T06:17:17.000Z",
    "resume": "TOPICS INDEX · Topics Index · 11/12/2026 Longtemps réservé aux développeurs, le développement d’applications informatiques devient progressivement accessible aux experts métiers grâce à l’intelligence artificielle.…",
-   "source": "FrenchWeb",
-   "zone": "France"
-  },
-  {
-   "titre": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
-   "lien": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "date": "2026-12-11T04:40:10.000Z",
-   "resume": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
    "source": "FrenchWeb",
    "zone": "France"
   },
