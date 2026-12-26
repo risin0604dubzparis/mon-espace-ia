@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-26T05:28:52.220Z",
+ "miseAJour": "2026-12-26T11:19:05.796Z",
  "articles": [
   {
    "titre": "2026 was the year AI pace-quitting became a thing",

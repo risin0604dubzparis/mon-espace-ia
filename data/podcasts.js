@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-26T05:28:52.220Z",
+ "miseAJour": "2026-12-26T11:19:05.796Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Three ways AI could speed up science",
+   "lien": "https://www.exponentialview.co",
+   "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/dc61bd00-b22f-4d43-be54-7dcdd09d16b5/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=dc61bd00-b22f-4d43-be54-7dcdd09d16b5&feed=e_GRxR9a",
+   "date": "2026-12-26T10:41:30.000Z",
+   "duree": "14 min",
+   "resume": "Science has slowed down and good ideas are getting harder to find. Here are three ways AI could help speed it up again.",
+   "podcast": "Exponential View",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 608,
+   "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
+  },
   {
    "titre": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
    "lien": "https://www.nytimes.com/column/hard-fork",
@@ -1213,19 +1226,6 @@ window.PODCASTS = {
    "categorie": "Tech & société",
    "avis": 5598,
    "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
-  },
-  {
-   "titre": "Inside the $110 billion AI economy (and who is really paying for it)",
-   "lien": "https://www.exponentialview.co",
-   "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/0e573ad4-34f0-443d-ba09-f7c49dfd71b9/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=0e573ad4-34f0-443d-ba09-f7c49dfd71b9&feed=e_GRxR9a",
-   "date": "2026-10-22T20:03:22.000Z",
-   "duree": "15 min",
-   "resume": "The AI economy is real and substantial. Forensic analysis of 1,000+ companies reveals where the revenue is flowing, and what it will take for the AI data center buildout to pay off.",
-   "podcast": "Exponential View",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 608,
-   "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
   },
   {
    "titre": "Seinfeld",
