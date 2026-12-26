@@ -1,6 +1,14 @@
 window.ACTUS = {
- "miseAJour": "2026-12-25T23:23:19.445Z",
+ "miseAJour": "2026-12-26T05:28:52.220Z",
  "articles": [
+  {
+   "titre": "2026 was the year AI pace-quitting became a thing",
+   "lien": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "date": "2026-12-25T23:25:29.000Z",
+   "resume": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Jensen Huang and the dark side of the founder myth",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -400,14 +408,6 @@ window.ACTUS = {
    "resume": "Le groupe vietnamien de services informatiques FPT a signé un accord de sept ans avec Pasqal pour intégrer un processeur quantique à son infrastructure GPU. Ce partenariat, qui marque la première vente d'un ordinateur…",
    "source": "Le Monde Informatique",
    "zone": "France"
-  },
-  {
-   "titre": "Are we in the middle of the next crypto war?",
-   "lien": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "date": "2026-12-22T15:00:00.000Z",
-   "resume": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "Google reconnaît les effets néfastes de l’IA sur le trafic des sites web puis se rétracte",

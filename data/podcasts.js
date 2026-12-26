@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-25T23:23:19.445Z",
+ "miseAJour": "2026-12-26T05:28:52.220Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
+   "lien": "https://www.nytimes.com/column/hard-fork",
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/1cf36986-209c-4da6-aba9-31c8c97af7bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=1cf36986-209c-4da6-aba9-31c8c97af7bd&feed=6HKOhNgS",
+   "date": "2026-12-26T03:33:10.000Z",
+   "duree": "49 min",
+   "resume": "“You shouldn’t overbeat scrambled eggs.”",
+   "podcast": "Hard Fork",
+   "zone": "International",
+   "categorie": "Tech & société",
+   "avis": 5598,
+   "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
+  },
   {
    "titre": "2026 In Review: It Really Was The Year Of Agents!",
    "lien": "",
