@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-26T17:19:45.693Z",
+ "miseAJour": "2026-12-26T23:18:45.480Z",
  "articles": [
+  {
+   "titre": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "lien": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "date": "2026-12-26T21:30:32.000Z",
+   "resume": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "lien": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "date": "2026-12-26T18:25:12.000Z",
+   "resume": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "2026 was the year AI pace-quitting became a thing",
    "lien": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -375,22 +391,6 @@ window.ACTUS = {
    "date": "2026-12-22T19:00:00.000Z",
    "resume": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "lien": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "date": "2026-12-22T16:41:50.000Z",
-   "resume": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-   "lien": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "date": "2026-12-22T15:45:15.000Z",
-   "resume": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
