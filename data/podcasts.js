@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-26T23:18:45.480Z",
+ "miseAJour": "2026-12-27T05:30:54.712Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "#588 - Blandine L'Hirondel - Championne du monde de trail - Zéro routine, zéro pression, et tout gagner quand même",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/b01b6c8a-20a6-4403-95f3-296e1ad52db5.mp3?_=1798108962",
+   "date": "2026-12-27T03:00:00.000Z",
+   "duree": "2 h 19",
+   "resume": "Pour gagner l’UTMB, il paraît qu’il faut un rituel d’avant-course, peser ses aliments, empiler 30 heures d’entraînement par semaine et ne penser qu’à la victoire.Blandine L’Hirondel a gagné l’UTMB 2026 en 21 h 54, le meilleur temps de l’histoire chez les…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
+  {
+   "titre": "[EXTRAIT] Blandine L'Hirondel - « Je ne suis pas une influenceuse, je suis une inspiratrice »",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/d5d742d6-eddd-4a9d-a678-34d1120e3664.mp3?_=1798110629",
+   "date": "2026-12-27T02:55:00.000Z",
+   "duree": "11 min",
+   "resume": "Pour écouter l'épisode en entier, tapez \"#588 - Blandine L'Hirondel - Championne du monde de trail - Zéro routine, zéro pression, et tout gagner quand même\" sur votre plateforme d'écoute. Hébergé par Audiomeans. Visitez…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
   {
    "titre": "Three ways AI could speed up science",
    "lien": "https://www.exponentialview.co",
@@ -558,32 +584,6 @@ window.PODCASTS = {
    "date": "2026-12-20T03:00:00.000Z",
    "duree": "2 h 06",
    "resume": "Retrouvez l'épisode en version française ici : https://www.gdiy.fr/podcast/jack-clark-anthropic-fr/ Whether we like it or not, AI frightens us, in one way or another.That is the nature of great upheavals. From the steam engine to the internet, every time the…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
-   "titre": "[SNIPPET] Jack Clark - Why the co-founders left OpenAI to create Anthropic",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/5d596729-2aeb-4eec-a49c-b0b0f8a4549e.mp3?_=1797591298",
-   "date": "2026-12-20T02:55:00.000Z",
-   "duree": "6 min",
-   "resume": "To listen to the full episode, search \"#586 - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?\" on your podcast platform. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
-   "titre": "#586 - VF - Jack Clark - Cofondateur Anthropic - Faut-il vraiment avoir peur de l'IA ?",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/fd9e1c18-70ee-474b-8a26-fba20729c496.mp3?_=1797591139",
-   "date": "2026-12-20T02:50:00.000Z",
-   "duree": "2 h 06",
-   "resume": "Retrouvez l'épisode en version originale ici : https://www.gdiy.fr/podcast/jack-clark-anthropic-en/ Qu’on le veuille ou non, l’IA nous fait tous peur d’une manière ou d’une autre.C’est le propre des grands bouleversements. De la machine à vapeur à Internet,…",
    "podcast": "Génération Do It Yourself",
    "zone": "France",
    "categorie": "Entrepreneuriat",
