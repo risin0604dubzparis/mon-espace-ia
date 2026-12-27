@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-27T11:27:39.426Z",
+ "miseAJour": "2026-12-27T17:20:22.260Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "The 10 Most Important AI Stories of 2026",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-10-Most-Important-AI-Stories-of-2026-e3v5eod",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132348109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F440690409-44100-2-1932ef3c73e018.mp3",
+   "date": "2026-12-27T13:06:20.000Z",
+   "duree": "26 min",
+   "resume": "NLW counts down the 10 most important AI stories of 2026, from the rise of personal agents and Anthropic’s IPO to the showdown between the AI labs and the US government. Along the way, he argues that the biggest change of the year may have been who started…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "#588 - Blandine L'Hirondel - Championne du monde de trail - Zéro routine, zéro pression, et tout gagner quand même",
    "lien": "",
@@ -563,19 +576,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 29748,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "12 Ways Real People Are Using AI",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131817412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F439982741-44100-2-35a2e04cf6175.mp3",
-   "date": "2026-12-20T13:08:33.000Z",
-   "duree": "24 min",
-   "resume": "A 73-year-old contractor uses Claude as his chief of staff. A school superintendent replaced commercial software with an app he built. A neurosurgeon built a system for managing his practice. NLW shares 12 AI case studies submitted by the AIDB community,…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "#586 - VO - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?",

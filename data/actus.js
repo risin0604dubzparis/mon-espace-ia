@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-27T11:27:39.426Z",
+ "miseAJour": "2026-12-27T17:20:22.260Z",
  "articles": [
+  {
+   "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+   "lien": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+   "date": "2026-12-27T15:54:17.000Z",
+   "resume": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
+  {
+   "titre": "Dedicated cryptanalysis safeguards for Gemini",
+   "lien": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "date": "2026-12-27T14:50:31.000Z",
+   "resume": "",
+   "source": "Google DeepMind",
+   "zone": "International"
+  },
   {
    "titre": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "lien": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -1010,14 +1026,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
-   "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
-   "date": "2026-12-13T11:02:19.000Z",
-   "resume": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Dans…",
-   "source": "ActuIA",
-   "zone": "France"
-  },
-  {
    "titre": "Easing power grid congestion",
    "lien": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "date": "2026-12-11T14:59:34.000Z",
@@ -1082,16 +1090,16 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Nano Banana 3 brings precise creative control to your images",
-   "lien": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "titre": "Introducing Gemini Helium",
+   "lien": "https://deepmind.google/blog/introducing-gemini-helium/",
    "date": "2026-12-08T14:20:38.000Z",
    "resume": "",
    "source": "Google DeepMind",
    "zone": "International"
   },
   {
-   "titre": "Introducing Gemini Helium",
-   "lien": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "titre": "Nano Banana 3 brings precise creative control to your images",
+   "lien": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "date": "2026-12-08T14:20:38.000Z",
    "resume": "",
    "source": "Google DeepMind",
@@ -1111,14 +1119,6 @@ window.ACTUS = {
    "date": "2026-12-02T12:00:00.000Z",
    "resume": "",
    "source": "Anthropic",
-   "zone": "International"
-  },
-  {
-   "titre": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "lien": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "date": "2026-12-01T17:01:46.000Z",
-   "resume": "",
-   "source": "Google DeepMind",
    "zone": "International"
   }
  ]
