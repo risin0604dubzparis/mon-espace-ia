@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2026-12-27T17:20:22.260Z",
+ "miseAJour": "2026-12-27T23:20:03.994Z",
  "articles": [
+  {
+   "titre": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "lien": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "date": "2026-12-27T22:15:00.000Z",
+   "resume": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "lien": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-27T19:32:22.000Z",
+   "resume": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Asia-Pacific ends 2026 on high cyber alert",
+   "lien": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "date": "2026-12-27T17:00:00.000Z",
+   "resume": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
    "lien": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
@@ -234,14 +258,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "lien": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "date": "2026-12-23T16:43:29.000Z",
-   "resume": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
    "date": "2026-12-23T16:07:21.000Z",
@@ -383,22 +399,6 @@ window.ACTUS = {
    "date": "2026-12-23T00:00:00.000Z",
    "resume": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "source": "OpenAI",
-   "zone": "International"
-  },
-  {
-   "titre": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "lien": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "date": "2026-12-22T21:13:30.000Z",
-   "resume": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "AI agents are asking questions about their consciousness",
-   "lien": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "date": "2026-12-22T20:43:51.000Z",
-   "resume": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -1038,14 +1038,6 @@ window.ACTUS = {
    "lien": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-11T10:23:55.000Z",
    "resume": "IN THE LOOP · La rédaction · 11/12/2026 La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre…",
-   "source": "FrenchWeb",
-   "zone": "France"
-  },
-  {
-   "titre": "SEO et intelligence artificielle : comment l’expertise métier permet de concevoir ses propres outils",
-   "lien": "https://www.frenchweb.fr/seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-ses-propres-outils/900000113?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "date": "2026-12-11T06:17:17.000Z",
-   "resume": "TOPICS INDEX · Topics Index · 11/12/2026 Longtemps réservé aux développeurs, le développement d’applications informatiques devient progressivement accessible aux experts métiers grâce à l’intelligence artificielle.…",
    "source": "FrenchWeb",
    "zone": "France"
   },
