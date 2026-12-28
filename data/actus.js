@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-27T23:20:03.994Z",
+ "miseAJour": "2026-12-28T05:48:23.217Z",
  "articles": [
   {
    "titre": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
