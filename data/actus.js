@@ -1,6 +1,46 @@
 window.ACTUS = {
- "miseAJour": "2026-12-28T11:36:34.168Z",
+ "miseAJour": "2026-12-28T17:34:48.802Z",
  "articles": [
+  {
+   "titre": "6 ways to stick to your 2027 resolutions with Search",
+   "lien": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "date": "2026-12-28T16:00:00.000Z",
+   "resume": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "source": "Google (IA & Gemini)",
+   "zone": "International"
+  },
+  {
+   "titre": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "date": "2026-12-28T15:13:10.000Z",
+   "resume": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "I’m ready to hand my inbox over to AI",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "date": "2026-12-28T13:00:00.000Z",
+   "resume": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "The year AI broke our faith in the written world",
+   "lien": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "date": "2026-12-28T12:30:00.000Z",
+   "resume": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "The AI race to where?",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "date": "2026-12-28T12:00:00.000Z",
+   "resume": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "CES 2027 : le guide indispensable pour ne pas passer à côté de l’essentiel",
    "lien": "https://www.frenchweb.fr/ces-2027-le-guide-indispensable-pour-ne-pas-passer-a-cote-de-l-essentiel/900000128?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
@@ -282,14 +322,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Claude is refusing to do a ton of math now",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "date": "2026-12-23T15:13:22.000Z",
-   "resume": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Face à ChatGPT, l’Assurance maladie prépare son propre assistant IA dédié à la santé",
    "lien": "https://siecledigital.fr/2026/12/23/face-a-chatgpt-lassurance-maladie-prepare-son-propre-assistant-ia/",
    "date": "2026-12-23T15:04:37.000Z",
@@ -306,14 +338,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Friend’s AI pendant is now $999 per month",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "date": "2026-12-23T14:03:21.000Z",
-   "resume": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "\"Nous venons vous chercher\": en Allemagne, la police enquête sur un site de vente de drogues sur le dark web qu'un adolescent aurait créé à l'aide d'agents IA",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-venons-vous-chercher-en-allemagne-la-police-enquete-sur-un-site-de-vente-de-drogues-sur-le-dark-web-qu-un-adolescent-aurait-cree-a-l-aide-d-agents-ia_AN-202612230383.html",
    "date": "2026-12-23T12:34:44.000Z",
@@ -322,28 +346,12 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Meta is glasslighting me on smart glasses privacy",
-   "lien": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "date": "2026-12-23T12:30:00.000Z",
-   "resume": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "\"Elle restaure l'internet d'avant\": l'Electronic Frontier Foundation lance une extension pour supprimer les résumés générés par l'IA des résultats de recherche de Google et de Bing",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/elle-restaure-l-internet-d-avant-l-electronic-frontier-foundation-lance-une-extension-pour-supprimer-les-resumes-generes-par-l-ia-des-resultats-de-recherche-de-google-et-de-bing_AV-202612230375.html",
    "date": "2026-12-23T12:21:55.000Z",
    "resume": "Enlever le mode Aperçus IA (\"AI Overviews\"), qui résume les résultats de recherche Google avec l'intelligence artificielle, c'est désormais possible grâce à l'extension \"Just the Links\" de l'Electronic Frontier…",
    "source": "BFM Tech",
    "zone": "France"
-  },
-  {
-   "titre": "No human in the loop",
-   "lien": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "date": "2026-12-23T12:00:00.000Z",
-   "resume": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
@@ -1046,14 +1054,6 @@ window.ACTUS = {
    "lien": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
    "date": "2026-12-10T17:00:00.000Z",
    "resume": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-   "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
-   "titre": "Playground is expanding to more countries and languages around the world.",
-   "lien": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "date": "2026-12-10T17:00:00.000Z",
-   "resume": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
    "source": "Google (IA & Gemini)",
    "zone": "International"
   },

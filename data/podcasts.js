@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-28T11:36:34.168Z",
+ "miseAJour": "2026-12-28T17:34:48.802Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "« La France à Macron » (1/5) – L’émission de M6 « Qui veut être mon associé ? », reflet de la « start-up-nation » ?",
+   "lien": "https://shows.acast.com/la-story/episodes/la-france-a-macron-15-lemission-de-m6-qui-veut-etre-mon-ass",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b22d55d0cfc0e8ec37637cb/media.mp3",
+   "date": "2026-12-28T15:50:00.000Z",
+   "duree": "24 min",
+   "resume": "« LA FRANCE A MACRON » (1/5) – L’émission de M6 illustre l’essor de l’entrepreneuriat durant la décennie Macron. Dans « La Story », le podcast d’actualité des « Echos », Clara Grouzis reçoit Renaud Honoré et Gabriel Grésillon pour dresser le bilan de ces…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "Ariat: Beth Cross. How the Riding Boot Reebok Passed On Launched the World's Biggest Equestrian Brand",
    "lien": "",
@@ -563,19 +576,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 505,
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
-  },
-  {
-   "titre": "Pourquoi le Bitcoin a connu une année noire",
-   "lien": "https://shows.acast.com/la-story/episodes/pourquoi-le-bitcoin-a-connu-une-annee-noire",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b293c3ab6eab462d16ff292/media.mp3",
-   "date": "2026-12-21T15:50:00.000Z",
-   "duree": "25 min",
-   "resume": "L’année a été historiquement compliquée pour le Bitcoin. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et Samir Touzani, journaliste au service marchés, décryptent les variations qu’a connue la cryptomonnaie cette année. Lire aussi : «…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
   },
   {
    "titre": "Nilay Patel on Bill Gates, Elon Musk, and AI",
