@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-28T17:34:48.802Z",
+ "miseAJour": "2026-12-28T23:29:22.162Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Debating 2027 AI Predictions with Kevin Roose",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Debating-2027-AI-Predictions-with-Kevin-Roose-e3v7se4",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132427652/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440801402-44100-2-6aeea8435db828.mp3",
+   "date": "2026-12-28T18:00:01.000Z",
+   "duree": "55 min",
+   "resume": "NLW and The AGI Chronicles author Kevin Roose debate their predictions for how AI will change work and everyday life in 2027. They discuss why voice AI could bring back the cubicle, why personal agents might actually get less useful, whether the AI bubble…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "« La France à Macron » (1/5) – L’émission de M6 « Qui veut être mon associé ? », reflet de la « start-up-nation » ?",
    "lien": "https://shows.acast.com/la-story/episodes/la-france-a-macron-15-lemission-de-m6-qui-veut-etre-mon-ass",
@@ -550,19 +563,6 @@ window.PODCASTS = {
    "categorie": "Travail & emploi",
    "avis": 13,
    "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
-  },
-  {
-   "titre": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131933353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440134147-44100-2-419477ce0a01e.mp3",
-   "date": "2026-12-21T19:19:24.000Z",
-   "duree": "31 min",
-   "resume": "Anthropic has sparked outrage by announcing new restrictions on Claude's ability to conduct AI research while exempting its own internal models. As calls to boycott Claude spread, NLW examines Anthropic's fears of an uncontrolled intelligence explosion,…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "SpaceX vs LeCun : qui a raison sur l'IA spatiale ?",

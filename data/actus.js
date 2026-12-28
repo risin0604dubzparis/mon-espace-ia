@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2026-12-28T17:34:48.802Z",
+ "miseAJour": "2026-12-28T23:29:22.162Z",
  "articles": [
+  {
+   "titre": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "lien": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "date": "2026-12-28T22:30:28.000Z",
+   "resume": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Can a word-guessing game keep AI under control?",
+   "lien": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-28T21:27:00.000Z",
+   "resume": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "lien": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "date": "2026-12-28T20:33:01.000Z",
+   "resume": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "6 ways to stick to your 2027 resolutions with Search",
    "lien": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -101,7 +125,7 @@ window.ACTUS = {
    "titre": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "lien": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "date": "2026-12-26T21:30:32.000Z",
-   "resume": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "resume": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "source": "TechCrunch",
    "zone": "International"
   },
@@ -280,30 +304,6 @@ window.ACTUS = {
    "resume": "L’article L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "source": "Maddyness",
    "zone": "France"
-  },
-  {
-   "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "lien": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "date": "2026-12-23T22:19:38.000Z",
-   "resume": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "lien": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "date": "2026-12-23T18:51:10.000Z",
-   "resume": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "lien": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "date": "2026-12-23T18:12:10.000Z",
-   "resume": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "\"La science permet à l’humanité de rendre l’Univers intelligible \": face aux percées d'OpenAI et d'Anthropic en mathématiques, Mistral lance l'équipe Discovery, pour mettre ses IA de pointe entre les mains des chercheurs",
