@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-28T05:48:23.217Z",
+ "miseAJour": "2026-12-28T11:36:34.168Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Ariat: Beth Cross. How the Riding Boot Reebok Passed On Launched the World's Biggest Equestrian Brand",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2988351632.mp3",
+   "date": "2026-12-28T08:10:00.000Z",
+   "duree": "1 h 10",
+   "resume": "In 1990, Beth Cross and her friend Pam Parker were young consultants working on a project for Reebok. Their job was to find sports that hadn't gotten the athletic-shoe treatment yet, and they came back with one nobody at Reebok had thought about: horseback…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "What to watch in the AI economy in 2027",
+   "lien": "https://www.exponentialview.co",
+   "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/3542a080-050c-4fea-8d58-8b2acfb1b2b1/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=3542a080-050c-4fea-8d58-8b2acfb1b2b1&feed=e_GRxR9a",
+   "date": "2026-12-28T08:00:00.000Z",
+   "duree": "19 min",
+   "resume": "More than $200 billion will be spent on AI in 2026, 10 times 2024. Most companies still aren't seeing real results.",
+   "podcast": "Exponential View",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 608,
+   "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
+  },
   {
    "titre": "The 10 Most Important AI Stories of 2026",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-10-Most-Important-AI-Stories-of-2026-e3v5eod",
@@ -903,19 +929,6 @@ window.PODCASTS = {
    "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
   },
   {
-   "titre": "Lady Gaga & Atom Factory: Troy Carter. How a Down-and-Out Manager Built a Global Superstar (2017)",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5177502671.mp3",
-   "date": "2026-12-10T05:00:00.000Z",
-   "duree": "50 min",
-   "resume": "Troy Carter grew up dreaming of becoming a rapper, but discovered he was better at managing musicians. He helped take Lady Gaga from an unknown performer to a global star, helping shape both her music and her brand. Through his company Atom Factory, he then…",
-   "podcast": "How I Built This",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 29748,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
    "titre": "178. Peut-on encore freiner l'IA ? - FLAVIEN CHERVET",
    "lien": "https://shows.acast.com/sismique/episodes/6b187d85399c9f4997cab03d",
    "audio": "https://sphinx.acast.com/p/acast/s/sismique/e/6b187d85399c9f4997cab03d/media.mp3",
@@ -1182,19 +1195,6 @@ window.PODCASTS = {
    "date": "2026-11-05T15:00:00.000Z",
    "duree": "34 min",
    "resume": "Economist Noah Smith and I respond to Anthropic's IPO filing and a red Nasdaq, exploring why one company becoming the economy worries him more than a crash.",
-   "podcast": "Exponential View",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 608,
-   "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
-  },
-  {
-   "titre": "Anthropic's S-1: the AI lab that became a business",
-   "lien": "https://www.exponentialview.co",
-   "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/3919c016-436b-42ac-9c59-9c43a0172c0d/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=3919c016-436b-42ac-9c59-9c43a0172c0d&feed=e_GRxR9a",
-   "date": "2026-11-02T15:00:00.000Z",
-   "duree": "29 min",
-   "resume": "Anthropic's S-1, filed ahead of its IPO, addresses the question hanging over the whole AI boom: is any of this a real business? I walk you through its answers.",
    "podcast": "Exponential View",
    "zone": "International",
    "categorie": "IA & business",

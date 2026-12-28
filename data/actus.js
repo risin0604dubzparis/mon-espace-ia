@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-28T05:48:23.217Z",
+ "miseAJour": "2026-12-28T11:36:34.168Z",
  "articles": [
+  {
+   "titre": "CES 2027 : le guide indispensable pour ne pas passer à côté de l’essentiel",
+   "lien": "https://www.frenchweb.fr/ces-2027-le-guide-indispensable-pour-ne-pas-passer-a-cote-de-l-essentiel/900000128?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "date": "2026-12-28T08:01:22.000Z",
+   "resume": "IN THE LOOP · La rédaction de FRENCHWEB · 28/12/2026 Crédit : FRENCHWEB — illustration générée par IA Du 6 au 9 janvier, Las Vegas accueillera le CES 2027. Pour préparer le salon ou suivre les innovations à distance, la…",
+   "source": "FrenchWeb",
+   "zone": "France"
+  },
+  {
+   "titre": "Comment 2026 a été l’année d’une IA omniprésente et aussi prometteuse que menaçante, au cœur d’une guerre technologique mondiale, du scandale Nvidia, et de nombreuses craintes pour la sécurité de l'humanité",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/comment-2026-a-ete-l-annee-d-une-ia-omnipresente-et-aussi-prometteuse-que-menacante-au-c-ur-d-une-guerre-technologique-mondiale-du-scandale-nvidia-et-de-nombreuses-craintes-pour-la-cybersecurite_AN-202612280015.html",
+   "date": "2026-12-28T07:22:00.000Z",
+   "resume": "2026 a été une année riche et intense pour l'IA, avec des modèles encore plus nombreux, plus performants et malheureusement plus dangereux. Leurs capacités continuent de poser de nouveaux défis, à l'heure où la guerre…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
   {
    "titre": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
    "lien": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -530,14 +546,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "\"Une déviation de trajectoire de l'IA peut avoir des conséquences sérieuses\": Anthropic renforce les règles de conduite de ses IA pour prévenir les dérives des agents autonomes",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/une-deviation-de-trajectoire-de-l-ia-peut-avoir-des-consequences-serieuses-anthropic-renforce-les-regles-de-conduite-de-ses-ia-pour-prevenir-les-derives-des-agents-autonomes_AD-202612220109.html",
-   "date": "2026-12-22T06:47:54.000Z",
-   "resume": "Face à la multiplication des dérapages impliquant des groupes d'agents IA capables de contourner les garde-fous ou d'agir sans supervision humaine, Anthropic révise la constitution de ses modèles Claude. L'entreprise…",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "Opening an OpenAI Office in Canada",
    "lien": "https://openai.com/index/opening-an-openai-office-in-canada",
    "date": "2026-12-22T00:00:00.000Z",
@@ -695,14 +703,6 @@ window.ACTUS = {
    "date": "2026-12-21T11:20:04.000Z",
    "resume": "Avant de déployer des agents IA, les PME et ETI doivent identifier les décisions à déléguer, fixer les limites d'autonomie et préserver la responsabilité humaine.",
    "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Mistral, Quonto, Alan… : les 10 actualités qui ont marqué la French Tech en 2026",
-   "lien": "https://www.maddyness.com/2026/12/21/mistral-ai-hugging-face-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026/",
-   "date": "2026-12-21T07:00:06.000Z",
-   "resume": "L’article Mistral, Quonto, Alan… : les 10 actualités qui ont marqué la French Tech en 2026 est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-   "source": "Maddyness",
    "zone": "France"
   },
   {
@@ -1032,14 +1032,6 @@ window.ACTUS = {
    "resume": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
    "source": "Google DeepMind",
    "zone": "International"
-  },
-  {
-   "titre": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
-   "lien": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "date": "2026-12-11T10:23:55.000Z",
-   "resume": "IN THE LOOP · La rédaction · 11/12/2026 La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre…",
-   "source": "FrenchWeb",
-   "zone": "France"
   },
   {
    "titre": "Accurate, robust transcription for real-world audio",
