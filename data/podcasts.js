@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-28T23:29:22.162Z",
+ "miseAJour": "2026-12-29T06:15:19.993Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "[REDIFFUSION] \"Mariée à Claude Code\", mais pas dépendante - les conseils d'Anca Petre",
+   "lien": "https://shows.acast.com/ia-encore-du-taf/episodes/mariee-a-claude-code-avec-anca-petre",
+   "audio": "https://sphinx.acast.com/p/open/s/687be06d0de40e9a7ca282f0/e/6b324009c96cb92e48e559b4/media.mp3",
+   "date": "2026-12-29T05:00:00.000Z",
+   "duree": "21 min",
+   "resume": "Elle dit être \"mariée à Claude Code\". Pourtant, Anca Petre ne considère pas l'intelligence artificielle comme un substitut à son cerveau ni à son expertise. C'est même tout le contraire. Docteure en pharmacie, entrepreneure, cofondatrice de MedShake Studio,…",
+   "podcast": "IA encore du taf ?!",
+   "zone": "France",
+   "categorie": "Travail & emploi",
+   "avis": 13,
+   "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
+  },
   {
    "titre": "Debating 2027 AI Predictions with Kevin Roose",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Debating-2027-AI-Predictions-with-Kevin-Roose-e3v7se4",
@@ -1122,19 +1135,6 @@ window.PODCASTS = {
    "categorie": "IA & business",
    "avis": 130,
    "image": "https://assets.pippa.io/shows/64d7fb0db4d0da0010a2f09d/1699797832797-0fc1005eb1d2c4718df565804169d563.jpeg"
-  },
-  {
-   "titre": "#55 Moi, Vincenzo Vinzi, président : je rendrais la formation à l’IA obligatoire dès le collège",
-   "lien": "https://shows.acast.com/ia-encore-du-taf/episodes/moi-vincenzo-vinzi-president-formation-ia-au-college",
-   "audio": "https://sphinx.acast.com/p/open/s/687be06d0de40e9a7ca282f0/e/6b048ad4236627a4473fb1a9/media.mp3",
-   "date": "2026-11-24T05:00:00.000Z",
-   "duree": "2 min",
-   "resume": "Rendre obligatoire la formation à l’IA (et avec l’IA), dès le collège. Dans « Moi, président ! », le bonus d’« IA encore du taf ?! », je demande à chaque invité quelle décision il prendrait pour mettre l’intelligence artificielle au service du monde du…",
-   "podcast": "IA encore du taf ?!",
-   "zone": "France",
-   "categorie": "Travail & emploi",
-   "avis": 13,
-   "image": "https://assets.pippa.io/shows/687be06d0de40e9a7ca282f0/1770060149306-4b025fa2-7324-4c56-a485-425c8bd58e89.jpeg"
   },
   {
    "titre": "Gemini and the path to AGI with Koray Kavukcuoglu",
