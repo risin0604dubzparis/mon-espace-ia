@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-29T11:36:36.359Z",
+ "miseAJour": "2026-12-29T17:33:33.002Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -175,6 +175,19 @@ window.PODCASTS = {
  ],
  "episodes": [
   {
+   "titre": "« La France à Macron » (2/5) - Quand Angèle raconte les évolutions d'une société que le président n'a pas vues",
+   "lien": "https://shows.acast.com/la-story/episodes/la-france-a-macron-25-quand-angele-raconte-les-evolutions-d",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b22ce4c0cfc0e8ec371046c/media.mp3",
+   "date": "2026-12-29T15:50:00.000Z",
+   "duree": "26 min",
+   "resume": "« LA FRANCE A MACRON » (2/5) – Angèle a su saisir l’époque et la société dans laquelle a gouverné le président pendant dix ans. Dans « La Story », le podcast d’actualité des « Echos », Clara Grouzis reçoit Renaud Honoré et Gabriel Grésillon pour dresser le…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
+  {
    "titre": "Pivot Predictions: Big Tech Stocks, OpenAI vs. Anthropic, and President Scaramucci?",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5728503080.mp3",
@@ -253,7 +266,7 @@ window.PODCASTS = {
    "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
   },
   {
-   "titre": "Ariat: Beth Cross. How the Riding Boot Reebok Passed On Launched the World's Biggest Equestrian Brand",
+   "titre": "Ariat: Beth Cross. The Consulting Assignment that Launched the World's Biggest Equestrian Brand",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2988351632.mp3",
    "date": "2026-12-28T08:10:00.000Z",
@@ -537,19 +550,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 505,
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
-  },
-  {
-   "titre": "Ce que l'affaire Maggi de 1914 nous apprend sur les fake news",
-   "lien": "https://shows.acast.com/la-story/episodes/ce-que-laffaire-maggi-de-1914-nous-apprend-sur-les-fake-news",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b2a6c263e52a5fbbe852f31/media.mp3",
-   "date": "2026-12-22T15:50:00.000Z",
-   "duree": "39 min",
-   "resume": "La désinformation ne date pas des réseaux sociaux. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et Caroline Michel-Aguirre, journaliste et autrice, racontent l’affaire Maggi, une histoire de fake news lancée par le journal royaliste…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
   },
   {
    "titre": "The Case for Federal AI Regulation, Big Tech’s Likeability Gap, and Eldercare Struggles",

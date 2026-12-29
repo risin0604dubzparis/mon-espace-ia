@@ -1,6 +1,86 @@
 window.ACTUS = {
- "miseAJour": "2026-12-29T11:36:36.359Z",
+ "miseAJour": "2026-12-29T17:33:33.002Z",
  "articles": [
+  {
+   "titre": "Sam Altman, Dario Amodei, Elon Musk... Les grands patrons de l'IA convoqués par le Congrès américain le 9 février pour mieux réguler cette technologie",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/sam-altman-dario-amodei-elon-musk-les-grands-patrons-de-l-ia-convoques-par-le-congres-americain-le-9-fevrier-pour-mieux-reguler-cette-technologie_AD-202612290373.html",
+   "date": "2026-12-29T16:45:14.000Z",
+   "resume": "Cherchant à définir un cadre réglementaire pour l'IA, avec des \"garde-fous solides et applicables\", le Congrès américain auditionnera les grands patrons du secteur le 9 février.",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "lien": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "date": "2026-12-29T16:05:00.000Z",
+   "resume": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "AI will get cheaper to use, and pricier to build, in 2027",
+   "lien": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "date": "2026-12-29T15:45:00.000Z",
+   "resume": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
+   "date": "2026-12-29T15:28:04.000Z",
+   "resume": "Après avoir désactivé un module d'inspection des postes de travail intégré à Claude Desktop, Anthropic reconnaît avoir mené une expérimentation similaire sur ses applications mobiles. Si les comptes Team et Enterprise…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Reflection AI fait tourner Beam 1.0 sur quatre GPU Nvidia B300",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300",
+   "date": "2026-12-29T15:15:50.000Z",
+   "resume": "Grâce à la quantification en FP8 et NVFP4, le modèle de 501 milliards de paramètres de Reflection AI conserve sa fenêtre de contexte d'un million de tokens sur quatre GPU Nvidia B300, contre huit en BF16. Les essais de…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "40 projets de datacenters en Essonne: cinq organisations environnementales craignent une pollution sonore, des rejets de chaleur et une consommation électrique massive",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/40-projets-de-datacenters-en-essonne-cinq-organisations-environnementales-craignent-une-pollution-sonore-des-rejets-de-chaleur-et-une-consommation-electrique-massive_AV-202612290325.html",
+   "date": "2026-12-29T14:37:43.000Z",
+   "resume": "Cinq collectifs et associations ont annoncé leur intention de manifester devant la préfecture de l'Essonne le 6 janvier contre les projets de data centers dans le département. Elles exigent un moratoire et une véritable…",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
+  {
+   "titre": "PlayStation has been training AI on your personal data for months",
+   "lien": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "date": "2026-12-29T13:57:14.000Z",
+   "resume": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts",
+   "date": "2026-12-29T13:24:53.000Z",
+   "resume": "Entre janvier et septembre 2026, la consommation de tokens de McKinsey a été multipliée par 30 environ et les dépenses associées par six, selon le Financial Times. Sans imposer de plafond, le cabinet de conseil revoit…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Claude’s office suite is a logical step toward workplace slopification",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "date": "2026-12-29T13:00:00.000Z",
+   "resume": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "A guide to Congress’ big plans for Big Tech",
+   "lien": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "date": "2026-12-29T13:00:00.000Z",
+   "resume": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "Anthropic removes Claude feature that silently scanned your devices",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -178,14 +258,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Why tech made us feel insane this year",
-   "lien": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "date": "2026-12-24T16:01:28.000Z",
-   "resume": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
    "titre": "L’IA s’invite dans l’ERP : comment Business Central réconcilie enfin logistique et finance ?",
    "lien": "https://siecledigital.fr/2026/12/24/lia-sinvite-dans-lerp-comment-business-central-reconcilie-enfin-logistique-et-finance/",
    "date": "2026-12-24T15:23:08.000Z",
@@ -208,14 +280,6 @@ window.ACTUS = {
    "resume": "Soupçonnée de détournement de puces Nvidia de dernière génération vers la Chine, la société Megaspeed va être inculpée par un tribunal de Singapour. La justice enquête sur la société depuis février 2025. Les Etats-Unis…",
    "source": "BFM Tech",
    "zone": "France"
-  },
-  {
-   "titre": "Popular to-do app Things now works with ChatGPT and Claude",
-   "lien": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "date": "2026-12-24T15:00:00.000Z",
-   "resume": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "Face aux cyberattaques IA, Cloudflare enregistre une hausse de 3 000 % des demandes d’assistance en décembre",
@@ -250,36 +314,12 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "date": "2026-12-24T13:08:03.000Z",
-   "resume": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
    "date": "2026-12-24T12:30:00.000Z",
    "resume": "Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de recherche en Allemagne et prévoit de déployer ses…",
    "source": "Le Monde Informatique",
    "zone": "France"
-  },
-  {
-   "titre": "The night sky is not your server farm",
-   "lien": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "date": "2026-12-24T12:00:00.000Z",
-   "resume": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "date": "2026-12-24T10:50:37.000Z",
-   "resume": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to,…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
@@ -506,51 +546,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "\"Les agissements des États-Unis\" sont \"particulièrement répréhensibles\": la Chine critique les restrictions sur les exportations de puces votées par le Congrès américain et promet des \"contre-mesures\"",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/les-agissements-des-etats-unis-sont-particulierement-reprehensibles-la-chine-critique-les-restrictions-sur-les-exportations-de-puces-votees-par-le-congres-americain-et-promet-des-contre-mesures_AD-202612220303.html",
-   "date": "2026-12-22T10:30:36.000Z",
-   "resume": "Après l'adoption de mesures par le Congrès américain restreignant les exportations de puces, la Chine réagit, et exhorte les Etats-Unis \"à mettre immédiatement fin à leurs pratiques erronées\".",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "OpenAI lance GPT-6.2 Cyber",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
-   "date": "2026-12-22T10:30:30.000Z",
-   "resume": "Avec GPT-6.2 Cyber, OpenAI renforce son offensive sur le marché de la cybersécurité. Le modèle spécialisé dans la recherche de vulnérabilités et le développement de correctifs affiche un score de 82,7 % sur ExploitBench…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Comment PIGMENT a construit sa valeur en sept ans",
    "lien": "https://www.frenchweb.fr/comment-pigment-a-construit-sa-valeur-en-sept-ans/900000127?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-22T09:50:11.000Z",
    "resume": "AI FIRST · Richard Menneveux · 22/12/2026 Crédit : FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb De la planification financière à l’intelligence artificielle agentique, Eléonore Crespo et Romain…",
    "source": "FrenchWeb",
-   "zone": "France"
-  },
-  {
-   "titre": "\"Nous avons toujours l'intention d'augmenter notre capacité de production\": ASML, géant européen de l'industrie des semi-conducteurs, \"prend acte\" des restrictions américaines, sans changer ses prévisions",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/nous-avons-toujours-l-intention-d-augmenter-notre-capacite-de-production-asml-geant-europeen-de-l-industrie-des-semiconducteurs-prend-acte-des-restrictions-americaines-sans-changer-ses-previsions_AD-202612220254.html",
-   "date": "2026-12-22T09:20:13.000Z",
-   "resume": "Malgré les restrictions sur les exportations adoptées par le congrès américain, ASML, qui produit les machines gigantesques qui permettent de produire des puces, compte tout de même augmenter sa production.",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
-   "titre": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
-   "date": "2026-12-22T08:40:00.000Z",
-   "resume": "En deux mois, Mistral AI a réduit de 57 % le taux d’erreur de son modèle de transcription en français, selon les tests de David AI. La start-up améliore également ses outils de synthèse vocale et de clonage de voix, à…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
-   "date": "2026-12-22T08:30:00.000Z",
-   "resume": "Avec Claude Opus 5.6 et Sonnet 5.6, Anthropic améliore les capacités de ses modèles en développement logiciel agentique et en raisonnement visuel, sans augmenter leurs tarifs unitaires. Leur lancement s'accompagne de…",
-   "source": "Le Monde Informatique",
    "zone": "France"
   },
   {
