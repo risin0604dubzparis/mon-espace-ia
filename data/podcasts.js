@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-29T06:15:19.993Z",
+ "miseAJour": "2026-12-29T11:36:36.359Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,45 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Pivot Predictions: Big Tech Stocks, OpenAI vs. Anthropic, and President Scaramucci?",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5728503080.mp3",
+   "date": "2026-12-29T11:00:00.000Z",
+   "duree": "48 min",
+   "resume": "Kara and Scott check their predictions track record for 2026 and make new calls for 2027. Can OpenAI catch up to Anthropic? Why is Scott bullish on bonds? Could Meta take on YouTube? Will Trump still be calling the shots in the GOP? And could the Mooch end up…",
+   "podcast": "Pivot",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 9145,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "Tech and love: more connected, more isolated, with Match Group's Spencer Rascoff and Maya Shankar",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/9df692ef-d649-4e4c-895c-77d00cb4caaa.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-29T10:00:00.000Z",
+   "duree": "23 min",
+   "resume": "The CEO of a dating app company says his goal is for you to delete the app. Spencer Rascoff, who spent about 15 years at Zillow before taking over Match Group, the parent of Tinder, Hinge, and Match.com, joins cognitive scientist and author Maya Shankar, live…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
+  {
+   "titre": "Spécial – Où on en sera dans 20 ans ?",
+   "lien": "https://frenchspin.fr/2026/12/special-ou-on-en-sera-dans-20-ans-rdv-tech/",
+   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b19367494cc81165fae9448/media.mp3",
+   "date": "2026-12-29T09:00:00.000Z",
+   "duree": "59 min",
+   "resume": "Au programme: A l’occasion de mes 20 ans de podcast, on a imaginé les possibles futurs de la tech dans 20 ans. Infos: Animé par Patrick Beja ( Bluesky ), Jérôme Keinborg ( Bluesky ), Marion Doumeingts ( Instagram , Bluesky , Twitter ) et par Guillaume Vendé (…",
+   "podcast": "Le RDV Tech",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 171,
+   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
+  },
   {
    "titre": "[REDIFFUSION] \"Mariée à Claude Code\", mais pas dépendante - les conseils d'Anca Petre",
    "lien": "https://shows.acast.com/ia-encore-du-taf/episodes/mariee-a-claude-code-avec-anca-petre",
@@ -838,19 +877,6 @@ window.PODCASTS = {
    "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
-   "titre": "Southwest's Bob Jordan on seating shake-ups, $1B fuel bills, and grounded skies",
-   "lien": "",
-   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/bca30c68-a623-46b1-a382-bd95e8dff656.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-12-15T10:00:00.000Z",
-   "duree": "32 min",
-   "resume": "It's been a turbulent year for airlines, yet Southwest is reportedly one of only three carriers on track for profitability. CEO Bob Jordan joins host Bob Safian to explain how the airline got there. He scrapped open seating, added premium lounges, and pushed…",
-   "podcast": "Masters of Scale",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 3959,
-   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
-  },
-  {
    "titre": "#58 \"Rester capable\" à l’ère de l’IA - avec Jean-Noël Chaintreuil, analyste RH et consultant indépendant",
    "lien": "https://shows.acast.com/ia-encore-du-taf/episodes/rester-capable-a-lere-de-lia-avec-jean-noel-chaintreuil",
    "audio": "https://sphinx.acast.com/p/open/s/687be06d0de40e9a7ca282f0/e/6b204082a4ef7152c95fa4af/media.mp3",
@@ -966,19 +992,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 171,
    "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
-  },
-  {
-   "titre": "Tesla and SpaceX Call It Off, Schumer Eyes Retirement, and Trump’s TikTok Money",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7247674894.mp3",
-   "date": "2026-12-08T11:00:00.000Z",
-   "duree": "57 min",
-   "resume": "Scott and Kara break down the canceled Tesla and SpaceX merger, along with Wall Street’s new (and unpopular) 23/5 trading period. The two also discuss the latest on Jensen Huang, including Attorney General Todd Blanche’s defense of Huang and Nvidia. Then,…",
-   "podcast": "Pivot",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 9145,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "🏖️ À la plage pendant que ses agents IA travaillent : Julien Talbot et Hermes Agent",
@@ -1109,19 +1122,6 @@ window.PODCASTS = {
    "categorie": "IA & business",
    "avis": 197,
    "image": "https://image.simplecastcdn.com/images/69d76c2c-4017-4f2f-8838-a33d03d55657/efed23b2-7898-47ae-a8a9-027226017a2d/3000x3000/podcast-20platform-20cover.jpg?aid=rss_feed"
-  },
-  {
-   "titre": "Jensen Huang, le retour du Jensen – RDV Tech",
-   "lien": "https://frenchspin.fr/2026/11/jensen-huang-le-retour-du-jensen-rdv-tech/",
-   "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b05a0daa1933fc906e7d381/media.mp3",
-   "date": "2026-11-24T15:00:00.000Z",
-   "duree": "1 h 36",
-   "resume": "Au programme: Jensen Huang, le retour iPhone Duo: Apple sacrifie la sécurité…? Olala, nouveau champion IA français ? GTA VI – comprendre le phénomène Le reste de l’actualité Infos: Animé par Patrick Beja ( Bluesky ), Guillaume Vendé ( Bluesky ) et Nelly…",
-   "podcast": "Le RDV Tech",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 171,
-   "image": "https://assets.pippa.io/shows/6166a46e86d7b1246b20b4ed/1739304560204-35f26abf-cf6e-4b36-9df7-c34ed567dce2.jpeg"
   },
   {
    "titre": "🧠 « La superintelligence est déjà là » : il ouvre la boîte noire de l'IA – Raphaël Sarfati",

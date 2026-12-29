@@ -1,6 +1,14 @@
 window.ACTUS = {
- "miseAJour": "2026-12-29T06:15:19.993Z",
+ "miseAJour": "2026-12-29T11:36:36.359Z",
  "articles": [
+  {
+   "titre": "Anthropic removes Claude feature that silently scanned your devices",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "date": "2026-12-29T11:11:29.000Z",
+   "resume": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "AI’s gift to workers in 2027 could be more security holes to patch",
    "lien": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -312,14 +320,6 @@ window.ACTUS = {
    "resume": "La start-up française Mistral a annoncé le lancement de \"Mistral Discovery\", une équipe de recherche scientifique qui, contrairement à OpenAI et Anthropic, jouera la carte de l'ouverture et communiquera les méthodes et…",
    "source": "BFM Tech",
    "zone": "France"
-  },
-  {
-   "titre": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "date": "2026-12-23T16:07:21.000Z",
-   "resume": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety…",
-   "source": "The Verge",
-   "zone": "International"
   },
   {
    "titre": "Face à ChatGPT, l’Assurance maladie prépare son propre assistant IA dédié à la santé",
