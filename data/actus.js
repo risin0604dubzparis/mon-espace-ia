@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-29T17:33:33.002Z",
+ "miseAJour": "2026-12-29T23:22:57.827Z",
  "articles": [
+  {
+   "titre": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "date": "2026-12-29T22:44:41.000Z",
+   "resume": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point,…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "lien": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "date": "2026-12-29T20:15:00.000Z",
+   "resume": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Sam Altman, Dario Amodei, Elon Musk... Les grands patrons de l'IA convoqués par le Congrès américain le 9 février pour mieux réguler cette technologie",
    "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/sam-altman-dario-amodei-elon-musk-les-grands-patrons-de-l-ia-convoques-par-le-congres-americain-le-9-fevrier-pour-mieux-reguler-cette-technologie_AD-202612290373.html",
@@ -40,6 +56,22 @@ window.ACTUS = {
    "resume": "Grâce à la quantification en FP8 et NVFP4, le modèle de 501 milliards de paramètres de Reflection AI conserve sa fenêtre de contexte d'un million de tokens sur quatre GPU Nvidia B300, contre huit en BF16. Les essais de…",
    "source": "Le Monde Informatique",
    "zone": "France"
+  },
+  {
+   "titre": "60 of our biggest announcements in 2026",
+   "lien": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "date": "2026-12-29T15:00:00.000Z",
+   "resume": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "source": "Google (IA & Gemini)",
+   "zone": "International"
+  },
+  {
+   "titre": "The latest AI news we announced in December 2026",
+   "lien": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "date": "2026-12-29T15:00:00.000Z",
+   "resume": "Here are Google’s latest AI updates from December 2026",
+   "source": "Google (IA & Gemini)",
+   "zone": "International"
   },
   {
    "titre": "40 projets de datacenters en Essonne: cinq organisations environnementales craignent une pollution sonore, des rejets de chaleur et une consommation électrique massive",
@@ -238,22 +270,6 @@ window.ACTUS = {
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
    "date": "2026-12-25T12:00:00.000Z",
    "resume": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "lien": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "date": "2026-12-24T22:32:42.000Z",
-   "resume": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "date": "2026-12-24T18:00:00.000Z",
-   "resume": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" -…",
    "source": "The Verge",
    "zone": "International"
   },
@@ -938,14 +954,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "3 things we learned from 60 million AI interactions",
-   "lien": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "date": "2026-12-15T14:00:00.000Z",
-   "resume": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-   "source": "Google (IA & Gemini)",
-   "zone": "International"
-  },
-  {
    "titre": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
    "lien": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "date": "2026-12-15T12:00:00.000Z",
@@ -1047,14 +1055,6 @@ window.ACTUS = {
    "date": "2026-12-10T17:06:40.000Z",
    "resume": "",
    "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "New updates to SynthID Detector",
-   "lien": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "date": "2026-12-10T17:00:00.000Z",
-   "resume": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-   "source": "Google (IA & Gemini)",
    "zone": "International"
   },
   {

@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-29T17:33:33.002Z",
+ "miseAJour": "2026-12-29T23:22:57.827Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "How I Use AI Now vs. a Year Ago",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-I-Use-AI-Now-vs--a-Year-Ago-e3vav27",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132528647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F440931246-44100-2-b94cffd0500ce.mp3",
+   "date": "2026-12-29T18:00:00.000Z",
+   "duree": "29 min",
+   "resume": "NLW breaks down how dramatically his use of AI has changed in just 12 months, from building custom teams of agents to directing entire projects by voice. He shares which once-essential AI practices he’s abandoned, what’s replaced them and how to get more out…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "« La France à Macron » (2/5) - Quand Angèle raconte les évolutions d'une société que le président n'a pas vues",
    "lien": "https://shows.acast.com/la-story/episodes/la-france-a-macron-25-quand-angele-raconte-les-evolutions-d",
@@ -524,19 +537,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 297,
    "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
-  },
-  {
-   "titre": "Claude Opus 5.6: Everything You Need to Know",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/Claude-Opus-5-6-Everything-You-Need-to-Know-e3urnjp",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132029497/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440268554-44100-2-2b27836d4c2d4.mp3",
-   "date": "2026-12-23T00:29:50.000Z",
-   "duree": "26 min",
-   "resume": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6, with its new flagship claiming the top spot across a wide range of benchmarks. NLW breaks down the performance and pricing, shares his own hands-on tests, digs into wildly divergent early reactions, and…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "Jancovici vs Data Centers : Qui freine l’IA en France ?",
