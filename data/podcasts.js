@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-29T23:22:57.827Z",
+ "miseAJour": "2026-12-30T05:41:57.525Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "HORS-SÉRIE - Ce qui va changer sur GDIY en 2027 - avec Clémence",
+   "lien": "",
+   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/cfa3b706-cc83-40cb-82bb-1fdfddc4f0a8.mp3?_=1798554371",
+   "date": "2026-12-30T03:00:00.000Z",
+   "duree": "54 min",
+   "resume": "La tradition continue, mais elle évolue un peu. Pour la quatrième fois, je partage le micro avec Clémence pour notre bilan, et elle est désormais mon associée. Cette année, c'est donc la première assemblée générale de Collision Productions. On se souviendra…",
+   "podcast": "Génération Do It Yourself",
+   "zone": "France",
+   "categorie": "Entrepreneuriat",
+   "avis": 297,
+   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
+  },
   {
    "titre": "How I Use AI Now vs. a Year Ago",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-I-Use-AI-Now-vs--a-Year-Ago-e3vav27",
@@ -654,19 +667,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 29748,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "#586 - VO - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?",
-   "lien": "",
-   "audio": "https://audio.audiomeans.fr/file/TeZdlYHxBw/6c44fb47-50a3-4174-b6fd-3235c6e5fa10.mp3?_=1797588369",
-   "date": "2026-12-20T03:00:00.000Z",
-   "duree": "2 h 06",
-   "resume": "Retrouvez l'épisode en version française ici : https://www.gdiy.fr/podcast/jack-clark-anthropic-fr/ Whether we like it or not, AI frightens us, in one way or another.That is the nature of great upheavals. From the steam engine to the internet, every time the…",
-   "podcast": "Génération Do It Yourself",
-   "zone": "France",
-   "categorie": "Entrepreneuriat",
-   "avis": 297,
-   "image": "https://static.audiomeans.fr/img/podcast/517cf746-773f-429d-a6dc-32de3310e20d.jpg"
   },
   {
    "titre": "AI cracked math's hardest problems. Here's why this matters",

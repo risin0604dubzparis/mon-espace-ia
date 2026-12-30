@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-29T23:22:57.827Z",
+ "miseAJour": "2026-12-30T05:41:57.525Z",
  "articles": [
+  {
+   "titre": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "lien": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "date": "2026-12-30T00:02:26.000Z",
+   "resume": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "lien": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "date": "2026-12-29T23:23:56.000Z",
+   "resume": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
    "lien": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -246,22 +262,6 @@ window.ACTUS = {
    "lien": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "date": "2026-12-26T21:30:32.000Z",
    "resume": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "lien": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "date": "2026-12-26T18:25:12.000Z",
-   "resume": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "2026 was the year AI pace-quitting became a thing",
-   "lien": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "date": "2026-12-25T23:25:29.000Z",
-   "resume": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
    "source": "TechCrunch",
    "zone": "International"
   },
