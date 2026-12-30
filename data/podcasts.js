@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-30T05:41:57.525Z",
+ "miseAJour": "2026-12-30T11:30:04.975Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "The Truth About How AI Is Changing Work — With Molly Graham",
+   "lien": "",
+   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP7059814997.mp3",
+   "date": "2026-12-30T11:00:00.000Z",
+   "duree": "1 h 05",
+   "resume": "Molly Graham is the host of TED’s WorkLife podcast. Graham joins Big Technology to discuss how AI will change work in 2027. Tune in to hear whether AI is already eliminating jobs, why companies are quietly freezing hiring, and how to build a career in an…",
+   "podcast": "Big Technology Podcast",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 638,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
   {
    "titre": "HORS-SÉRIE - Ce qui va changer sur GDIY en 2027 - avec Clémence",
    "lien": "",
@@ -927,19 +940,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 3175,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "AI Buildout in Trouble?, Sam Altman’s Future, Dario Unleashed",
-   "lien": "",
-   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP3621508714.mp3",
-   "date": "2026-12-12T01:29:00.000Z",
-   "duree": "55 min",
-   "resume": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) The growing troubles facing the AI infrastructure buildout 2) Nvidia's reluctance to backstop neocloud financing 3) How rising interest rates and political…",
-   "podcast": "Big Technology Podcast",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 638,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Microsoft’s AI Warning, Trump’s Ukraine Threat, and Guest Zohran Mamdani",

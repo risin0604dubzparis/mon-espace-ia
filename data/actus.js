@@ -1,6 +1,14 @@
 window.ACTUS = {
- "miseAJour": "2026-12-30T05:41:57.525Z",
+ "miseAJour": "2026-12-30T11:30:04.975Z",
  "articles": [
+  {
+   "titre": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "lien": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "date": "2026-12-30T11:00:48.000Z",
+   "resume": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "lien": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -263,14 +271,6 @@ window.ACTUS = {
    "date": "2026-12-26T21:30:32.000Z",
    "resume": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Jensen Huang and the dark side of the founder myth",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "date": "2026-12-25T12:00:00.000Z",
-   "resume": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
-   "source": "The Verge",
    "zone": "International"
   },
   {
