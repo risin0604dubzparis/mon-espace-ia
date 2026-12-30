@@ -1,6 +1,54 @@
 window.ACTUS = {
- "miseAJour": "2026-12-30T11:30:04.975Z",
+ "miseAJour": "2026-12-30T17:30:26.728Z",
  "articles": [
+  {
+   "titre": "How to get the AI pop-ups in your Google Docs to go away",
+   "lien": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "date": "2026-12-30T15:27:00.000Z",
+   "resume": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "lien": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "date": "2026-12-30T14:28:47.000Z",
+   "resume": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "date": "2026-12-30T13:00:00.000Z",
+   "resume": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
+   "date": "2026-12-30T13:00:00.000Z",
+   "resume": "Dans une conversation privée révélée par le New York Times, Alexandr Wang dénigrait les capacités intellectuelles humaines et évoquait le remplacement des travailleurs par l'IA. Il a présenté ses excuses sur X pour le…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "The year AI hacked it all",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "date": "2026-12-30T12:00:00.000Z",
+   "resume": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "Il avait qualifié les humains \"d'attardés\": le patron de l'IA de Meta s'excuse, expliquant qu'on lui avait expressément demandé \"d'explorer en petit comité des scénarios provocateurs\"",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/il-avait-qualifie-les-humains-d-attardes-le-patron-de-l-ia-de-meta-s-excuse-expliquant-qu-on-lui-avait-expressement-demande-d-explorer-en-petit-comite-des-scenarios-provocateurs_AD-202612300289.html",
+   "date": "2026-12-30T11:08:28.000Z",
+   "resume": "Le patron de l'IA chez Meta, Alexandr Wang, a présenté ses excuses sur le réseau social X après que le New York Times a révélé les propos choquants qu'il avait tenus lors d'une rencontre privée cet été.",
+   "source": "BFM Tech",
+   "zone": "France"
+  },
   {
    "titre": "Google pulls yet another Pixel AI feature that it hyped at launch",
    "lien": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
@@ -186,30 +234,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "I’m ready to hand my inbox over to AI",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-   "date": "2026-12-28T13:00:00.000Z",
-   "resume": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "The year AI broke our faith in the written world",
-   "lien": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-   "date": "2026-12-28T12:30:00.000Z",
-   "resume": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "The AI race to where?",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-   "date": "2026-12-28T12:00:00.000Z",
-   "resume": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "CES 2027 : le guide indispensable pour ne pas passer à côté de l’essentiel",
    "lien": "https://www.frenchweb.fr/ces-2027-le-guide-indispensable-pour-ne-pas-passer-a-cote-de-l-essentiel/900000128?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-28T08:01:22.000Z",
@@ -263,14 +287,6 @@ window.ACTUS = {
    "date": "2026-12-27T14:50:31.000Z",
    "resume": "",
    "source": "Google DeepMind",
-   "zone": "International"
-  },
-  {
-   "titre": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "lien": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "date": "2026-12-26T21:30:32.000Z",
-   "resume": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-   "source": "TechCrunch",
    "zone": "International"
   },
   {
@@ -530,14 +546,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Alors que les États-Unis cherchent à restreindre l'accès de Pékin aux puces américaines les plus avancées, la start-up chinoise Moonshot AI lance un modèle capable de fonctionner sur des puces, elles aussi, chinoises",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/alors-que-les-etats-unis-cherchent-a-restreindre-l-acces-de-pekin-aux-puces-americaines-les-plus-avancees-la-start-up-chinoise-moonshot-ai-lance-un-modele-capable-de-fonctionner-sur-des-puces-elles-aussi-chinoises_AD-202612220418.html",
-   "date": "2026-12-22T13:48:00.000Z",
-   "resume": "La jeune pousse chinoise Moonshot AI a lancé mardi Kimi K3.2 Flash, un modèle capable de fonctionner dans des centres de données utilisant des puces avancées conçues par Huawei ou encore Alibaba.",
-   "source": "BFM Tech",
-   "zone": "France"
-  },
-  {
    "titre": "An update on OpenAI’s approach to safety cases",
    "lien": "https://openai.com/index/openai-safety-cases-update",
    "date": "2026-12-22T12:00:00.000Z",
@@ -550,14 +558,6 @@ window.ACTUS = {
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
    "date": "2026-12-22T11:44:32.000Z",
    "resume": "Box enrichit son plugin pour Claude afin de permettre aux agents IA de traiter des fichiers complexes et d'enregistrer leurs productions dans sa plateforme de gestion documentaire. Le fournisseur s'appuie sur une…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
-   "titre": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
-   "date": "2026-12-22T11:08:27.000Z",
-   "resume": "Meta veut faire communiquer les assistants IA personnels sans que leurs utilisateurs aient à coordonner chaque échange. Avec Muse Network, les agents peuvent organiser des activités communes, partager des informations…",
    "source": "Le Monde Informatique",
    "zone": "France"
   },
