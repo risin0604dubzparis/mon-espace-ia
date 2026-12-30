@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2026-12-30T17:30:26.728Z",
+ "miseAJour": "2026-12-30T23:25:06.042Z",
  "articles": [
   {
    "titre": "How to get the AI pop-ups in your Google Docs to go away",

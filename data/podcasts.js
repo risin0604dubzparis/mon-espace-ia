@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-30T17:30:26.728Z",
+ "miseAJour": "2026-12-30T23:25:06.042Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "A 2027 AI Strategy Playbook for Your Team",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/A-2027-AI-Strategy-Playbook-for-Your-Team-e3vem0n",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132650455/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F441090167-44100-2-35d6e25b512988.mp3",
+   "date": "2026-12-30T19:42:23.000Z",
+   "duree": "1 h 03",
+   "resume": "NLW and Nufar Gaspar walk through a practical framework for building your team’s AI strategy for 2027. Organized around 10 essential questions, the guide covers how to set ambitious business goals, allocate AI budgets, decide what to build vs. buy, redesign…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
   {
    "titre": "« La France à Macron » (3/5) - Comment la série « Baron noir » avait prédit le macronisme",
    "lien": "https://shows.acast.com/la-story/episodes/la-france-a-macron-35-comment-la-serie-baron-noir-avait-pre",
@@ -472,19 +485,6 @@ window.PODCASTS = {
    "categorie": "Entrepreneuriat",
    "avis": 29748,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "The Coming Two-Tier AI Economy",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Coming-Two-Tier-AI-Economy-e3utqq8",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132098312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440365587-44100-2-d6dfa7c677b988.mp3",
-   "date": "2026-12-23T22:27:55.000Z",
-   "duree": "33 min",
-   "resume": "OpenAI’s new Voyager program gives select partners exclusive access to GPT Ada. NLW explores whether the changing economics of AI will create a permanent divide between those with access to the most powerful models and everyone else. In the headlines:…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
   },
   {
    "titre": "Face au réel - L'humanité et la connaissance ✨🎄",
