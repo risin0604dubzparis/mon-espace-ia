@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-31T11:35:02.317Z",
+ "miseAJour": "2026-12-31T17:34:31.210Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "15 AI Ideas That Will Define 2027",
+   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-AI-Ideas-That-Will-Define-2027-e3vgshf",
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132722671/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F441185238-44100-2-f22b9a2523d828.mp3",
+   "date": "2026-12-31T17:00:00.000Z",
+   "duree": "26 min",
+   "resume": "Will AI labs keep their most powerful models for themselves? What happens to advertising when AI agents do our shopping? NLW explores 15 big ideas that could shape 2027, from recursive self-improvement and automated science to cognitive inequality, and the…",
+   "podcast": "The AI Daily Brief",
+   "zone": "International",
+   "categorie": "IA & business",
+   "avis": 929,
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
+  },
+  {
+   "titre": "« La France à Macron » (4/5) - Tibo Inshape ou la politique à l'ère des réseaux sociaux",
+   "lien": "https://shows.acast.com/la-story/episodes/la-france-a-macron-45-tibo-inshape-ou-la-politique-a-lere-d",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b2b8a8783f1f99f6470b7b9/media.mp3",
+   "date": "2026-12-31T15:50:00.000Z",
+   "duree": "21 min",
+   "resume": "« LA FRANCE A MACRON » (4/5) – Les influenceurs comme Tibo Inshape sont devenus de véritables marques et les responsables politiques ne peuvent pas ignorer le pouvoir des réseaux sociaux. Dans « La Story », le podcast d’actualité des « Echos », Clara Grouzis…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "Lessons from launching 175 startups, with Bill Gross",
    "lien": "",
@@ -461,19 +487,6 @@ window.PODCASTS = {
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
-   "titre": "6 Things to Build With AI Before 2027",
-   "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/6-Things-to-Build-With-AI-Before-2027-e3uv17m",
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132137654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440420721-44100-2-1601c27bae657.mp3",
-   "date": "2026-12-24T17:00:01.000Z",
-   "duree": "43 min",
-   "resume": "NLW and Nufar Gaspar introduce the AIDB Holiday Hack, six fun projects to sharpen your AI and agent skills over the holidays, from building a second brain to creating your own video game. Get started at aidbholiday.com . NEW: How We Got Here - How Ozempic…",
-   "podcast": "The AI Daily Brief",
-   "zone": "International",
-   "categorie": "IA & business",
-   "avis": 929,
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg"
-  },
-  {
    "titre": "Charles de Gaulle, « la boussole » des Français en quête de représentation",
    "lien": "https://shows.acast.com/la-story/episodes/cest-le-pilier-cest-la-reference-absolue-cest-la-boussole-co",
    "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b2a91ec9c2c4283e7b1d870/media.mp3",
@@ -537,19 +550,6 @@ window.PODCASTS = {
    "categorie": "IA & business",
    "avis": 608,
    "image": "https://image.simplecastcdn.com/images/c8f2f1bd-8032-467c-9e48-99e111a24e83/55224209-e3e2-415a-a7d5-4ff721234b45/3000x3000/podcast-20cover-20art.jpg?aid=rss_feed"
-  },
-  {
-   "titre": "Les secrets de la chocolaterie Bonnat (2/2) : « On est fiers de ce que nos aïeux ont fait »",
-   "lien": "https://shows.acast.com/la-story/episodes/les-secrets-de-la-chocolaterie-bonnat-22",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b2a75029c2c4283e7a46e9e/media.mp3",
-   "date": "2026-12-23T15:51:00.000Z",
-   "duree": "24 min",
-   "resume": "La chocolaterie Bonnat perpétue son savoir-faire en Isère depuis plus de 140 ans. Dans cet épisode en deux parties de « La Story », le podcast d’actualité des « Echos », Pierrick Fay s’est rendu à Voiron pour rencontrer Stéphane Bonnat, président de…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
   },
   {
    "titre": "Will AI Survive The Politics Of 2027? — With Anthony Scaramucci",

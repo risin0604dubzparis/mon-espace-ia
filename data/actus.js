@@ -1,6 +1,38 @@
 window.ACTUS = {
- "miseAJour": "2026-12-31T11:35:02.317Z",
+ "miseAJour": "2026-12-31T17:34:31.210Z",
  "articles": [
+  {
+   "titre": "Pour raconter 2026, on a commencé par relire 2010",
+   "lien": "https://www.frenchweb.fr/pour-raconter-2026-on-a-commence-par-relire-2010/900000129?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "date": "2026-12-31T16:54:28.000Z",
+   "resume": "ECOSYSTEME · La rédaction de FRENCHWEB.FR · 31/12/2026 Crédit : Illustration FRENCHWEB.FR réalisée avec l’aide de l’IA. Accès réservé — consultez les conditions sur FrenchWeb Le 17 décembre 2010, Xavier Niel nous…",
+   "source": "FrenchWeb",
+   "zone": "France"
+  },
+  {
+   "titre": "IA vocale : 2027, l'année du passage à l'échelle dans les entreprises",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises",
+   "date": "2026-12-31T14:45:00.000Z",
+   "resume": "En deux semaines, Google, Meta, OpenAI et Alibaba ont présenté de nouveaux modèles de conversation en temps réel. Plus de la moitié des multinationales interrogées par Avoxi et Metrigy utilisent déjà des agents vocaux,…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Sur Android, Gemini pourrait poursuivre les conversations hors ligne avec Gemma 4",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/sur-android-gemini-pourrait-poursuivre-les-conversations-hors-ligne-avec-gemma-4",
+   "date": "2026-12-31T13:45:00.000Z",
+   "resume": "Une analyse du code de l'application Google sur Android révèle des travaux sur un mode hors ligne de Gemini reposant sur une version téléchargeable de Gemma 4. La possibilité de passer d'un modèle local à un modèle…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "2026’s biggest power play",
+   "lien": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "date": "2026-12-31T12:00:00.000Z",
+   "resume": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "SpaceX aurait utilisé Claude pour entraîner Grok",
    "lien": "https://www.lemondeinformatique.fr/donnees-ia/spacex-aurait-utilise-claude-pour-entrainer-grok",
@@ -15,6 +47,14 @@ window.ACTUS = {
    "date": "2026-12-31T09:55:55.000Z",
    "resume": "La durée de vie commerciale des modèles d'intelligence artificielle se raccourcit. Selon les données d'OpenRouter reprises dans son rapport State of AI 2026, 82 % des tokens consommés sur sa plateforme en octobre…",
    "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "Des \"demi-vérités et de purs mensonges\": après les révélations du New York Times, Elon Musk minimise l'utilisation de l'IA d'Anthropic pour entraîner Grok",
+   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/des-demi-verites-et-de-purs-mensonges-apres-les-revelations-du-new-york-times-elon-musk-minimise-l-utilisation-de-l-ia-d-anthropic-pour-entrainer-grok_AD-202612310226.html",
+   "date": "2026-12-31T08:42:00.000Z",
+   "resume": "D'après le New York Times, les ingénieurs de SpaceX ont utilisé les modèles d'IA d'Anthropic pour améliorer Grok pendant plus d'un an, contournant des blocages successifs. Après ces révélations, Elon Musk a assuré avoir…",
+   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -242,14 +282,6 @@ window.ACTUS = {
    "zone": "International"
   },
   {
-   "titre": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "date": "2026-12-28T15:13:10.000Z",
-   "resume": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "CES 2027 : le guide indispensable pour ne pas passer à côté de l’essentiel",
    "lien": "https://www.frenchweb.fr/ces-2027-le-guide-indispensable-pour-ne-pas-passer-a-cote-de-l-essentiel/900000128?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-28T08:01:22.000Z",
@@ -474,27 +506,11 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
-   "date": "2026-12-23T07:53:57.000Z",
-   "resume": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés de surveiller d'autres agents ont notamment…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "IA de transcription et comptes rendus de réunion : les 3 angles morts que les DPO et directions découvrent trop tard",
    "lien": "https://www.journaldunet.com/intelligence-artificielle/1560669-ia-de-transcription-et-comptes-rendus-de-reunion-les-3-angles-morts-que-les-dpo-et-directions-decouvrent-trop-tard/",
    "date": "2026-12-23T07:52:29.000Z",
    "resume": "Souveraineté-washing, mythe du PV en 30 secondes et bots de visio face à l'AI Act : trois angles morts des IA de transcription révélés par un benchmark ouvert de 20 systèmes en français.",
    "source": "Journal du Net",
-   "zone": "France"
-  },
-  {
-   "titre": "Des analystes indépendants ont eu carte blanche et 100 millions de dollars de puissance de calcul pour passer les IA d'Anthropic au crible: ils alertent sur des dérapages de plus en plus difficiles à détecter",
-   "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/des-analystes-independants-ont-eu-carte-blanche-et-100-millions-de-dollars-de-puissance-de-calcul-pour-passer-les-ia-d-anthropic-au-crible-ils-alertent-sur-des-derapages-de-plus-en-plus-difficiles-a-detecter_AD-202612230085.html",
-   "date": "2026-12-23T06:02:55.000Z",
-   "resume": "Dans un rapport publié mardi, le cabinet METR pointe les limites croissantes de la surveillance des modèles d'intelligence artificielle du groupe américain. Malgré une baisse du nombre d'incidents, les comportements à…",
-   "source": "BFM Tech",
    "zone": "France"
   },
   {
@@ -520,14 +536,6 @@ window.ACTUS = {
    "resume": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "source": "OpenAI",
    "zone": "International"
-  },
-  {
-   "titre": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
-   "date": "2026-12-22T15:25:19.000Z",
-   "resume": "ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs IA Crescent Island d'Intel. Un marché potentiel estimé entre 16 et 22 Md$.",
-   "source": "Le Monde Informatique",
-   "zone": "France"
   },
   {
    "titre": "Google reconnaît les effets néfastes de l’IA sur le trafic des sites web puis se rétracte",
