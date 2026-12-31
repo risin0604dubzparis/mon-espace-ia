@@ -1,11 +1,27 @@
 window.ACTUS = {
- "miseAJour": "2026-12-31T17:34:31.210Z",
+ "miseAJour": "2026-12-31T23:23:57.561Z",
  "articles": [
+  {
+   "titre": "AI is coming up with math that even experts find strange",
+   "lien": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "date": "2026-12-31T19:27:58.000Z",
+   "resume": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "lien": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "date": "2026-12-31T18:30:00.000Z",
+   "resume": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
   {
    "titre": "Pour raconter 2026, on a commencé par relire 2010",
    "lien": "https://www.frenchweb.fr/pour-raconter-2026-on-a-commence-par-relire-2010/900000129?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "date": "2026-12-31T16:54:28.000Z",
-   "resume": "ECOSYSTEME · La rédaction de FRENCHWEB.FR · 31/12/2026 Crédit : Illustration FRENCHWEB.FR réalisée avec l’aide de l’IA. Accès réservé — consultez les conditions sur FrenchWeb Le 17 décembre 2010, Xavier Niel nous…",
+   "resume": "ECOSYSTEME · La rédaction de FRENCHWEB.FR · 31/12/2026 Crédit : Illustration FRENCHWEB.FR réalisée avec l’aide de l’IA. Le 17 décembre 2010, Xavier Niel nous présentait la Freebox Révolution. FREE MOBILE n’avait pas…",
    "source": "FrenchWeb",
    "zone": "France"
   },
@@ -302,22 +318,6 @@ window.ACTUS = {
    "lien": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
    "date": "2026-12-27T22:15:00.000Z",
    "resume": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "lien": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "date": "2026-12-27T19:32:22.000Z",
-   "resume": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-   "source": "TechCrunch",
-   "zone": "International"
-  },
-  {
-   "titre": "Asia-Pacific ends 2026 on high cyber alert",
-   "lien": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "date": "2026-12-27T17:00:00.000Z",
-   "resume": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
    "source": "TechCrunch",
    "zone": "International"
   },
