@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2026-12-31T05:41:26.505Z",
+ "miseAJour": "2026-12-31T11:35:02.317Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Lessons from launching 175 startups, with Bill Gross",
+   "lien": "",
+   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/86ac8294-a7ac-4a5f-9861-194c40766c30.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-31T10:00:00.000Z",
+   "duree": "33 min",
+   "resume": "Bill Gross started Idealab, the original venture studio, back in 1996, and has launched more than 175 companies – including big names like Coinbase. He calls his latest endeavor the culmination of his life’s work: idealab.ai. It’s an AI-driven catalog of more…",
+   "podcast": "Masters of Scale",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 3959,
+   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
+  },
+  {
+   "titre": "Cotopaxi: Davis Smith. Two Llamas and a Brand Built to Give Back (2020)",
+   "lien": "",
+   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6352047438.mp3",
+   "date": "2026-12-31T08:10:00.000Z",
+   "duree": "1 h 11",
+   "resume": "By his mid-thirties, Davis Smith had co-founded two businesses with his cousin: an online pool-table retailer that became a success, and a baby-products company in Brazil that ended painfully for Davis. He returned to the United States questioning whether he…",
+   "podcast": "How I Built This",
+   "zone": "International",
+   "categorie": "Entrepreneuriat",
+   "avis": 29748,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
   {
    "titre": "A 2027 AI Strategy Playbook for Your Team",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/A-2027-AI-Strategy-Playbook-for-Your-Team-e3vem0n",
@@ -786,19 +812,6 @@ window.PODCASTS = {
    "image": "https://image.ausha.co/z3WophcO1fXGWGFSm4L5a2qviPwdCUvjkWZMLmTi_1400x1400.jpeg?t=1794761837"
   },
   {
-   "titre": "How smart leaders use social media, with Sprout Social CEO Ryan Barretto",
-   "lien": "",
-   "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/55b2c5ab-7d67-4de8-bae2-ab4c7c20464e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-12-17T10:00:00.000Z",
-   "duree": "31 min",
-   "resume": "Sprout Social CEO Ryan Barretto joins host Jeff Berman to discuss his rise to CEO of the public company, why he welcomes new competition in the age of AI, and what it’s like having your parents listen in to every earnings call. Subscribe to the Masters of…",
-   "podcast": "Masters of Scale",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 3959,
-   "image": "https://content.production.cdn.art19.com/images/09/cf/16/0f/09cf160f-7ecf-4f28-b62b-9f1f6747f4d0/788a9ef330f3937e9356716b19efaedd2be34e27499cb5c5cab93caaa9e4756a0883594dabfab7e6fab7b2d8fa755b1ca90626bc6a42e492cd9621570a6e9854.jpeg"
-  },
-  {
    "titre": "Whole Foods Market: John Mackey. The Hippie Who Took Organic Food Mainstream (2017)",
    "lien": "",
    "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1643971718.mp3",
@@ -914,19 +927,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 3175,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "Zynga: Mark Pincus. How FarmVille took over Facebook",
-   "lien": "",
-   "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9745332538.mp3",
-   "date": "2026-12-14T08:10:00.000Z",
-   "duree": "1 h 23",
-   "resume": "After being pushed out of two companies he founded, Mark Pincus was determined to stay in control of his next venture. Then, in 2007, when Facebook opened its platform to outside developers, he saw an opportunity to build a business around social gaming.…",
-   "podcast": "How I Built This",
-   "zone": "International",
-   "categorie": "Entrepreneuriat",
-   "avis": 29748,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "Why the SpaceX-Tesla merger fell apart",

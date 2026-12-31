@@ -1,6 +1,22 @@
 window.ACTUS = {
- "miseAJour": "2026-12-31T05:41:26.505Z",
+ "miseAJour": "2026-12-31T11:35:02.317Z",
  "articles": [
+  {
+   "titre": "SpaceX aurait utilisé Claude pour entraîner Grok",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/spacex-aurait-utilise-claude-pour-entrainer-grok",
+   "date": "2026-12-31T10:22:49.000Z",
+   "resume": "Pendant plus d'un an, les équipes d'Elon Musk auraient exploité Claude pour améliorer Grok, quitte à contourner les restrictions d'Anthropic, révèle le New York Times. Selon une source du quotidien, le concepteur de…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
+  {
+   "titre": "IA générative : les nouveaux modèles perdent rapidement du terrain face à leurs successeurs",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-generative-les-nouveaux-modeles-perdent-rapidement-du-terrain-face-a-leurs-successeurs",
+   "date": "2026-12-31T09:55:55.000Z",
+   "resume": "La durée de vie commerciale des modèles d'intelligence artificielle se raccourcit. Selon les données d'OpenRouter reprises dans son rapport State of AI 2026, 82 % des tokens consommés sur sa plateforme en octobre…",
+   "source": "Le Monde Informatique",
+   "zone": "France"
+  },
   {
    "titre": "How to get the AI pop-ups in your Google Docs to go away",
    "lien": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -514,14 +530,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Pasqal va déployer un ordinateur quantique de 140 qubits au Vietnam",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam",
-   "date": "2026-12-22T15:19:15.000Z",
-   "resume": "Le groupe vietnamien de services informatiques FPT a signé un accord de sept ans avec Pasqal pour intégrer un processeur quantique à son infrastructure GPU. Ce partenariat, qui marque la première vente d'un ordinateur…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
-  },
-  {
    "titre": "Google reconnaît les effets néfastes de l’IA sur le trafic des sites web puis se rétracte",
    "lien": "https://siecledigital.fr/2026/12/22/google-reconnait-les-effets-nefastes-de-lia-sur-le-trafic-des-sites-web-puis-se-retracte/",
    "date": "2026-12-22T14:38:56.000Z",
@@ -552,14 +560,6 @@ window.ACTUS = {
    "resume": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
    "source": "OpenAI",
    "zone": "International"
-  },
-  {
-   "titre": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
-   "lien": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
-   "date": "2026-12-22T11:44:32.000Z",
-   "resume": "Box enrichit son plugin pour Claude afin de permettre aux agents IA de traiter des fichiers complexes et d'enregistrer leurs productions dans sa plateforme de gestion documentaire. Le fournisseur s'appuie sur une…",
-   "source": "Le Monde Informatique",
-   "zone": "France"
   },
   {
    "titre": "Comment PIGMENT a construit sa valeur en sept ans",
