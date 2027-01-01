@@ -1,6 +1,14 @@
 window.ACTUS = {
- "miseAJour": "2027-01-01T11:33:46.790Z",
+ "miseAJour": "2027-01-01T17:28:33.580Z",
  "articles": [
+  {
+   "titre": "Meet the new tech laws of 2027",
+   "lien": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "date": "2027-01-01T13:00:00.000Z",
+   "resume": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "AI is coming up with math that even experts find strange",
    "lien": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -254,14 +262,6 @@ window.ACTUS = {
    "lien": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
    "date": "2026-12-29T13:00:00.000Z",
    "resume": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "Anthropic removes Claude feature that silently scanned your devices",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "date": "2026-12-29T11:11:29.000Z",
-   "resume": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
    "source": "The Verge",
    "zone": "International"
   },

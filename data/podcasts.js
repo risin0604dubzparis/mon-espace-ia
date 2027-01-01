@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2027-01-01T11:33:46.790Z",
+ "miseAJour": "2027-01-01T17:28:33.580Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,32 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "Alex and Ranjan's 2027 Predictions: Cyberattacks, Anthropic Backlash, End of the Interface, AI At Work",
+   "lien": "",
+   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP4588258751.mp3",
+   "date": "2027-01-01T16:00:00.000Z",
+   "duree": "30 min",
+   "resume": "Ranjan Roy from Margins is back for a special New Year's edition making our bold predictions for 2027. We cover: 1) Why 2027 will be the year of autonomous knowledge work 2) How small AI-powered teams could replace entire departments 3) The coming backlash…",
+   "podcast": "Big Technology Podcast",
+   "zone": "International",
+   "categorie": "Tech & business",
+   "avis": 638,
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  },
+  {
+   "titre": "« La France à Macron » (5/5) - Les romans de Nicolas Mathieu, miroir de la promesse non tenue du président ?",
+   "lien": "https://shows.acast.com/la-story/episodes/la-france-a-macron-55-les-romans-de-nicolas-mathieu-miroir",
+   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b2b8d3c3082a78ff0d396db/media.mp3",
+   "date": "2027-01-01T15:50:00.000Z",
+   "duree": "23 min",
+   "resume": "« LA FRANCE A MACRON » (5/5) – L’écrivain Nicolas Mathieu a décrit avec justesse la société dans ses livres, écrits pendant qu’Emmanuel Macron était au pouvoir. Dans « La Story », le podcast d’actualité des « Echos », Clara Grouzis reçoit Renaud Honoré et…",
+   "podcast": "La Story (Les Echos)",
+   "zone": "France",
+   "categorie": "Tech & business",
+   "avis": 372,
+   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
+  },
   {
    "titre": "2026 Was Unpredictable. 2027 Will Be Impossible.",
    "lien": "https://www.nytimes.com/column/hard-fork",
@@ -498,19 +524,6 @@ window.PODCASTS = {
    "categorie": "Tech & business",
    "avis": 638,
    "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-  },
-  {
-   "titre": "Charles de Gaulle, « la boussole » des Français en quête de représentation",
-   "lien": "https://shows.acast.com/la-story/episodes/cest-le-pilier-cest-la-reference-absolue-cest-la-boussole-co",
-   "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b2a91ec9c2c4283e7b1d870/media.mp3",
-   "date": "2026-12-24T15:50:00.000Z",
-   "duree": "22 min",
-   "resume": "PERSONNALITES DE L’ANNEE (4/4) – Il a fait la une du cinéma français cette année et il est citée par tous les candidats à la présidentielle. Dans « La Story », le podcast d’actualité des « Echos », Margaux Boulte et ses invités racontent le retour en force du…",
-   "podcast": "La Story (Les Echos)",
-   "zone": "France",
-   "categorie": "Tech & business",
-   "avis": 372,
-   "image": "https://assets.pippa.io/shows/6169444086d7b115e420b806/b3a0b376-c51f-40a2-882c-6347c1a29851.jpg"
   },
   {
    "titre": "From layoffs to Canva’s AI “holy grail”: Melanie Perkins on refounding",
@@ -862,19 +875,6 @@ window.PODCASTS = {
    "categorie": "Tech & société",
    "avis": 933,
    "image": "https://assets.pippa.io/shows/60dcc5e8c0f8e6d8e64b0284/1707514628365-ea3262133f1aa775a69942cf10d1177b.jpeg"
-  },
-  {
-   "titre": "The Case For Open Source AI — With Clem Delangue",
-   "lien": "",
-   "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP2033769032.mp3",
-   "date": "2026-12-16T16:23:00.000Z",
-   "duree": "44 min",
-   "resume": "Clem Delangue is the co-founder and CEO of Hugging Face. Delangue joins Big Technology to make the case for open-source AI and debate the risks of making powerful models widely available. Tune in to hear a discussion of whether open-source AI democratizes or…",
-   "podcast": "Big Technology Podcast",
-   "zone": "International",
-   "categorie": "Tech & business",
-   "avis": 638,
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/e70f9594-937b-11ec-bfe0-2b4c46de3cc3/image/ac86ab8de3e6d78450970f49c51a117b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "titre": "10 millions de dollars pour des emails : la guerre des données a commencé !",
