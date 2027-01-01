@@ -1,5 +1,5 @@
 window.PODCASTS = {
- "miseAJour": "2027-01-01T05:46:02.546Z",
+ "miseAJour": "2027-01-01T11:33:46.790Z",
  "podcasts": [
   {
    "nom": "How I Built This",
@@ -174,6 +174,19 @@ window.PODCASTS = {
   }
  ],
  "episodes": [
+  {
+   "titre": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+   "lien": "https://www.nytimes.com/column/hard-fork",
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/5f205eaa-25f6-468c-8aa7-95faab94a231/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=5f205eaa-25f6-468c-8aa7-95faab94a231&feed=6HKOhNgS",
+   "date": "2027-01-01T11:00:00.000Z",
+   "duree": "56 min",
+   "resume": "“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”",
+   "podcast": "Hard Fork",
+   "zone": "International",
+   "categorie": "Tech & société",
+   "avis": 5598,
+   "image": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed"
+  },
   {
    "titre": "15 AI Ideas That Will Define 2027",
    "lien": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-AI-Ideas-That-Will-Define-2027-e3vgshf",
