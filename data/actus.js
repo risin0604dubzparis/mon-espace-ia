@@ -1,6 +1,30 @@
 window.ACTUS = {
- "miseAJour": "2027-01-01T17:28:33.580Z",
+ "miseAJour": "2027-01-01T23:21:16.766Z",
  "articles": [
+  {
+   "titre": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "lien": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "date": "2027-01-01T21:08:31.000Z",
+   "resume": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one…",
+   "source": "The Verge",
+   "zone": "International"
+  },
+  {
+   "titre": "How to regain control of your feed if you’re sticking with social media",
+   "lien": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "date": "2027-01-01T18:00:00.000Z",
+   "resume": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "source": "TechCrunch",
+   "zone": "International"
+  },
+  {
+   "titre": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "date": "2027-01-01T16:56:47.000Z",
+   "resume": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need…",
+   "source": "The Verge",
+   "zone": "International"
+  },
   {
    "titre": "Meet the new tech laws of 2027",
    "lien": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
@@ -250,22 +274,6 @@ window.ACTUS = {
    "zone": "France"
   },
   {
-   "titre": "Claude’s office suite is a logical step toward workplace slopification",
-   "lien": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "date": "2026-12-29T13:00:00.000Z",
-   "resume": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
-   "titre": "A guide to Congress’ big plans for Big Tech",
-   "lien": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "date": "2026-12-29T13:00:00.000Z",
-   "resume": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about…",
-   "source": "The Verge",
-   "zone": "International"
-  },
-  {
    "titre": "AI’s gift to workers in 2027 could be more security holes to patch",
    "lien": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
    "date": "2026-12-28T22:30:28.000Z",
@@ -312,14 +320,6 @@ window.ACTUS = {
    "resume": "2026 a été une année riche et intense pour l'IA, avec des modèles encore plus nombreux, plus performants et malheureusement plus dangereux. Leurs capacités continuent de poser de nouveaux défis, à l'heure où la guerre…",
    "source": "BFM Tech",
    "zone": "France"
-  },
-  {
-   "titre": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "lien": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "date": "2026-12-27T22:15:00.000Z",
-   "resume": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "source": "TechCrunch",
-   "zone": "International"
   },
   {
    "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
