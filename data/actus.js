@@ -1,6 +1,14 @@
 window.ACTUS = {
- "miseAJour": "2027-01-02T05:29:51.808Z",
+ "miseAJour": "2027-01-02T11:20:04.018Z",
  "articles": [
+  {
+   "titre": "Claude a transmis pendant deux ans et demi des titres de conversations à un prestataire antifraude",
+   "lien": "https://www.actuia.com/actualite/claude-a-transmis-pendant-deux-ans-et-demi-des-titres-de-conversations-a-un-prestataire-antifraude/",
+   "date": "2027-01-02T10:38:13.000Z",
+   "resume": "Anthropic a envoyé par erreur à Sift, de juin 2024 à décembre 2026, des titres de conversations, de projets et d'artefacts de Claude, tous forfaits compris. L'API n'a transmis aucun titre. Une entreprise cliente peut…",
+   "source": "ActuIA",
+   "zone": "France"
+  },
   {
    "titre": "Plaud says a hacker may have accessed your private recordings and conversations",
    "lien": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
@@ -1038,14 +1046,6 @@ window.ACTUS = {
    "lien": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
    "date": "2026-12-14T09:20:00.000Z",
    "resume": "PANAME, publié par la CNIL, l'ANSSI, Inria et le PEReN, rejoue sur un modèle d'IA les attaques d'inférence d'appartenance et de reconstruction, et rend praticables les tests que l'avis 28/2024 du CEPD attend d'un modèle…",
-   "source": "ActuIA",
-   "zone": "France"
-  },
-  {
-   "titre": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
-   "lien": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
-   "date": "2026-12-14T06:40:00.000Z",
-   "resume": "Le Data Act interdit à partir du 12 janvier 2027 les frais de changement de fournisseur de services en ligne ; Mistral AI l'applique déjà à ses produits d'IA, alors que les conditions d'OpenAI, d'Anthropic, de Microsoft…",
    "source": "ActuIA",
    "zone": "France"
   },
