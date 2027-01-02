@@ -1,5 +1,5 @@
 window.ACTUS = {
- "miseAJour": "2027-01-01T23:21:16.766Z",
+ "miseAJour": "2027-01-02T05:29:51.808Z",
  "articles": [
   {
    "titre": "Plaud says a hacker may have accessed your private recordings and conversations",
